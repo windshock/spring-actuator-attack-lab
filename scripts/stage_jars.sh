@@ -20,6 +20,16 @@ trap cleanup EXIT
 cleanup   # 남아 있는 파드가 있으면 먼저 지운다
 sleep 3
 
+# 랩 네임스페이스와 JAR 볼륨(PV/PVC)이 없으면 만든다. deploy.sh 가 다시 적용해도 충돌하지 않는다.
+kubectl --kubeconfig "$K" apply -f "$ROOT/k8s/namespace.yaml" >/dev/null
+kubectl --kubeconfig "$K" apply -f "$ROOT/k8s/storage.yaml" >/dev/null
+for i in $(seq 1 30); do
+  phase=$(kubectl --kubeconfig "$K" -n "$NS" get pvc "$LAB_PVC" -o jsonpath='{.status.phase}' 2>/dev/null || echo)
+  [ "$phase" = "Bound" ] && break
+  sleep 2
+done
+[ "$phase" = "Bound" ] || { echo "lab PVC $LAB_PVC is not bound (phase=$phase)"; exit 1; }
+
 kubectl --kubeconfig "$K" apply -f - >/dev/null <<EOF
 apiVersion: v1
 kind: Pod

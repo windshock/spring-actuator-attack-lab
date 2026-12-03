@@ -1,0 +1,42 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/7.6.4/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :eureka-server:clean UP-TO-DATE
+> Task :gateway:clean UP-TO-DATE
+> Task :member-service:clean UP-TO-DATE
+> Task :eureka-server:bootBuildInfo
+> Task :eureka-server:compileJava
+> Task :eureka-server:processResources
+> Task :eureka-server:classes
+> Task :eureka-server:bootJarMainClassName
+> Task :eureka-server:bootJar
+> Task :gateway:bootBuildInfo
+> Task :gateway:compileJava
+> Task :gateway:processResources
+> Task :gateway:classes
+> Task :gateway:bootJarMainClassName
+> Task :gateway:bootJar
+> Task :member-service:bootBuildInfo
+
+> Task :member-service:compileJava FAILED
+/work/member-service/src/main/java/lab/member/AccessLogFilter.java:47: error: cannot find symbol
+        int responseLength = response.getContentLength();
+                                     ^
+  symbol:   method getContentLength()
+  location: variable response of type HttpServletResponse
+1 error
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':member-service:compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 19s
+15 actionable tasks: 12 executed, 3 up-to-date

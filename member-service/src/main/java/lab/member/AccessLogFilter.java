@@ -33,18 +33,16 @@ public class AccessLogFilter implements Filter {
         long start = System.nanoTime();
         HttpServletRequest request = (HttpServletRequest) servletRequest;
         HttpServletResponse response = (HttpServletResponse) servletResponse;
+        CountingResponse counting = new CountingResponse(response);
         try {
-            chain.doFilter(servletRequest, servletResponse);
+            chain.doFilter(servletRequest, counting);
         } finally {
-            audit(request, response, start);
+            audit(request, response, counting.bytes(), start);
         }
     }
 
-    private void audit(HttpServletRequest request, HttpServletResponse response, long start) {
+    private void audit(HttpServletRequest request, HttpServletResponse response, long responseBytes, long start) {
         String query = request.getQueryString();
-        // 응답 길이는 핸들러가 명시한 값(Content-Length)만 읽을 수 있다. 스트리밍 응답은 -1 이다.
-        // 실제 전송 바이트는 Tomcat access log 의 %b 에 남는다.
-        int responseLength = response.getContentLength();
 
         audit.info("remote={} xff=\"{}\" method={} uri=\"{}{}\" status={} reqBytes={} respBytes={} ua=\"{}\" ms={}",
                 request.getRemoteAddr(),
@@ -54,7 +52,7 @@ public class AccessLogFilter implements Filter {
                 query == null ? "" : "?" + query,
                 response.getStatus(),
                 length(request.getContentLengthLong()),
-                length(responseLength),
+                length(responseBytes),
                 request.getHeader("User-Agent") == null ? "-" : request.getHeader("User-Agent"),
                 (System.nanoTime() - start) / 1_000_000L);
     }
