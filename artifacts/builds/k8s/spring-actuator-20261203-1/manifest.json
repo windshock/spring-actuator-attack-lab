@@ -1,0 +1,21 @@
+{
+  "source": "/Users/1004276/Downloads/spring-actuator",
+  "ref": null,
+  "source_commit": "7e072e3bd171fc50220999f1ecfd94339c833010",
+  "source_worktree_dirty": false,
+  "label": "spring-actuator-20261203-1",
+  "tool": "gradle",
+  "tasks": "bootJar",
+  "deps_only": false,
+  "subdir": ".",
+  "jdk": "11",
+  "image": "eclipse-temurin:11-jdk",
+  "exit_code": 1,
+  "job": "jvm-build-1203062621-2659",
+  "namespace": "jvm-build",
+  "node": "dfirtx-worker-dev06",
+  "pvc": "jvm-build-data",
+  "remote_dir": "/data/builds/spring-actuator-20261203-1",
+  "completed_at": "2026-12-03T06:27:37.832370+00:00",
+  "artifacts": []
+}

@@ -1,0 +1,67 @@
+Downloading https://services.gradle.org/distributions/gradle-7.6.4-bin.zip
+...........10%............20%............30%...........40%............50%............60%...........70%............80%............90%............100%
+
+Welcome to Gradle 7.6.4!
+
+Here are the highlights of this release:
+ - Added support for Java 19.
+ - Introduced `--rerun` flag for individual task rerun.
+ - Improved dependency block for test suites to be strongly typed.
+ - Added a pluggable system for Java toolchains provisioning.
+
+For more details see https://docs.gradle.org/7.6.4/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/7.6.4/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :eureka-server:clean UP-TO-DATE
+> Task :gateway:clean UP-TO-DATE
+> Task :member-service:clean UP-TO-DATE
+> Task :eureka-server:bootBuildInfo
+> Task :eureka-server:compileJava
+> Task :eureka-server:processResources
+> Task :eureka-server:classes
+> Task :eureka-server:bootJarMainClassName
+> Task :eureka-server:bootJar
+> Task :gateway:bootBuildInfo
+> Task :gateway:compileJava
+> Task :gateway:processResources
+> Task :gateway:classes
+> Task :gateway:bootJarMainClassName
+> Task :gateway:bootJar
+> Task :member-service:bootBuildInfo
+
+> Task :member-service:compileJava
+/work/member-service/src/main/java/lab/member/SwaggerConfig.java:10: error: cannot find symbol
+import springfox.documentation.builders.PathSelector;
+                                       ^
+  symbol:   class PathSelector
+  location: package springfox.documentation.builders
+/work/member-service/src/main/java/lab/member/AccessLogFilter.java:45: error: cannot find symbol
+        long responseLength = response.getContentLengthLong();
+                                      ^
+  symbol:   method getContentLengthLong()
+  location: variable response of type HttpServletResponse
+/work/member-service/src/main/java/lab/member/SwaggerConfig.java:31: error: cannot find symbol
+                .paths(PathSelector.any())
+                       ^
+  symbol:   variable PathSelector
+  location: class SwaggerConfig
+3 errors
+
+> Task :member-service:compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':member-service:compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 1m 10s
+15 actionable tasks: 12 executed, 3 up-to-date
