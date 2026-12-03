@@ -1,0 +1,60 @@
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP request for http://gateway:8080/logfile
+
+
+GET /logfile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP response http://gateway:8080/logfile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 138
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.777+00:00","path":"/logfile","status":404,"error":"Not Found","message":null,"requestId":"9dd63c7f-450"}
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP request for http://gateway:8080/actuator/logfile
+
+
+GET /actuator/logfile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.9.25
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP response http://gateway:8080/actuator/logfile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 147
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.857+00:00","path":"/actuator/logfile","status":404,"error":"Not Found","message":null,"requestId":"fa19355e-456"}
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP request for http://gateway:8080/actuators/logfile
+
+
+GET /actuators/logfile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64; rv:83.0) Gecko/20100101 Firefox/83.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-41acaee8c9ce46b7646ef2e21226fbb18de8af4bd0abb5adcf4d56f034695c5b] Dumped HTTP response http://gateway:8080/actuators/logfile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 148
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.862+00:00","path":"/actuators/logfile","status":404,"error":"Not Found","message":null,"requestId":"61659260-459"}

@@ -1,0 +1,148 @@
+2026-12-03T18:45:25.755785314+09:00 
+2026-12-03T18:45:25.755836234+09:00   .   ____          _            __ _ _
+2026-12-03T18:45:25.755841194+09:00  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-03T18:45:25.755887575+09:00 ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-03T18:45:25.755890655+09:00  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-03T18:45:25.755892535+09:00   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-03T18:45:25.755894325+09:00  =========|_|==============|___/=/_/_/_/
+2026-12-03T18:45:25.756395729+09:00  :: Spring Boot ::               (v2.6.15)
+2026-12-03T18:45:25.756434229+09:00 
+2026-12-03T18:45:25.873763792+09:00 2026-12-03 09:45:25.872  INFO 1 --- [           main] lab.member.MemberServiceApplication      : Starting MemberServiceApplication using Java 11.0.33.1 on module-svc-member-68fdbcccd6-mkvtv with PID 1 (/jars/member-service.jar started by root in /)
+2026-12-03T18:45:25.874387757+09:00 2026-12-03 09:45:25.874  INFO 1 --- [           main] lab.member.MemberServiceApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T18:45:28.281835951+09:00 2026-12-03 09:45:28.281  INFO 1 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=3525fffe-2848-30ba-8e69-413f3c6e099b
+2026-12-03T18:45:28.876856452+09:00 2026-12-03 09:45:28.876  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-12-03T18:45:28.884608376+09:00 2026-12-03 09:45:28.884  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T18:45:28.884848829+09:00 2026-12-03 09:45:28.884  INFO 1 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+2026-12-03T18:45:29.101938017+09:00 2026-12-03 09:45:29.101  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T18:45:29.101986048+09:00 2026-12-03 09:45:29.101  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3140 ms
+2026-12-03T18:45:29.782452857+09:00 2026-12-03 09:45:29.782  INFO 1 --- [           main] o.s.b.a.e.web.ServletEndpointRegistrar   : Registered '/actuator/jolokia' to jolokia-actuator-endpoint
+2026-12-03T18:45:30.882151792+09:00 2026-12-03 09:45:30.881  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoint(s) beneath base path '/actuator'
+2026-12-03T18:45:31.787241264+09:00 2026-12-03 09:45:31.786  INFO 1 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-03T18:45:31.894099060+09:00 2026-12-03 09:45:31.893  WARN 1 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-03T18:45:31.983028788+09:00 2026-12-03 09:45:31.982  INFO 1 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-03T18:45:32.164884245+09:00 2026-12-03 09:45:32.163  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-03T18:45:32.168921759+09:00 2026-12-03 09:45:32.168  INFO 1 --- [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03T18:45:32.192794197+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-03T18:45:32.192822657+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-03T18:45:32.192843547+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-03T18:45:32.192845817+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-03T18:45:32.192847687+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-03T18:45:32.192862857+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-03T18:45:32.192865977+09:00 2026-12-03 09:45:32.192  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-03T18:45:33.000009748+09:00 2026-12-03 09:45:32.999  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-03T18:45:33.002511728+09:00 2026-12-03 09:45:33.002  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-03T18:45:33.004517755+09:00 2026-12-03 09:45:33.004  INFO 1 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-03T18:45:33.056829299+09:00 2026-12-03 09:45:33.056  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796291133055 with initial instances count: 2
+2026-12-03T18:45:33.058087779+09:00 2026-12-03 09:45:33.057  INFO 1 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MODULE-SVC-MEMBER with eureka with status UP
+2026-12-03T18:45:33.058531173+09:00 2026-12-03 09:45:33.058  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291133058, current=UP, previous=STARTING]
+2026-12-03T18:45:33.061136245+09:00 2026-12-03 09:45:33.060  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080: registering service...
+2026-12-03T18:45:33.086052081+09:00 2026-12-03 09:45:33.085  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-12-03T18:45:33.086792628+09:00 2026-12-03 09:45:33.086  INFO 1 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8080
+2026-12-03T18:45:33.170166548+09:00 2026-12-03 09:45:33.168  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - registration status: 204
+2026-12-03T18:45:33.563413358+09:00 2026-12-03 09:45:33.563  INFO 1 --- [           main] lab.member.MemberServiceApplication      : Started MemberServiceApplication in 8.703 seconds (JVM running for 9.546)
+2026-12-03T18:45:54.889098907+09:00 2026-12-03 09:45:54.888  INFO 1 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T18:45:54.889135418+09:00 2026-12-03 09:45:54.888  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T18:45:54.890726288+09:00 2026-12-03 09:45:54.890  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-03T18:45:54.989010486+09:00 2026-12-03 09:45:54.988  INFO 1 --- [nio-8080-exec-1] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=598 ua="kube-probe/1.36" ms=95
+2026-12-03T18:45:59.858532873+09:00 10.233.69.1 - - [03/Dec/2026:09:45:54 +0000] "GET /actuator/health HTTP/1.1" 200 610 "kube-probe/1.36" "-" 127 xff=-
+2026-12-03T18:46:04.841809285+09:00 2026-12-03 09:46:04.841  INFO 1 --- [nio-8080-exec-2] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=3
+2026-12-03T18:46:09.859469585+09:00 10.233.69.1 - - [03/Dec/2026:09:46:04 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 5 xff=-
+2026-12-03T18:46:14.841668098+09:00 2026-12-03 09:46:14.841  INFO 1 --- [nio-8080-exec-3] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=3
+2026-12-03T18:46:19.859757121+09:00 10.233.69.1 - - [03/Dec/2026:09:46:14 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 5 xff=-
+2026-12-03T18:46:24.840889146+09:00 2026-12-03 09:46:24.840  INFO 1 --- [nio-8080-exec-4] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=3
+2026-12-03T18:46:29.860095319+09:00 10.233.69.1 - - [03/Dec/2026:09:46:24 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 4 xff=-
+2026-12-03T18:46:31.441757247+09:00 2026-12-03 09:46:31.441  INFO 1 --- [nio-8080-exec-5] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=0 respBytes=553 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03T18:46:31.673210479+09:00 2026-12-03 09:46:31.672  INFO 1 --- [nio-8080-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : jolokia-actuator-endpoint: No access restrictor found, access to any MBean is allowed
+2026-12-03T18:46:31.760006574+09:00 2026-12-03 09:46:31.759  INFO 1 --- [nio-8080-exec-6] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/jolokia" status=200 reqBytes=0 respBytes=750 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=6
+2026-12-03T18:46:31.774084562+09:00 2026-12-03 09:46:31.773  INFO 1 --- [nio-8080-exec-7] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/jolokia/read/java.lang:type=Runtime/SystemProperties" status=200 reqBytes=0 respBytes=2445 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=5
+2026-12-03T18:46:31.793430833+09:00 2026-12-03 09:46:31.793  INFO 1 --- [nio-8080-exec-8] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/loggers" status=200 reqBytes=0 respBytes=65297 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=13
+2026-12-03T18:46:31.803229325+09:00 2026-12-03 09:46:31.802 DEBUG 1 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/octet-stream', given [*/*] and supported [*/*]
+2026-12-03T18:46:31.803426437+09:00 2026-12-03 09:46:31.803 DEBUG 1 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 204 NO_CONTENT
+2026-12-03T18:46:31.803733060+09:00 2026-12-03 09:46:31.803  INFO 1 --- [nio-8080-exec-9] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/loggers/ROOT" status=204 reqBytes=28 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=5
+2026-12-03T18:46:31.853046262+09:00 2026-12-03 09:46:31.852 DEBUG 1 --- [nio-8080-exec-9] o.a.coyote.http11.Http11InputBuffer      : Before fill(): parsingHeader: [true], parsingRequestLine: [true], parsingRequestLinePhase: [0], parsingRequestLineStart: [0], byteBuffer.position(): [0], byteBuffer.limit(): [0], end: [449]
+2026-12-03T18:46:31.853353904+09:00 2026-12-03 09:46:31.853 DEBUG 1 --- [nio-8080-exec-9] o.a.tomcat.util.net.SocketWrapperBase    : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read from buffer: [0]
+2026-12-03T18:46:31.853492115+09:00 2026-12-03 09:46:31.853 DEBUG 1 --- [nio-8080-exec-9] org.apache.tomcat.util.net.NioEndpoint   : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read direct from socket: [407]
+2026-12-03T18:46:31.853566236+09:00 2026-12-03 09:46:31.853 DEBUG 1 --- [nio-8080-exec-9] o.a.coyote.http11.Http11InputBuffer      : Received [GET /actuator/info HTTP/1.1
+2026-12-03T18:46:31.853569566+09:00 Accept-Encoding: identity
+2026-12-03T18:46:31.853572226+09:00 User-Agent: spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)
+2026-12-03T18:46:31.853574756+09:00 Accept: */*
+2026-12-03T18:46:31.853577116+09:00 Forwarded: proto=http;host="gateway:8080";for="10.233.69.79:51962"
+2026-12-03T18:46:31.853579406+09:00 X-Forwarded-For: 10.233.69.79
+2026-12-03T18:46:31.853581906+09:00 X-Forwarded-Proto: http
+2026-12-03T18:46:31.853584526+09:00 X-Forwarded-Prefix: /module-svc-member
+2026-12-03T18:46:31.853587446+09:00 X-Forwarded-Port: 8080
+2026-12-03T18:46:31.853589666+09:00 X-Forwarded-Host: gateway:8080
+2026-12-03T18:46:31.853591846+09:00 host: 10.233.69.92:8080
+2026-12-03T18:46:31.853594426+09:00 content-length: 0
+2026-12-03T18:46:31.853596686+09:00 
+2026-12-03T18:46:31.853599046+09:00 ]
+2026-12-03T18:46:31.854075850+09:00 2026-12-03 09:46:31.853 DEBUG 1 --- [nio-8080-exec-9] o.apache.catalina.valves.RemoteIpValve   : Host value [gateway:8080] in HTTP header [X-Forwarded-Host] included a port number which will be ignored
+2026-12-03T18:46:31.854198161+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] o.apache.catalina.valves.RemoteIpValve   : Incoming request /actuator/info with originalRemoteAddr [10.233.69.90], originalRemoteHost=[10.233.69.90], originalSecure=[false], originalScheme=[http], originalServerName=[10.233.69.92], originalServerPort=[8080] will be seen as newRemoteAddr=[10.233.69.79], newRemoteHost=[10.233.69.79], newSecure=[false], newScheme=[http], newServerName=[gateway], newServerPort=[8080]
+2026-12-03T18:46:31.854319492+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] o.a.c.authenticator.AuthenticatorBase    : Security checking request GET /actuator/info
+2026-12-03T18:46:31.854370912+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] org.apache.catalina.realm.RealmBase      :   No applicable constraints defined
+2026-12-03T18:46:31.854427113+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] o.a.c.authenticator.AuthenticatorBase    : Not subject to any constraint
+2026-12-03T18:46:31.854909427+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] org.apache.tomcat.util.http.Parameters   : Set encoding to UTF-8
+2026-12-03T18:46:31.855012408+09:00 2026-12-03 09:46:31.854 DEBUG 1 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/actuator/info", parameters={}
+2026-12-03T18:46:31.855451271+09:00 2026-12-03 09:46:31.855 DEBUG 1 --- [nio-8080-exec-9] s.b.a.e.w.s.WebMvcEndpointHandlerMapping : Mapped to Actuator web endpoint 'info'
+2026-12-03T18:46:31.860466533+09:00 2026-12-03 09:46:31.860 DEBUG 1 --- [nio-8080-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/vnd.spring-boot.actuator.v3+json', given [*/*] and supported [application/vnd.spring-boot.actuator.v3+json, application/vnd.spring-boot.actuator.v2+json, application/json]
+2026-12-03T18:46:31.861285510+09:00 2026-12-03 09:46:31.861 DEBUG 1 --- [nio-8080-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Writing [{app={name=module-svc-member}, git={branch=main, commit={id=9f8e7d6, time=2026-12-03T00:00:00Z}}, bu (truncated)...]
+2026-12-03T18:46:31.862191378+09:00 2026-12-03 09:46:31.862 DEBUG 1 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-12-03T18:46:31.862495550+09:00 2026-12-03 09:46:31.862  INFO 1 --- [nio-8080-exec-9] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/info" status=200 reqBytes=0 respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=7
+2026-12-03T18:46:31.863048304+09:00 2026-12-03 09:46:31.862 DEBUG 1 --- [nio-8080-exec-9] o.a.coyote.http11.Http11InputBuffer      : Before fill(): parsingHeader: [true], parsingRequestLine: [true], parsingRequestLinePhase: [0], parsingRequestLineStart: [0], byteBuffer.position(): [0], byteBuffer.limit(): [0], end: [407]
+2026-12-03T18:46:31.863186356+09:00 2026-12-03 09:46:31.863 DEBUG 1 --- [nio-8080-exec-9] o.a.tomcat.util.net.SocketWrapperBase    : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read from buffer: [0]
+2026-12-03T18:46:31.863282477+09:00 2026-12-03 09:46:31.863 DEBUG 1 --- [nio-8080-exec-9] org.apache.tomcat.util.net.NioEndpoint   : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read direct from socket: [0]
+2026-12-03T18:46:31.863308957+09:00 2026-12-03 09:46:31.863 DEBUG 1 --- [nio-8080-exec-9] o.a.coyote.http11.Http11InputBuffer      : Received []
+2026-12-03T18:46:31.863752960+09:00 2026-12-03 09:46:31.863 DEBUG 1 --- [nio-8080-exec-9] o.apache.coyote.http11.Http11Processor   : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Status in: [OPEN_READ], State out: [OPEN]
+2026-12-03T18:46:31.863890542+09:00 2026-12-03 09:46:31.863 DEBUG 1 --- [nio-8080-exec-9] org.apache.tomcat.util.net.NioEndpoint   : Registered read interest for [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]]
+2026-12-03T18:46:31.868402059+09:00 2026-12-03 09:46:31.868 DEBUG 1 --- [io-8080-exec-10] o.a.coyote.http11.Http11InputBuffer      : Before fill(): parsingHeader: [true], parsingRequestLine: [true], parsingRequestLinePhase: [0], parsingRequestLineStart: [0], byteBuffer.position(): [0], byteBuffer.limit(): [0], end: [407]
+2026-12-03T18:46:31.868414879+09:00 2026-12-03 09:46:31.868 DEBUG 1 --- [io-8080-exec-10] o.a.tomcat.util.net.SocketWrapperBase    : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read from buffer: [0]
+2026-12-03T18:46:31.869210776+09:00 2026-12-03 09:46:31.868 DEBUG 1 --- [io-8080-exec-10] org.apache.tomcat.util.net.NioEndpoint   : Socket: [org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper@3d2cfa6d:org.apache.tomcat.util.net.NioChannel@7f3b5844:java.nio.channels.SocketChannel[connected local=/10.233.69.92:8080 remote=/10.233.69.90:42358]], Read direct from socket: [475]
+2026-12-03T18:46:31.869216846+09:00 2026-12-03 09:46:31.868 DEBUG 1 --- [io-8080-exec-10] o.a.coyote.http11.Http11InputBuffer      : Received [POST /actuator/loggers/ROOT HTTP/1.1
+2026-12-03T18:46:31.869219066+09:00 Accept-Encoding: identity
+2026-12-03T18:46:31.869221566+09:00 User-Agent: spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)
+2026-12-03T18:46:31.869231696+09:00 Accept: */*
+2026-12-03T18:46:31.869233826+09:00 Content-Type: application/json
+2026-12-03T18:46:31.869235966+09:00 Content-Length: 26
+2026-12-03T18:46:31.869237776+09:00 Forwarded: proto=http;host="gateway:8080";for="10.233.69.79:51978"
+2026-12-03T18:46:31.869239586+09:00 X-Forwarded-For: 10.233.69.79
+2026-12-03T18:46:31.869242136+09:00 X-Forwarded-Proto: http
+2026-12-03T18:46:31.869244536+09:00 X-Forwarded-Prefix: /module-svc-member
+2026-12-03T18:46:31.869247096+09:00 X-Forwarded-Port: 8080
+2026-12-03T18:46:31.869251786+09:00 X-Forwarded-Host: gateway:8080
+2026-12-03T18:46:31.869255906+09:00 host: 10.233.69.92:8080
+2026-12-03T18:46:31.869258606+09:00 
+2026-12-03T18:46:31.869261086+09:00 {"configuredLevel": "OFF"}]
+2026-12-03T18:46:31.872127391+09:00 2026-12-03 09:46:31.869 DEBUG 1 --- [io-8080-exec-10] o.apache.catalina.valves.RemoteIpValve   : Host value [gateway:8080] in HTTP header [X-Forwarded-Host] included a port number which will be ignored
+2026-12-03T18:46:31.872198631+09:00 2026-12-03 09:46:31.869 DEBUG 1 --- [io-8080-exec-10] o.apache.catalina.valves.RemoteIpValve   : Incoming request /actuator/loggers/ROOT with originalRemoteAddr [10.233.69.90], originalRemoteHost=[10.233.69.90], originalSecure=[false], originalScheme=[http], originalServerName=[10.233.69.92], originalServerPort=[8080] will be seen as newRemoteAddr=[10.233.69.79], newRemoteHost=[10.233.69.79], newSecure=[false], newScheme=[http], newServerName=[gateway], newServerPort=[8080]
+2026-12-03T18:46:31.872212071+09:00 2026-12-03 09:46:31.869 DEBUG 1 --- [io-8080-exec-10] o.a.c.authenticator.AuthenticatorBase    : Security checking request POST /actuator/loggers/ROOT
+2026-12-03T18:46:31.872214921+09:00 2026-12-03 09:46:31.869 DEBUG 1 --- [io-8080-exec-10] org.apache.catalina.realm.RealmBase      :   No applicable constraints defined
+2026-12-03T18:46:31.872217641+09:00 2026-12-03 09:46:31.869 DEBUG 1 --- [io-8080-exec-10] o.a.c.authenticator.AuthenticatorBase    : Not subject to any constraint
+2026-12-03T18:46:31.872220161+09:00 2026-12-03 09:46:31.870 DEBUG 1 --- [io-8080-exec-10] org.apache.tomcat.util.http.Parameters   : Set encoding to UTF-8
+2026-12-03T18:46:31.872222761+09:00 2026-12-03 09:46:31.870 DEBUG 1 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : POST "/actuator/loggers/ROOT", parameters={}
+2026-12-03T18:46:31.872225051+09:00 2026-12-03 09:46:31.870 DEBUG 1 --- [io-8080-exec-10] s.b.a.e.w.s.WebMvcEndpointHandlerMapping : Mapped to Actuator web endpoint 'loggers-name'
+2026-12-03T18:46:31.872479974+09:00 2026-12-03 09:46:31.871 DEBUG 1 --- [io-8080-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [{configuredLevel=OFF}]
+2026-12-03T18:46:31.889238874+09:00 2026-12-03 09:46:31.888  INFO 1 --- [nio-8080-exec-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/loggers/ROOT" status=204 reqBytes=27 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03T18:46:31.897182420+09:00 2026-12-03 09:46:31.896  INFO 1 --- [nio-8080-exec-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/info" status=200 reqBytes=0 respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03T18:46:31.955153724+09:00 2026-12-03 09:46:31.954  INFO 1 --- [nio-8080-exec-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/shutdown" status=200 reqBytes=0 respBytes=35 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=51
+2026-12-03T18:46:32.455189949+09:00 2026-12-03 09:46:32.454  INFO 1 --- [       Thread-2] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MODULE-SVC-MEMBER with eureka with status DOWN
+2026-12-03T18:46:32.455355621+09:00 2026-12-03 09:46:32.455  INFO 1 --- [       Thread-2] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291192455, current=DOWN, previous=UP]
+2026-12-03T18:46:32.455660444+09:00 2026-12-03 09:46:32.455  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080: registering service...
+2026-12-03T18:46:32.459664968+09:00 2026-12-03 09:46:32.459  INFO 1 --- [       Thread-2] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-03T18:46:32.460041780+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/health HTTP/1.1" 200 565 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 5 xff=10.233.69.79
+2026-12-03T18:46:32.460053370+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/jolokia HTTP/1.1" 200 750 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 93 xff=10.233.69.79
+2026-12-03T18:46:32.460056870+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/jolokia/read/java.lang:type=Runtime/SystemProperties HTTP/1.1" 200 2445 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 7 xff=10.233.69.79
+2026-12-03T18:46:32.460058950+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/loggers HTTP/1.1" 200 65366 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 15 xff=10.233.69.79
+2026-12-03T18:46:32.460060800+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "POST /actuator/loggers/ROOT HTTP/1.1" 204 - "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 6 xff=10.233.69.79
+2026-12-03T18:46:32.460062720+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/info HTTP/1.1" 200 253 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 9 xff=10.233.69.79
+2026-12-03T18:46:32.460064510+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "POST /actuator/loggers/ROOT HTTP/1.1" 204 - "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 6 xff=10.233.69.79
+2026-12-03T18:46:32.460066290+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/info HTTP/1.1" 200 253 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 3 xff=10.233.69.79
+2026-12-03T18:46:32.460068110+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "POST /actuator/loggers/ROOT HTTP/1.1" 204 - "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 3 xff=10.233.69.79
+2026-12-03T18:46:32.460069930+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "GET /actuator/info HTTP/1.1" 200 253 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 4 xff=10.233.69.79
+2026-12-03T18:46:32.460071760+09:00 10.233.69.90 - - [03/Dec/2026:09:46:31 +0000] "POST /actuator/shutdown HTTP/1.1" 200 35 "spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" "-" 52 xff=10.233.69.79
+2026-12-03T18:46:32.461381131+09:00 2026-12-03 09:46:32.460  INFO 1 --- [       Thread-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-12-03T18:46:32.463874832+09:00 2026-12-03 09:46:32.462  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - registration status: 204
+2026-12-03T18:46:32.482099094+09:00 2026-12-03 09:46:32.481  INFO 1 --- [       Thread-2] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-03T18:46:35.483432437+09:00 2026-12-03 09:46:35.483  WARN 1 --- [scoveryClient-0] c.netflix.discovery.TimedSupervisorTask  : task supervisor shutting down, can't accept the task
+2026-12-03T18:46:35.484795329+09:00 2026-12-03 09:46:35.484  INFO 1 --- [       Thread-2] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-03T18:46:35.490392575+09:00 2026-12-03 09:46:35.490  INFO 1 --- [       Thread-2] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - deregister  status: 200
+2026-12-03T18:46:35.494014255+09:00 2026-12-03 09:46:35.493  INFO 1 --- [       Thread-2] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient

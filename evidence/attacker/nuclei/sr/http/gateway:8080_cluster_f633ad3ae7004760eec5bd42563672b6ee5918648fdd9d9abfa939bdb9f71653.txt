@@ -1,0 +1,20 @@
+[cluster-f633ad3ae7004760eec5bd42563672b6ee5918648fdd9d9abfa939bdb9f71653] Dumped HTTP request for http://gateway:8080/jolokia/version
+
+
+GET /jolokia/version HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-f633ad3ae7004760eec5bd42563672b6ee5918648fdd9d9abfa939bdb9f71653] Dumped HTTP response http://gateway:8080/jolokia/version
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 146
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.771+00:00","path":"/jolokia/version","status":404,"error":"Not Found","message":null,"requestId":"7dd78f4d-446"}

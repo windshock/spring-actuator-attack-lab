@@ -1,0 +1,32 @@
+10.233.69.1 - - [03/Dec/2026:10:05:56 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 4 xff=-
+2026-12-03 10:06:06.993  INFO 1 --- [nio-8080-exec-8] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:06:06 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:06:16.993  INFO 1 --- [nio-8080-exec-9] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=1
+10.233.69.1 - - [03/Dec/2026:10:06:16 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 2 xff=-
+2026-12-03 10:06:26.995  INFO 1 --- [io-8080-exec-10] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:06:26 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 4 xff=-
+2026-12-03 10:06:36.994  INFO 1 --- [nio-8080-exec-1] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:06:36 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 4 xff=-
+2026-12-03 10:06:43.862  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 10:06:46.994  INFO 1 --- [nio-8080-exec-2] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+2026-12-03 10:06:50.230  INFO 1 --- [nio-8080-exec-3] AUDIT                                    : remote=203.0.113.9 xff="203.0.113.9" method=GET uri="/actuator/health" status=200 reqBytes=0 respBytes=553 ua="xff-spoof-test/1.0" ms=2
+10.233.69.1 - - [03/Dec/2026:10:06:46 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+10.233.69.90 - - [03/Dec/2026:10:06:50 +0000] "GET /actuator/health HTTP/1.1" 200 565 "xff-spoof-test/1.0" "-" 4 xff=203.0.113.9,203.0.113.9
+2026-12-03 10:06:56.994  INFO 1 --- [nio-8080-exec-4] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:06:56 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 4 xff=-
+2026-12-03 10:07:06.993  INFO 1 --- [nio-8080-exec-5] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:07:06 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 2 xff=-
+2026-12-03 10:07:16.994  INFO 1 --- [nio-8080-exec-6] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:07:16 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:07:26.993  INFO 1 --- [nio-8080-exec-7] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:07:26 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:07:36.994  INFO 1 --- [nio-8080-exec-8] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:07:36 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:07:46.994  INFO 1 --- [nio-8080-exec-9] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:07:46 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:07:56.993  INFO 1 --- [nio-8080-exec-1] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=1
+10.233.69.1 - - [03/Dec/2026:10:07:56 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 2 xff=-
+2026-12-03 10:08:06.994  INFO 1 --- [nio-8080-exec-2] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=2
+10.233.69.1 - - [03/Dec/2026:10:08:06 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-
+2026-12-03 10:08:16.993  INFO 1 --- [nio-8080-exec-3] AUDIT                                    : remote=10.233.69.1 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=553 ua="kube-probe/1.36" ms=1
+10.233.69.1 - - [03/Dec/2026:10:08:16 +0000] "GET /actuator/health HTTP/1.1" 200 565 "kube-probe/1.36" "-" 3 xff=-

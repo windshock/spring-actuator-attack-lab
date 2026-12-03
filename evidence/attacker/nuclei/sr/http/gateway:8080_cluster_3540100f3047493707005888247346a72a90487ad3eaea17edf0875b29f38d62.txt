@@ -1,0 +1,19 @@
+[cluster-3540100f3047493707005888247346a72a90487ad3eaea17edf0875b29f38d62] Dumped HTTP request for http://gateway:8080/oauth/authorize?response_type=${13337*73331}&client_id=acme&scope=openid&redirect_uri=http://test
+
+
+GET /oauth/authorize?response_type=${13337*73331}&client_id=acme&scope=openid&redirect_uri=http://test HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-3540100f3047493707005888247346a72a90487ad3eaea17edf0875b29f38d62] Dumped HTTP response http://gateway:8080/oauth/authorize?response_type=${13337*73331}&client_id=acme&scope=openid&redirect_uri=http://test
+
+HTTP/1.1 400 Bad Request
+Connection: close
+Content-Length: 0
+
+

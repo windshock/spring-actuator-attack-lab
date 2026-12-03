@@ -1,0 +1,14 @@
+[[34mINF[0m] Nuclei Engine Version: v3.3.4
+[[34mINF[0m] Nuclei Config Directory: /root/.config/nuclei
+[[34mINF[0m] Nuclei Cache Directory: /root/.cache/nuclei
+[[34mINF[0m] PDCP Directory: /root/.pdcp
+[nuclei] start 2026-12-03T09:40:59Z  target=http://gateway:8080  templates=60
+[INF] Current nuclei version: v3.3.4 (outdated)
+[INF] Current nuclei-templates version:  (latest)
+[INF] New templates added in latest release: 0
+[INF] Templates loaded for current scan: 120
+[INF] Executing 120 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 1
+[INF] Templates clustered: 96 (Reduced 247 Requests)
+[nuclei] end 2026-12-03T09:43:59Z  findings: 30
+[nuclei] saved to /evidence/nuclei

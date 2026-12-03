@@ -1,0 +1,46 @@
+2026-12-03T18:46:37.858129327+09:00 
+2026-12-03T18:46:37.858205117+09:00   .   ____          _            __ _ _
+2026-12-03T18:46:37.858211267+09:00  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-03T18:46:37.858213487+09:00 ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-03T18:46:37.858215657+09:00  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-03T18:46:37.858217807+09:00   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-03T18:46:37.858219767+09:00  =========|_|==============|___/=/_/_/_/
+2026-12-03T18:46:37.858221577+09:00  :: Spring Boot ::               (v2.6.15)
+2026-12-03T18:46:37.858223468+09:00 
+2026-12-03T18:46:37.973341009+09:00 2026-12-03 09:46:37.971  INFO 1 --- [           main] lab.member.MemberServiceApplication      : Starting MemberServiceApplication using Java 11.0.33.1 on module-svc-member-68fdbcccd6-mkvtv with PID 1 (/jars/member-service.jar started by root in /)
+2026-12-03T18:46:37.974117116+09:00 2026-12-03 09:46:37.973  INFO 1 --- [           main] lab.member.MemberServiceApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T18:46:40.190609444+09:00 2026-12-03 09:46:40.190  INFO 1 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=3525fffe-2848-30ba-8e69-413f3c6e099b
+2026-12-03T18:46:40.782610477+09:00 2026-12-03 09:46:40.782  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-12-03T18:46:40.789539305+09:00 2026-12-03 09:46:40.789  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T18:46:40.789578755+09:00 2026-12-03 09:46:40.789  INFO 1 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+2026-12-03T18:46:40.996269641+09:00 2026-12-03 09:46:40.995  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T18:46:40.996336572+09:00 2026-12-03 09:46:40.996  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2927 ms
+2026-12-03T18:46:41.682009928+09:00 2026-12-03 09:46:41.681  INFO 1 --- [           main] o.s.b.a.e.web.ServletEndpointRegistrar   : Registered '/actuator/jolokia' to jolokia-actuator-endpoint
+2026-12-03T18:46:42.657931388+09:00 2026-12-03 09:46:42.657  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoint(s) beneath base path '/actuator'
+2026-12-03T18:46:43.487449954+09:00 2026-12-03 09:46:43.487  INFO 1 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-03T18:46:43.578880548+09:00 2026-12-03 09:46:43.578  WARN 1 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-03T18:46:43.669407044+09:00 2026-12-03 09:46:43.669  INFO 1 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-03T18:46:43.776170205+09:00 2026-12-03 09:46:43.774  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-03T18:46:43.784434204+09:00 2026-12-03 09:46:43.784  INFO 1 --- [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03T18:46:43.858644194+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-03T18:46:43.858673545+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-03T18:46:43.858687525+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-03T18:46:43.858689835+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-03T18:46:43.858692085+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-03T18:46:43.858694085+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-03T18:46:43.858696185+09:00 2026-12-03 09:46:43.858  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-03T18:46:44.507000978+09:00 2026-12-03 09:46:44.506  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-03T18:46:44.509165937+09:00 2026-12-03 09:46:44.508  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-03T18:46:44.510849530+09:00 2026-12-03 09:46:44.510  INFO 1 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-03T18:46:44.554223942+09:00 2026-12-03 09:46:44.553  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796291204553 with initial instances count: 2
+2026-12-03T18:46:44.555553353+09:00 2026-12-03 09:46:44.555  INFO 1 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MODULE-SVC-MEMBER with eureka with status UP
+2026-12-03T18:46:44.555759435+09:00 2026-12-03 09:46:44.555  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291204555, current=UP, previous=STARTING]
+2026-12-03T18:46:44.558609659+09:00 2026-12-03 09:46:44.558  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080: registering service...
+2026-12-03T18:46:44.572492275+09:00 2026-12-03 09:46:44.572  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-12-03T18:46:44.573315142+09:00 2026-12-03 09:46:44.573  INFO 1 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8080
+2026-12-03T18:46:44.661129646+09:00 2026-12-03 09:46:44.660  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - registration status: 204
+2026-12-03T18:46:44.987876414+09:00 2026-12-03 09:46:44.987  INFO 1 --- [           main] lab.member.MemberServiceApplication      : Started MemberServiceApplication in 8.095 seconds (JVM running for 8.934)
+2026-12-03T18:46:48.013983283+09:00 2026-12-03 09:46:48.013  INFO 1 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T18:46:48.014012143+09:00 2026-12-03 09:46:48.013  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T18:46:48.015196503+09:00 2026-12-03 09:46:48.014  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-03T18:46:48.094337824+09:00 2026-12-03 09:46:48.094  INFO 1 --- [nio-8080-exec-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=0 respBytes=598 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=76

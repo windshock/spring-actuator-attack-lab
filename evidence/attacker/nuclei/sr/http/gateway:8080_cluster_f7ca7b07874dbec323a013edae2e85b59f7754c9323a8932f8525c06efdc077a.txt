@@ -1,0 +1,20 @@
+[cluster-f7ca7b07874dbec323a013edae2e85b59f7754c9323a8932f8525c06efdc077a] Dumped HTTP request for http://gateway:8080/trace
+
+
+GET /trace HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Safari/605.6.19
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-f7ca7b07874dbec323a013edae2e85b59f7754c9323a8932f8525c06efdc077a] Dumped HTTP response http://gateway:8080/trace
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 136
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.586+00:00","path":"/trace","status":404,"error":"Not Found","message":null,"requestId":"cf69a381-350"}

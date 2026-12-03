@@ -1,0 +1,40 @@
+[cluster-7f6e6a6667c564d82273b2f5bf0ef7b4573481ad93bf33c31855e1a21d92419b] Dumped HTTP request for http://gateway:8080/caches
+
+
+GET /caches HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1.1 Mobile/15E148 Safari/604.1
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-7f6e6a6667c564d82273b2f5bf0ef7b4573481ad93bf33c31855e1a21d92419b] Dumped HTTP response http://gateway:8080/caches
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.872+00:00","path":"/caches","status":404,"error":"Not Found","message":null,"requestId":"094c7d89-403"}
+[cluster-7f6e6a6667c564d82273b2f5bf0ef7b4573481ad93bf33c31855e1a21d92419b] Dumped HTTP request for http://gateway:8080/actuator/caches
+
+
+GET /actuator/caches HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Whale/3.26.244.21 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-7f6e6a6667c564d82273b2f5bf0ef7b4573481ad93bf33c31855e1a21d92419b] Dumped HTTP response http://gateway:8080/actuator/caches
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 20
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"cacheManagers":{}}

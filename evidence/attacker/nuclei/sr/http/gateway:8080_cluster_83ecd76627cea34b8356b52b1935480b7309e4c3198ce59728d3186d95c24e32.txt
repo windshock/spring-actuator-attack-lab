@@ -1,0 +1,40 @@
+[cluster-83ecd76627cea34b8356b52b1935480b7309e4c3198ce59728d3186d95c24e32] Dumped HTTP request for http://gateway:8080/autoconfig
+
+
+GET /autoconfig HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/113.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-83ecd76627cea34b8356b52b1935480b7309e4c3198ce59728d3186d95c24e32] Dumped HTTP response http://gateway:8080/autoconfig
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 141
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.761+00:00","path":"/autoconfig","status":404,"error":"Not Found","message":null,"requestId":"2009eca3-432"}
+[cluster-83ecd76627cea34b8356b52b1935480b7309e4c3198ce59728d3186d95c24e32] Dumped HTTP request for http://gateway:8080/actuator/autoconfig
+
+
+GET /actuator/autoconfig HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686; rv:126.0) Gecko/20100101 Firefox/126.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-83ecd76627cea34b8356b52b1935480b7309e4c3198ce59728d3186d95c24e32] Dumped HTTP response http://gateway:8080/actuator/autoconfig
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 150
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.769+00:00","path":"/actuator/autoconfig","status":404,"error":"Not Found","message":null,"requestId":"90ae5e5d-443"}

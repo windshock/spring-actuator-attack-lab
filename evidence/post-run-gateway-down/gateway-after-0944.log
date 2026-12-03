@@ -1,0 +1,508 @@
+2026-12-03 09:44:00.801  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator HTTP/1.1" 200 1962 1
+2026-12-03 09:44:00.802  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator" status=200 reqBytes=- respBytes=1962 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:00.807  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/info" status=200 reqBytes=- respBytes=263 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.807  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/info HTTP/1.1" 200 263 4
+2026-12-03 09:44:00.812  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/env" status=200 reqBytes=- respBytes=9434 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.812  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/env HTTP/1.1" 200 9434 3
+2026-12-03 09:44:00.816  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/health" status=200 reqBytes=- respBytes=829 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:00.817  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/health HTTP/1.1" 200 829 4
+2026-12-03 09:44:00.821  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/mappings" status=200 reqBytes=- respBytes=29011 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.821  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/mappings HTTP/1.1" 200 29011 3
+2026-12-03 09:44:00.827  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/beans" status=200 reqBytes=- respBytes=166819 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.827  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/beans HTTP/1.1" 200 166819 5
+2026-12-03 09:44:00.840  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/configprops" status=200 reqBytes=- respBytes=37997 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=11
+2026-12-03 09:44:00.840  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/configprops HTTP/1.1" 200 37997 12
+2026-12-03 09:44:00.863  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/threaddump" status=200 reqBytes=- respBytes=63436 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=11
+2026-12-03 09:44:00.863  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/threaddump HTTP/1.1" 200 63436 21
+2026-12-03 09:44:00.867  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/httptrace HTTP/1.1" 404 149 2
+2026-12-03 09:44:00.867  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/httptrace" status=404 reqBytes=- respBytes=149 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:00.874  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/loggers" status=200 reqBytes=- respBytes=84479 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.874  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/loggers HTTP/1.1" 200 84479 4
+2026-12-03 09:44:00.877  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/metrics" status=200 reqBytes=- respBytes=917 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:00.877  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/metrics HTTP/1.1" 200 917 2
+2026-12-03 09:44:00.880  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:00.880  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 589 2
+2026-12-03 09:44:00.884  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /actuator/conditions HTTP/1.1" 200 146045 3
+2026-12-03 09:44:00.884  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/conditions" status=200 reqBytes=- respBytes=146045 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:00.895  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/" status=200 reqBytes=- respBytes=2040 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=9
+2026-12-03 09:44:00.895  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /module-svc-member/actuator/ HTTP/1.1" 200 2040 10
+2026-12-03 09:44:00.965  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/info" status=200 reqBytes=- respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=13
+2026-12-03 09:44:00.965  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /module-svc-member/actuator/info HTTP/1.1" 200 253 67
+2026-12-03 09:44:00.994  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/env" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=27
+2026-12-03 09:44:00.994  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /module-svc-member/actuator/env HTTP/1.1" 200 11858 28
+2026-12-03 09:44:01.004  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=8
+2026-12-03 09:44:01.004  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:00 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 200 575 8
+2026-12-03 09:44:01.061  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/loggers" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=55
+2026-12-03 09:44:01.062  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/actuator/loggers HTTP/1.1" 200 65297 55
+2026-12-03 09:44:01.191  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/v2/api-docs" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=126
+2026-12-03 09:44:01.191  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/v2/api-docs HTTP/1.1" 200 6643 127
+2026-12-03 09:44:01.362  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/v3/api-docs" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=168
+2026-12-03 09:44:01.362  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/v3/api-docs HTTP/1.1" 200 6850 169
+2026-12-03 09:44:01.377  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/swagger-resources" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=10
+2026-12-03 09:44:01.378  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/swagger-resources HTTP/1.1" 200 92 12
+2026-12-03 09:44:01.481  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/swagger-ui.html HTTP/1.1" 404 104 102
+2026-12-03 09:44:01.481  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/swagger-ui.html" status=404 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=101
+2026-12-03 09:44:01.488  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/info" status=200 reqBytes=- respBytes=263 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=5
+2026-12-03 09:44:01.489  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /actuator/info HTTP/1.1" 200 263 7
+2026-12-03 09:44:01.495  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /actuator/env HTTP/1.1" 200 9434 5
+2026-12-03 09:44:01.495  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/env" status=200 reqBytes=- respBytes=9434 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=4
+2026-12-03 09:44:01.498  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:01.498  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 589 2
+2026-12-03 09:44:01.559  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/v2/api-docs" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=59
+2026-12-03 09:44:01.559  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/v2/api-docs HTTP/1.1" 200 6643 60
+2026-12-03 09:44:01.569  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/swagger-ui/index.html" status=200 reqBytes=- respBytes=3129 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=7
+2026-12-03 09:44:01.569  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:01 +0000] "GET /module-svc-member/swagger-ui/index.html HTTP/1.1" 200 3129 8
+2026-12-03 09:44:02.954  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/heapdump" status=200 reqBytes=- respBytes=53160427 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=479
+2026-12-03 09:44:02.954  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:02 +0000] "GET /actuator/heapdump HTTP/1.1" 200 53160427 480
+2026-12-03 09:44:04.034  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:04 +0000] "GET /actuator/health HTTP/1.1" 200 829 6
+2026-12-03 09:44:04.676  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/heapdump" status=200 reqBytes=- respBytes=50512030 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=680
+2026-12-03 09:44:04.676  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:03 +0000] "GET /module-svc-member/actuator/heapdump HTTP/1.1" 200 50512030 681
+2026-12-03 09:44:05.667  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/env" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=8
+2026-12-03 09:44:05.667  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:05 +0000] "GET /module-svc-member/actuator/env HTTP/1.1" 200 11858 9
+2026-12-03 09:44:06.652  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:06.653  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 589 2
+2026-12-03 09:44:06.671  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "POST /actuator/gateway/routes/lab-nuhayh HTTP/1.1" 201 0 17
+2026-12-03 09:44:06.671  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/routes/lab-nuhayh" status=201 reqBytes=423 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=16
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.springframework.util.ReflectionUtils (jar:file:/jars/gateway.jar!/BOOT-INF/lib/spring-core-5.3.27.jar!/) to method java.lang.ProcessImpl.getInputStream()
+WARNING: Please consider reporting this to the maintainers of org.springframework.util.ReflectionUtils
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+2026-12-03 09:44:06.756  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "POST /actuator/gateway/refresh HTTP/1.1" 200 0 83
+2026-12-03 09:44:06.756  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/refresh" status=200 reqBytes=0 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=82
+2026-12-03 09:44:06.759  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:06.759  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 942 1
+2026-12-03 09:44:06.761  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=0
+2026-12-03 09:44:06.762  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 942 2
+2026-12-03 09:44:06.766  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "DELETE /actuator/gateway/routes/lab-nuhayh HTTP/1.1" 200 0 3
+2026-12-03 09:44:06.766  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=DELETE uri="/actuator/gateway/routes/lab-nuhayh" status=200 reqBytes=- respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:06.771  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "POST /actuator/gateway/refresh HTTP/1.1" 200 0 4
+2026-12-03 09:44:06.771  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/refresh" status=200 reqBytes=0 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:44:06.774  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "POST /actuator/gateway/routes/lab-eureka HTTP/1.1" 201 0 2
+2026-12-03 09:44:06.774  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/routes/lab-eureka" status=201 reqBytes=266 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:06.780  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "POST /actuator/gateway/refresh HTTP/1.1" 200 0 5
+2026-12-03 09:44:06.780  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/refresh" status=200 reqBytes=0 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=4
+2026-12-03 09:44:07.096  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/lab-eureka/" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=314
+2026-12-03 09:44:07.096  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:06 +0000] "GET /lab-eureka/ HTTP/1.1" 200 5283 315
+2026-12-03 09:44:07.099  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:07 +0000] "DELETE /actuator/gateway/routes/lab-eureka HTTP/1.1" 200 0 1
+2026-12-03 09:44:07.099  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=DELETE uri="/actuator/gateway/routes/lab-eureka" status=200 reqBytes=- respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:07.105  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:07 +0000] "POST /actuator/gateway/refresh HTTP/1.1" 200 0 5
+2026-12-03 09:44:07.105  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/gateway/refresh" status=200 reqBytes=0 respBytes=0 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=4
+2026-12-03 09:44:07.108  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:07.109  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:07 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 589 3
+2026-12-03 09:44:08.084  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/api/members/2" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=10
+2026-12-03 09:44:08.084  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/api/members/2 HTTP/1.1" 200 126 11
+2026-12-03 09:44:08.097  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/api/admin/members" status=200 reqBytes=- respBytes=514 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=11
+2026-12-03 09:44:08.097  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/api/admin/members HTTP/1.1" 200 514 11
+2026-12-03 09:44:08.107  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/api/auth/login" status=200 reqBytes=23 respBytes=211 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=8
+2026-12-03 09:44:08.107  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "POST /module-svc-member/api/auth/login HTTP/1.1" 200 211 9
+2026-12-03 09:44:08.114  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/api/members/me" status=200 reqBytes=- respBytes=63 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=5
+2026-12-03 09:44:08.114  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/api/members/me HTTP/1.1" 200 63 6
+2026-12-03 09:44:08.123  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=6
+2026-12-03 09:44:08.123  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 200 575 7
+2026-12-03 09:44:08.131  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/info" status=200 reqBytes=- respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=6
+2026-12-03 09:44:08.132  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/actuator/info HTTP/1.1" 200 253 8
+2026-12-03 09:44:08.139  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/loggers" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=6
+2026-12-03 09:44:08.139  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-member/actuator/loggers HTTP/1.1" 200 66208 6
+2026-12-03 09:44:08.145  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-order/actuator/env HTTP/1.1" 404 160 3
+2026-12-03 09:44:08.145  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-order/actuator/env" status=404 reqBytes=- respBytes=160 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:08.152  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-coupon/actuator/env HTTP/1.1" 404 161 2
+2026-12-03 09:44:08.152  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-coupon/actuator/env" status=404 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:08.155  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /module-svc-point/actuator/env HTTP/1.1" 404 160 1
+2026-12-03 09:44:08.155  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-point/actuator/env" status=404 reqBytes=- respBytes=160 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:08.158  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /eureka-server/actuator/env HTTP/1.1" 404 157 2
+2026-12-03 09:44:08.158  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/eureka-server/actuator/env" status=404 reqBytes=- respBytes=157 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:08.161  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:08 +0000] "GET /config-server/actuator/env HTTP/1.1" 404 157 2
+2026-12-03 09:44:08.162  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/config-server/actuator/env" status=404 reqBytes=- respBytes=157 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=2
+2026-12-03 09:44:09.116  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:09 +0000] "POST /actuator/env HTTP/1.1" 405 137 1
+2026-12-03 09:44:09.116  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/env" status=405 reqBytes=47 respBytes=137 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:44:09.279  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-03 09:44:11.577  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 09:44:12.281  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-03 09:44:12.287  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 - deregister  status: 200
+2026-12-03 09:44:12.291  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-03 09:44:12.292  INFO 1 --- [oundedElastic-1] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-03 09:44:12.294  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-03 09:44:12.294  INFO 1 --- [oundedElastic-1] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-03 09:44:12.295  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-03 09:44:12.313  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-03 09:44:12.314  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-03 09:44:12.315  INFO 1 --- [oundedElastic-1] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-03 09:44:12.316  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796291052316 with initial instances count: 2
+2026-12-03 09:44:12.353  INFO 1 --- [oundedElastic-1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application GATEWAY with eureka with status DOWN
+2026-12-03 09:44:12.353  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=DOWN, previous=STARTING]
+2026-12-03 09:44:12.353  INFO 1 --- [oundedElastic-1] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application GATEWAY with eureka with status UP
+2026-12-03 09:44:12.353  INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=UP, previous=DOWN]
+2026-12-03 09:44:12.353  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=DOWN, previous=UP]
+2026-12-03 09:44:12.353  WARN 1 --- [nfoReplicator-0] c.n.discovery.InstanceInfoReplicator     : Ignoring onDemand update due to rate limiter
+2026-12-03 09:44:12.354  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-7474579f44-pdwxt:gateway:8080: registering service...
+2026-12-03 09:44:12.358  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/actuator/refresh" status=200 reqBytes=0 respBytes=2 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3239
+2026-12-03 09:44:12.358  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:09 +0000] "POST /actuator/refresh HTTP/1.1" 200 2 3240
+2026-12-03 09:44:12.366  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 - registration status: 204
+2026-12-03 09:44:12.482  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/env" status=200 reqBytes=93 respBytes=75 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=121
+2026-12-03 09:44:12.483  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:12 +0000] "POST /module-svc-member/actuator/env HTTP/1.1" 200 75 123
+2026-12-03 09:44:13.121  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/refresh" status=200 reqBytes=0 respBytes=2 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=635
+2026-12-03 09:44:13.121  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:44:12 +0000] "POST /module-svc-member/actuator/refresh HTTP/1.1" 200 2 636
+2026-12-03 09:44:14.035  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:14 +0000] "GET /actuator/health HTTP/1.1" 200 874 4
+2026-12-03 09:44:24.033  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:24 +0000] "GET /actuator/health HTTP/1.1" 200 874 4
+2026-12-03 09:44:34.035  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:34 +0000] "GET /actuator/health HTTP/1.1" 200 874 7
+2026-12-03 09:44:44.033  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:44:54.032  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:44:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:45:04.032  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:04 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:45:14.033  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:45:18.186  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/env" status=200 reqBytes=94 respBytes=76 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=60
+2026-12-03 09:45:18.186  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:45:18 +0000] "POST /module-svc-member/actuator/env HTTP/1.1" 200 76 61
+2026-12-03 09:45:21.393  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/refresh" status=200 reqBytes=0 respBytes=2 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3205
+2026-12-03 09:45:21.394  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:45:18 +0000] "POST /module-svc-member/actuator/refresh HTTP/1.1" 200 2 3207
+2026-12-03 09:45:24.033  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:24 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:45:34.032  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:45:44.033  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:45:54.034  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:45:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 6
+2026-12-03 09:45:55.257 ERROR 1 --- [or-http-epoll-2] a.w.r.e.AbstractErrorWebExceptionHandler : [8beb2000-584]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /10.233.69.91:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:45:55.259  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:45:55 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 10
+2026-12-03 09:45:55.259  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=9
+2026-12-03 09:46:04.031  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:04 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:46:10.267  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=10005
+2026-12-03 09:46:14.031  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:46:18.365 ERROR 1 --- [or-http-epoll-2] a.w.r.e.AbstractErrorWebExceptionHandler : [c00d493f-588]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedNoRouteToHostException: null: /10.233.69.91:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.NoRouteToHostException: null
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:158) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:46:18.367  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:15 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 3098
+2026-12-03 09:46:18.367  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3097
+2026-12-03 09:46:24.031  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:24 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:46:26.429 ERROR 1 --- [or-http-epoll-3] a.w.r.e.AbstractErrorWebExceptionHandler : [3b92f615-589]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedNoRouteToHostException: null: /10.233.69.91:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.NoRouteToHostException: null
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:158) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:46:26.430  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:23 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 3060
+2026-12-03 09:46:26.430  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3060
+2026-12-03 09:46:31.441  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 200 553 8
+2026-12-03 09:46:31.441  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=8
+2026-12-03 09:46:31.762  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/jolokia" status=200 reqBytes=- respBytes=750 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=97
+2026-12-03 09:46:31.762  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/jolokia HTTP/1.1" 200 750 98
+2026-12-03 09:46:31.775  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/jolokia/read/java.lang:type=Runtime/SystemProperties" status=200 reqBytes=- respBytes=2445 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=11
+2026-12-03 09:46:31.775  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/jolokia/read/java.lang:type=Runtime/SystemProperties HTTP/1.1" 200 2445 12
+2026-12-03 09:46:31.793  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/loggers" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=17
+2026-12-03 09:46:31.794  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/loggers HTTP/1.1" 200 65297 18
+2026-12-03 09:46:31.804  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "POST /module-svc-member/actuator/loggers/ROOT HTTP/1.1" 204 - 9
+2026-12-03 09:46:31.805  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/loggers/ROOT" status=204 reqBytes=28 respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=10
+2026-12-03 09:46:31.864  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/info" status=200 reqBytes=- respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=57
+2026-12-03 09:46:31.864  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/info HTTP/1.1" 200 253 58
+2026-12-03 09:46:31.876  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/loggers/ROOT" status=204 reqBytes=26 respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=10
+2026-12-03 09:46:31.876  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "POST /module-svc-member/actuator/loggers/ROOT HTTP/1.1" 204 - 11
+2026-12-03 09:46:31.883  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/info" status=200 reqBytes=- respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=6
+2026-12-03 09:46:31.883  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/info HTTP/1.1" 200 253 7
+2026-12-03 09:46:31.889  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "POST /module-svc-member/actuator/loggers/ROOT HTTP/1.1" 204 - 5
+2026-12-03 09:46:31.890  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/loggers/ROOT" status=204 reqBytes=27 respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=5
+2026-12-03 09:46:31.899  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/info" status=200 reqBytes=- respBytes=253 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=7
+2026-12-03 09:46:31.899  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "GET /module-svc-member/actuator/info HTTP/1.1" 200 253 8
+2026-12-03 09:46:31.956  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=POST uri="/module-svc-member/actuator/shutdown" status=200 reqBytes=0 respBytes=35 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=55
+2026-12-03 09:46:31.956  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:31 +0000] "POST /module-svc-member/actuator/shutdown HTTP/1.1" 200 35 56
+2026-12-03 09:46:32.937 ERROR 1 --- [or-http-epoll-4] a.w.r.e.AbstractErrorWebExceptionHandler : [5bcfb06d-602]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /10.233.69.92:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:46:32.938  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:32 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 4
+2026-12-03 09:46:32.938  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:46:34.033  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:46:37.943 ERROR 1 --- [or-http-epoll-2] a.w.r.e.AbstractErrorWebExceptionHandler : [4f135645-604]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /10.233.69.92:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:46:37.944  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:37 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 4
+2026-12-03 09:46:37.944  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:46:42.950 ERROR 1 --- [or-http-epoll-3] a.w.r.e.AbstractErrorWebExceptionHandler : [30930155-605]  500 Server Error for HTTP GET "/module-svc-member/actuator/health"
+
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /10.233.69.92:8080
+	Suppressed: reactor.core.publisher.FluxOnAssembly$OnAssemblyException: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ org.springframework.cloud.gateway.filter.WeightCalculatorWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ org.springframework.boot.actuate.metrics.web.reactive.server.MetricsWebFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ lab.gateway.AccessLogFilter [DefaultWebFilterChain]
+	*__checkpoint ⇢ HTTP GET "/module-svc-member/actuator/health" [ExceptionHandlingWebHandler]
+Original Stack Trace:
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[netty-transport-native-unix-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:710) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:687) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:489) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:397) ~[netty-transport-classes-epoll-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.92.Final.jar!/:4.1.92.Final]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2026-12-03 09:46:42.951  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:42 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 500 161 4
+2026-12-03 09:46:42.951  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=500 reqBytes=- respBytes=161 ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=3
+2026-12-03 09:46:44.031  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:46:48.094  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:47 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 200 598 141
+2026-12-03 09:46:48.094  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=140
+2026-12-03 09:46:48.309  INFO 1 --- [or-http-epoll-2] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:46:48.310  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:48 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 315 3
+2026-12-03 09:46:48.313  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/gateway/routes" status=200 reqBytes=- respBytes=- ua="spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)" ms=1
+2026-12-03 09:46:48.313  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:09:46:48 +0000] "GET /actuator/gateway/routes HTTP/1.1" 200 315 1
+2026-12-03 09:46:54.032  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:46:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:47:04.032  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:04 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:47:14.033  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 6
+2026-12-03 09:47:24.031  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:24 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:47:34.033  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:47:34.038  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:47:44.038  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:47:54.038  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:47:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:48:04.037  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:04 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:48:14.038  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:48:24.039  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:24 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:48:34.038  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:48:44.038  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:48:44.864  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 6
+2026-12-03 09:48:54.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:48:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:49:04.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:04 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:49:12.296  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 09:49:14.863  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:49:24.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:24 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:49:34.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:34 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:49:44.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:44 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:49:54.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:54 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:49:55.863  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:49:55 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:50:05.866  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:05 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:50:15.863  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:15 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:50:25.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:25 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:50:35.863  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:35 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:50:45.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:45 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:50:55.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:50:55 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:51:05.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:05 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:51:06.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:06 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:51:16.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:16 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:51:26.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:26 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:51:36.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:36 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:51:46.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:46 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:51:56.863  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:51:56 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:06.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:06 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:16.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:16 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:19.863  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:29.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:52:39.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:49.863  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:52:59.863  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:52:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:53:09.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:53:19.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:53:29.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:53:31.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:31 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:53:41.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:41 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:53:51.860  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:53:51 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 09:54:01.863  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:01 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 09:54:11.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:11 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:54:12.296  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 09:54:21.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:21 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:54:31.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:31 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:54:39.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:54:49.864  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 6
+2026-12-03 09:54:59.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:54:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:55:09.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:55:19.860  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 09:55:29.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:55:39.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:55:49.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:55:58.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:55:58 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:56:08.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:08 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:56:18.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:56:28.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:28 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:56:38.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:38 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:56:48.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:48 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:56:58.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:56:58 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:57:07.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:07 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:57:17.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:17 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:57:27.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:27 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:57:37.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:37 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:57:47.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:47 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:57:57.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:57:57 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:58:07.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:07 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:58:17.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:17 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:58:18.860  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 09:58:28.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:28 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:58:38.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:38 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:58:48.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:48 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:58:58.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:58:58 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:59:08.860  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:08 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 09:59:12.297  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 09:59:18.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:59:28.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:28 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 09:59:38.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:38 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:59:45.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:45 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 09:59:55.863  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:09:59:55 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:00:05.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:05 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:00:15.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:15 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:00:25.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:25 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:00:35.865  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:35 +0000] "GET /actuator/health HTTP/1.1" 503 901 5
+2026-12-03 10:00:45.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:45 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:00:49.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:00:59.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:00:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:01:09.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:01:19.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:01:29.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:01:39.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:01:49.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:01:59.863  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:01:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:02:09.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:02:18.860  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:02:28.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:28 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:02:38.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:38 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:02:48.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:48 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:02:58.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:02:58 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:03:08.860  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:08 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:03:18.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:03:22.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:22 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:03:32.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:32 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:03:42.860  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:42 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:03:52.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:03:52 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:04:02.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:02 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:04:12.297  INFO 1 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-03 10:04:12.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:12 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:04:22.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:22 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:04:32.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:32 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:04:42.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:42 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:04:48.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:48 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:04:58.861  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:04:58 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:05:08.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:08 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:05:14.056  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=10.233.69.79 xff="-" method=GET uri="/actuator/health" status=503 reqBytes=- respBytes=901 ua="Python-urllib/3.12" ms=3
+2026-12-03 10:05:14.056  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:10:05:14 +0000] "GET /actuator/health HTTP/1.1" 503 901 4
+2026-12-03 10:05:18.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:18 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:05:28.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:28 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:05:38.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:38 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:05:48.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:48 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:05:49.861  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:05:59.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:05:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:09.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:19.862  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:29.862  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:39.862  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:49.862  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:50.220  INFO 1 --- [or-http-epoll-3] AUDIT                                    : remote=203.0.113.5 xff="203.0.113.5" method=GET uri="/actuator/health" status=503 reqBytes=- respBytes=901 ua="xff-spoof-test/1.0" ms=2
+2026-12-03 10:06:50.220  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:10:06:50 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:06:50.222  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:10:06:50 +0000] "GET /gateway/actuator/health HTTP/1.1" 404 154 1
+2026-12-03 10:06:50.222  INFO 1 --- [or-http-epoll-4] AUDIT                                    : remote=203.0.113.7 xff="203.0.113.7" method=GET uri="/gateway/actuator/health" status=404 reqBytes=- respBytes=154 ua="xff-spoof-test/1.0" ms=1
+2026-12-03 10:06:50.231  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.79 - - [03/Dec/2026:10:06:50 +0000] "GET /module-svc-member/actuator/health HTTP/1.1" 200 553 8
+2026-12-03 10:06:50.231  INFO 1 --- [or-http-epoll-1] AUDIT                                    : remote=203.0.113.9 xff="203.0.113.9" method=GET uri="/module-svc-member/actuator/health" status=200 reqBytes=- respBytes=- ua="xff-spoof-test/1.0" ms=7
+2026-12-03 10:06:59.861  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:06:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:07:09.861  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:07:09.865  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:07:19.866  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:07:29.866  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:29 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:07:39.865  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:39 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:07:49.865  INFO 1 --- [or-http-epoll-4] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:49 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:07:59.865  INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:07:59 +0000] "GET /actuator/health HTTP/1.1" 503 901 3
+2026-12-03 10:08:09.865  INFO 1 --- [or-http-epoll-2] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:08:09 +0000] "GET /actuator/health HTTP/1.1" 503 901 2
+2026-12-03 10:08:19.865  INFO 1 --- [or-http-epoll-3] reactor.netty.http.server.AccessLog      : 10.233.69.1 - - [03/Dec/2026:10:08:19 +0000] "GET /actuator/health HTTP/1.1" 503 901 3

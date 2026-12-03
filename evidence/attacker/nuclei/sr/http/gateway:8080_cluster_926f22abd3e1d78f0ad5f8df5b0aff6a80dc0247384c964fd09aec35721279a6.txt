@@ -1,0 +1,40 @@
+[cluster-926f22abd3e1d78f0ad5f8df5b0aff6a80dc0247384c964fd09aec35721279a6] Dumped HTTP request for http://gateway:8080/pentaho/api/userrolelist/systemRoles?require-cfg.js
+
+
+GET /pentaho/api/userrolelist/systemRoles?require-cfg.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US; rv:1.9.1.2) Gecko/20090729 Firefox/3.5.2 (.NET CLR 3.5.30729)
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-926f22abd3e1d78f0ad5f8df5b0aff6a80dc0247384c964fd09aec35721279a6] Dumped HTTP response http://gateway:8080/pentaho/api/userrolelist/systemRoles?require-cfg.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 167
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.854+00:00","path":"/pentaho/api/userrolelist/systemRoles","status":404,"error":"Not Found","message":null,"requestId":"b586a880-452"}
+[cluster-926f22abd3e1d78f0ad5f8df5b0aff6a80dc0247384c964fd09aec35721279a6] Dumped HTTP request for http://gateway:8080/api/userrolelist/systemRoles?require-cfg.js
+
+
+GET /api/userrolelist/systemRoles?require-cfg.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-926f22abd3e1d78f0ad5f8df5b0aff6a80dc0247384c964fd09aec35721279a6] Dumped HTTP response http://gateway:8080/api/userrolelist/systemRoles?require-cfg.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 159
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.864+00:00","path":"/api/userrolelist/systemRoles","status":404,"error":"Not Found","message":null,"requestId":"0b4d0157-461"}

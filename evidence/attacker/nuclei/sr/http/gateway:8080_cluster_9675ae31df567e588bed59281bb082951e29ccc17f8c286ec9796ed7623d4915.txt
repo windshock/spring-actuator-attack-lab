@@ -1,0 +1,20 @@
+[cluster-9675ae31df567e588bed59281bb082951e29ccc17f8c286ec9796ed7623d4915] Dumped HTTP request for http://gateway:8080/jeecg-boot/
+
+
+GET /jeecg-boot/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64; rv:126.0) Gecko/20100101 Firefox/126.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-9675ae31df567e588bed59281bb082951e29ccc17f8c286ec9796ed7623d4915] Dumped HTTP response http://gateway:8080/jeecg-boot/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 142
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.088+00:00","path":"/jeecg-boot/","status":404,"error":"Not Found","message":null,"requestId":"00571247-288"}

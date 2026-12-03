@@ -1,0 +1,5 @@
+PodReadyToStartContainers	True	2026-12-03T09:39:03Z
+Initialized	True	2026-12-03T09:39:02Z
+Ready	False	2026-12-03T09:47:34Z
+ContainersReady	False	2026-12-03T09:47:34Z
+PodScheduled	True	2026-12-03T09:39:02Z

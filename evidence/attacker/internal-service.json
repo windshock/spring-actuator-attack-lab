@@ -1,0 +1,64 @@
+{
+  "calls": [
+    {
+      "method": "GET",
+      "path": "/module-svc-member/api/members/2",
+      "status": 200,
+      "bytes": 126,
+      "body": "{\"id\":2,\"loginId\":\"hong\",\"name\":\"홍길동\",\"phone\":\"010-0000-0002\",\"email\":\"hong@lab.example\",\"grade\":\"GOLD\",\"dormant\":false}",
+      "note": "회원 1건 조회 (ID 만으로)"
+    },
+    {
+      "method": "GET",
+      "path": "/module-svc-member/api/admin/members",
+      "status": 200,
+      "bytes": 514,
+      "body": "[{\"id\":1,\"loginId\":\"labadmin\",\"name\":\"관리자\",\"phone\":\"010-0000-0001\",\"email\":\"admin@lab.example\",\"grade\":\"ADMIN\",\"dormant\":false},{\"id\":2,\"loginId\":\"hong\",\"name\":\"홍길동\",\"phone\":\"010-0000-0002\",\"email\":\"hong@lab.example\",\"grade\":\"GOLD\",\"dormant\":false},{\"id\":3,\"loginId\":\"kim\",\"name\":\"김영희\",\"phone\":\"010-0000-0103\",\"email\":\"kim@lab.example\",\"grade\":\"SILVER\",\"dormant\":false},{\"id\":4,\"loginId\":\"lee\",\"name\":\"이철수\",\"phone\":\"010-0000-0104\",\"email\":\"lee@lab.example\",\"grade\":\"BRONZE\",\"dormant\":true}]",
+      "note": "숨겨진 관리자 API: 전체 회원 목록"
+    },
+    {
+      "method": "POST",
+      "path": "/module-svc-member/api/auth/login",
+      "status": 200,
+      "bytes": 211,
+      "body": "{\"result\":\"SUCCESS\",\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsYWJhZG1pbiIsIm1pZCI6MSwiaWF0IjoxNzk2MjkxMDQ4LCJleHAiOjE3OTYyOTI4NDh9.IDhtG6HDqIjTA9iiMnfK458OB8QxLZXKIYUwSwlwQOI\",\"memberId\":1}",
+      "note": "로그인 → JWT 발급"
+    },
+    {
+      "method": "GET",
+      "path": "/module-svc-member/api/members/me",
+      "status": 200,
+      "bytes": 63,
+      "body": "{\"result\":\"OK\",\"grade\":\"ADMIN\",\"name\":\"관리자\",\"memberId\":1}",
+      "note": "발급받은 JWT 사용"
+    },
+    {
+      "method": "GET",
+      "path": "/module-svc-member/actuator/health",
+      "status": 200,
+      "bytes": 575,
+      "note": "actuator via service id"
+    },
+    {
+      "method": "GET",
+      "path": "/module-svc-member/actuator/info",
+      "status": 200,
+      "bytes": 253,
+      "note": "actuator via service id"
+    },
+    {
+      "method": "GET",
+      "path": "/module-svc-member/actuator/loggers",
+      "status": 200,
+      "bytes": 66208,
+      "note": "actuator via service id"
+    }
+  ],
+  "guessed_services": {
+    "module-svc-order": 404,
+    "module-svc-coupon": 404,
+    "module-svc-point": 404,
+    "eureka-server": 404,
+    "config-server": 404
+  }
+}

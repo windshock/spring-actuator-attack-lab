@@ -1,0 +1,40 @@
+[cluster-317cca993d2393721c7ecd185decc796113a92a0ecff0f2439715382d4aef1f5] Dumped HTTP request for http://gateway:8080/flyway
+
+
+GET /flyway HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-317cca993d2393721c7ecd185decc796113a92a0ecff0f2439715382d4aef1f5] Dumped HTTP response http://gateway:8080/flyway
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.670+00:00","path":"/flyway","status":404,"error":"Not Found","message":null,"requestId":"27166c85-418"}
+[cluster-317cca993d2393721c7ecd185decc796113a92a0ecff0f2439715382d4aef1f5] Dumped HTTP request for http://gateway:8080/actuator/flyway
+
+
+GET /actuator/flyway HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.1
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-317cca993d2393721c7ecd185decc796113a92a0ecff0f2439715382d4aef1f5] Dumped HTTP response http://gateway:8080/actuator/flyway
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 146
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.680+00:00","path":"/actuator/flyway","status":404,"error":"Not Found","message":null,"requestId":"23ece905-424"}

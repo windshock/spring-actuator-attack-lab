@@ -1,0 +1,88 @@
+2026-12-03T18:39:05.366433027+09:00 
+2026-12-03T18:39:05.366498517+09:00   .   ____          _            __ _ _
+2026-12-03T18:39:05.366507088+09:00  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-03T18:39:05.366509298+09:00 ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-03T18:39:05.366511678+09:00  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-03T18:39:05.366525938+09:00   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-03T18:39:05.366533118+09:00  =========|_|==============|___/=/_/_/_/
+2026-12-03T18:39:05.366959551+09:00  :: Spring Boot ::               (v2.6.15)
+2026-12-03T18:39:05.366964381+09:00 
+2026-12-03T18:39:05.480788364+09:00 2026-12-03 09:39:05.479  INFO 1 --- [           main] lab.eureka.EurekaServerApplication       : Starting EurekaServerApplication using Java 11.0.33.1 on eureka-server-79cffc77ff-bkrnc with PID 1 (/jars/eureka-server.jar started by root in /)
+2026-12-03T18:39:05.481383459+09:00 2026-12-03 09:39:05.481  INFO 1 --- [           main] lab.eureka.EurekaServerApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T18:39:07.389226352+09:00 2026-12-03 09:39:07.388  INFO 1 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=372cda6f-c003-3f46-a6ae-711c88e5f2b3
+2026-12-03T18:39:08.055385934+09:00 2026-12-03 09:39:08.055  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8761 (http)
+2026-12-03T18:39:08.065695429+09:00 2026-12-03 09:39:08.065  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T18:39:08.065990932+09:00 2026-12-03 09:39:08.065  INFO 1 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+2026-12-03T18:39:08.180069288+09:00 2026-12-03 09:39:08.179  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T18:39:08.180097118+09:00 2026-12-03 09:39:08.179  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2600 ms
+2026-12-03T18:39:09.653480970+09:00 2026-12-03 09:39:09.653  INFO 1 --- [           main] c.s.j.s.i.a.WebApplicationImpl           : Initiating Jersey application, version 'Jersey: 1.19.4 05/24/2017 03:20 PM'
+2026-12-03T18:39:09.770365729+09:00 2026-12-03 09:39:09.769  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2026-12-03T18:39:09.770483750+09:00 2026-12-03 09:39:09.770  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2026-12-03T18:39:10.155541172+09:00 2026-12-03 09:39:10.155  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2026-12-03T18:39:10.155575892+09:00 2026-12-03 09:39:10.155  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2026-12-03T18:39:11.890229750+09:00 2026-12-03 09:39:11.889  INFO 1 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses Jersey
+2026-12-03T18:39:12.054963335+09:00 2026-12-03 09:39:12.054  WARN 1 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-03T18:39:12.075887079+09:00 2026-12-03 09:39:12.075  INFO 1 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-03T18:39:12.099392674+09:00 2026-12-03 09:39:12.099  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-03T18:39:12.099445884+09:00 2026-12-03 09:39:12.099  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-12-03T18:39:12.156178815+09:00 2026-12-03 09:39:12.155  INFO 1 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796290752154 with initial instances count: 0
+2026-12-03T18:39:12.188330570+09:00 2026-12-03 09:39:12.187  INFO 1 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-12-03T18:39:12.189945684+09:00 2026-12-03 09:39:12.189  INFO 1 --- [           main] c.n.eureka.cluster.PeerEurekaNodes       : Adding new peer nodes [http://localhost:8761/eureka/]
+2026-12-03T18:39:12.552495019+09:00 2026-12-03 09:39:12.552  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2026-12-03T18:39:12.552533369+09:00 2026-12-03 09:39:12.552  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2026-12-03T18:39:12.552536029+09:00 2026-12-03 09:39:12.552  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2026-12-03T18:39:12.552549259+09:00 2026-12-03 09:39:12.552  INFO 1 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2026-12-03T18:39:12.800107911+09:00 2026-12-03 09:39:12.799  INFO 1 --- [           main] c.n.eureka.cluster.PeerEurekaNodes       : Replica node URL:  http://localhost:8761/eureka/
+2026-12-03T18:39:12.853116001+09:00 2026-12-03 09:39:12.852  INFO 1 --- [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-12-03T18:39:12.855057587+09:00 2026-12-03 09:39:12.854  INFO 1 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-12-03T18:39:12.865222902+09:00 2026-12-03 09:39:12.864  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-03T18:39:12.954852864+09:00 2026-12-03 09:39:12.954  INFO 1 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application EUREKA-SERVER with eureka with status UP
+2026-12-03T18:39:12.957960780+09:00 2026-12-03 09:39:12.956  INFO 1 --- [       Thread-8] o.s.c.n.e.server.EurekaServerBootstrap   : Setting the eureka configuration..
+2026-12-03T18:39:12.965983327+09:00 2026-12-03 09:39:12.965  INFO 1 --- [       Thread-8] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-12-03T18:39:12.966208148+09:00 2026-12-03 09:39:12.966  INFO 1 --- [       Thread-8] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-12-03T18:39:12.966294959+09:00 2026-12-03 09:39:12.966  INFO 1 --- [       Thread-8] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-12-03T18:39:12.966300539+09:00 2026-12-03 09:39:12.966  INFO 1 --- [       Thread-8] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-12-03T18:39:12.966446800+09:00 2026-12-03 09:39:12.966  INFO 1 --- [       Thread-8] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-12-03T18:39:12.973987933+09:00 2026-12-03 09:39:12.973  INFO 1 --- [       Thread-8] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-12-03T18:39:12.978722612+09:00 2026-12-03 09:39:12.978  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8761 (http) with context path ''
+2026-12-03T18:39:12.979238716+09:00 2026-12-03 09:39:12.979  INFO 1 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-12-03T18:39:13.058189150+09:00 2026-12-03 09:39:13.057  INFO 1 --- [           main] lab.eureka.EurekaServerApplication       : Started EurekaServerApplication in 8.693 seconds (JVM running for 9.648)
+2026-12-03T18:39:34.095339493+09:00 2026-12-03 09:39:34.095  INFO 1 --- [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T18:39:34.095447654+09:00 2026-12-03 09:39:34.095  INFO 1 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T18:39:34.097276370+09:00 2026-12-03 09:39:34.097  INFO 1 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-03T18:39:37.385736406+09:00 2026-12-03 09:39:37.385  WARN 1 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: cancel failed because Lease is not registered for: MODULE-SVC-MEMBER/module-svc-member-7b9c45b58d-9bm8k:module-svc-member:8080
+2026-12-03T18:39:37.385785747+09:00 2026-12-03 09:39:37.385  INFO 1 --- [nio-8761-exec-2] c.n.eureka.resources.InstanceResource    : Not Found (Cancel): MODULE-SVC-MEMBER - module-svc-member-7b9c45b58d-9bm8k:module-svc-member:8080
+2026-12-03T18:39:39.479924783+09:00 2026-12-03 09:39:39.479  WARN 1 --- [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: cancel failed because Lease is not registered for: GATEWAY/gateway-555db5b86b-z49s2:gateway:8080
+2026-12-03T18:39:39.479955733+09:00 2026-12-03 09:39:39.479  INFO 1 --- [nio-8761-exec-5] c.n.eureka.resources.InstanceResource    : Not Found (Cancel): GATEWAY - gateway-555db5b86b-z49s2:gateway:8080
+2026-12-03T18:39:42.336539719+09:00 2026-12-03 09:39:42.336  WARN 1 --- [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: GATEWAY - gateway-7474579f44-pdwxt:gateway:8080
+2026-12-03T18:39:42.336585970+09:00 2026-12-03 09:39:42.336  WARN 1 --- [nio-8761-exec-7] c.n.eureka.resources.InstanceResource    : Not Found (Renew): GATEWAY - gateway-7474579f44-pdwxt:gateway:8080
+2026-12-03T18:39:42.390498727+09:00 2026-12-03 09:39:42.390  INFO 1 --- [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 with status UP (replication=false)
+2026-12-03T18:39:42.982768276+09:00 2026-12-03 09:39:42.982  INFO 1 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 with status UP (replication=true)
+2026-12-03T18:39:42.984253978+09:00 2026-12-03 09:39:42.983  WARN 1 --- [nio-8761-exec-3] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: MODULE-SVC-MEMBER - module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:39:42.984340429+09:00 2026-12-03 09:39:42.984  WARN 1 --- [nio-8761-exec-3] c.n.eureka.resources.InstanceResource    : Not Found (Renew): MODULE-SVC-MEMBER - module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:39:42.990292529+09:00 2026-12-03 09:39:42.990  INFO 1 --- [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=false)
+2026-12-03T18:39:43.500712980+09:00 2026-12-03 09:39:43.500  INFO 1 --- [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=true)
+2026-12-03T18:40:12.968406114+09:00 2026-12-03 09:40:12.968  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:41:12.967985229+09:00 2026-12-03 09:41:12.967  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:42:12.968553352+09:00 2026-12-03 09:42:12.968  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:43:12.967837164+09:00 2026-12-03 09:43:12.967  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:44:12.285714019+09:00 2026-12-03 09:44:12.285  INFO 1 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 (replication=false)
+2026-12-03T18:44:12.365812943+09:00 2026-12-03 09:44:12.365  INFO 1 --- [nio-8761-exec-5] c.n.e.registry.AbstractInstanceRegistry  : Registered instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 with status DOWN (replication=false)
+2026-12-03T18:44:12.796352742+09:00 2026-12-03 09:44:12.796  INFO 1 --- [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 (replication=true)
+2026-12-03T18:44:12.796537193+09:00 2026-12-03 09:44:12.796  INFO 1 --- [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance GATEWAY/gateway-7474579f44-pdwxt:gateway:8080 with status DOWN (replication=true)
+2026-12-03T18:44:12.968255446+09:00 2026-12-03 09:44:12.967  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:44:13.086447136+09:00 2026-12-03 09:44:13.086  INFO 1 --- [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 (replication=false)
+2026-12-03T18:44:13.552752252+09:00 2026-12-03 09:44:13.552  WARN 1 --- [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: MODULE-SVC-MEMBER - module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:44:13.552788733+09:00 2026-12-03 09:44:13.552  WARN 1 --- [nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Renew): MODULE-SVC-MEMBER - module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:44:13.553039154+09:00 2026-12-03 09:44:13.552  WARN 1 --- [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: cancel failed because Lease is not registered for: MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:44:13.553145225+09:00 2026-12-03 09:44:13.553  INFO 1 --- [nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Cancel): MODULE-SVC-MEMBER - module-svc-member-86968548bb-nx7h8:module-svc-member:8080
+2026-12-03T18:44:13.554553177+09:00 2026-12-03 09:44:13.554  WARN 1 --- [get_localhost-9] c.n.eureka.cluster.ReplicationTask       : The replication of task MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080:Heartbeat@localhost failed with response code 404
+2026-12-03T18:44:13.554568117+09:00 2026-12-03 09:44:13.554  WARN 1 --- [get_localhost-9] c.netflix.eureka.cluster.PeerEurekaNode  : MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080:Heartbeat@localhost: missing entry.
+2026-12-03T18:44:13.554727599+09:00 2026-12-03 09:44:13.554  WARN 1 --- [get_localhost-9] c.netflix.eureka.cluster.PeerEurekaNode  : MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080:Heartbeat@localhost: cannot find instance id module-svc-member-86968548bb-nx7h8:module-svc-member:8080 and hence replicating the instance with status UP
+2026-12-03T18:44:13.554883370+09:00 2026-12-03 09:44:13.554  WARN 1 --- [get_localhost-9] c.n.eureka.cluster.ReplicationTask       : The replication of task MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080:Cancel@localhost failed with response code 404
+2026-12-03T18:44:13.554939691+09:00 2026-12-03 09:44:13.554  WARN 1 --- [get_localhost-9] c.netflix.eureka.cluster.PeerEurekaNode  : MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080:Cancel@localhost: missing entry.
+2026-12-03T18:44:14.065076699+09:00 2026-12-03 09:44:14.064  INFO 1 --- [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=true)
+2026-12-03T18:45:12.968233781+09:00 2026-12-03 09:45:12.967  INFO 1 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-12-03T18:45:21.456130975+09:00 2026-12-03 09:45:21.455  INFO 1 --- [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=false)
+2026-12-03T18:45:21.460561491+09:00 2026-12-03 09:45:21.460  INFO 1 --- [nio-8761-exec-1] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=false)
+2026-12-03T18:45:21.965134464+09:00 2026-12-03 09:45:21.964  INFO 1 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance MODULE-SVC-MEMBER/module-svc-member-86968548bb-nx7h8:module-svc-member:8080 with status UP (replication=true)

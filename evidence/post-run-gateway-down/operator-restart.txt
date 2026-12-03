@@ -1,0 +1,10 @@
+restart at 10:10:42Z
+Waiting for deployment "gateway" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "gateway" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "gateway" rollout to finish: 1 old replicas are pending termination...
+deployment "gateway" successfully rolled out
+gateway health via Service: 200 {"status":"UP","components":{"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","details":{"services":["module-svc-member"]}},"eureka":{"description":"Eureka discovery client has not yet successfully connected to a Eureka server","status":"UP","details":{"applications":{"MODULE-SVC-MEMBER":1}}}}},"diskSpace":{"status":"UP","details":{"total":34292629504,"free":17337143296,"threshold":10485760,"exists":true}},"livenessState":{"status":"UP"},"ping":{"status":"UP"},"reactiveDiscoveryClients":{"status":"UP","components":{"Simple Reactive Discovery Client":{"status":"UP","details":{"services":[]}},"Spring Cloud Eureka Reactive Discovery Client":{"status":"UP","details":{"services":["module-svc-member"]}}}},"readinessState":{"status":"UP"},"refreshScope":{"status":"UP"}},"groups":["liveness","readiness"]}
+GATEWAY gateway-85c7dccc64-xg5bk:gateway:8080 status=UP ip=10.233.69.93
+GATEWAY gateway-7474579f44-pdwxt:gateway:8080 status=DOWN ip=10.233.69.90
+MODULE-SVC-MEMBER module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 status=UP ip=10.233.69.92
+member via gateway: 200

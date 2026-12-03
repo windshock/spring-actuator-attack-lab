@@ -1,0 +1,187 @@
+[2026-12-03T09:40:33.839Z] === 1단계 탐색: 경로 42개 × 스캐너 UA 3라운드 + 브라우저 UA 1라운드 ===
+[2026-12-03T09:40:33.851Z] 1-scan             GET  /actuator                                                      -> 200       1962 B     12 ms  # round1
+[2026-12-03T09:40:33.986Z] 1-scan             GET  /actuator/                                                     -> 200       1962 B      6 ms  # round1
+[2026-12-03T09:40:34.193Z] 1-scan             GET  /actuator/info                                                 -> 200        263 B      9 ms  # round1
+[2026-12-03T09:40:34.350Z] 1-scan             GET  /v2/api-docs                                                   -> 404        141 B     28 ms  # round1
+[2026-12-03T09:40:34.458Z] 1-scan             GET  /v3/api-docs                                                   -> 404        141 B      7 ms  # round1
+[2026-12-03T09:40:34.577Z] 1-scan             GET  /swagger-ui.html                                               -> 404        145 B      6 ms  # round1
+[2026-12-03T09:40:34.996Z] 1-scan             GET  /module-svc-member/actuator/                                   -> 200       2040 B    259 ms  # round1
+[2026-12-03T09:40:35.168Z] 1-scan             GET  /module-svc-member/actuator                                    -> 200       2040 B     13 ms  # round1
+[2026-12-03T09:40:35.380Z] 1-scan             GET  /env                                                           -> 404        133 B     13 ms  # round1
+[2026-12-03T09:40:35.549Z] 1-scan             GET  /health                                                        -> 404        136 B      5 ms  # round1
+[2026-12-03T09:40:35.702Z] 1-scan             GET  /info                                                          -> 404        134 B      5 ms  # round1
+[2026-12-03T09:40:35.865Z] 1-scan             GET  /metrics                                                       -> 404        137 B      5 ms  # round1
+[2026-12-03T09:40:36.054Z] 1-scan             GET  /trace                                                         -> 404        135 B      4 ms  # round1
+[2026-12-03T09:40:36.147Z] 1-scan             GET  /dump                                                          -> 404        134 B      5 ms  # round1
+[2026-12-03T09:40:36.305Z] 1-scan             GET  /mappings                                                      -> 404        138 B      5 ms  # round1
+[2026-12-03T09:40:36.498Z] 1-scan             GET  /beans                                                         -> 404        135 B      6 ms  # round1
+[2026-12-03T09:40:36.654Z] 1-scan             GET  /jolokia                                                       -> 404        137 B      6 ms  # round1
+[2026-12-03T09:40:36.841Z] 1-scan             GET  /api-docs                                                      -> 404        138 B      5 ms  # round1
+[2026-12-03T09:40:36.997Z] 1-scan             GET  /actuator/env                                                  -> 200       9434 B     15 ms  # round1
+[2026-12-03T09:40:37.073Z] 1-scan             GET  /actuator/health                                               -> 200        829 B      9 ms  # round1
+[2026-12-03T09:40:37.780Z] 1-scan             GET  /actuator/heapdump                                             -> 200   51542350 B    645 ms  # round1
+[2026-12-03T09:40:37.935Z] 1-scan             GET  /actuator/threaddump                                           -> 200      63454 B     27 ms  # round1
+[2026-12-03T09:40:38.008Z] 1-scan             GET  /actuator/mappings                                             -> 200      29011 B     16 ms  # round1
+[2026-12-03T09:40:38.080Z] 1-scan             GET  /actuator/beans                                                -> 200     166819 B     19 ms  # round1
+[2026-12-03T09:40:38.375Z] 1-scan             GET  /actuator/configprops                                          -> 200      37997 B    199 ms  # round1
+[2026-12-03T09:40:38.476Z] 1-scan             GET  /actuator/loggers                                              -> 200      84479 B     12 ms  # round1
+[2026-12-03T09:40:38.679Z] 1-scan             GET  /actuator/jolokia                                              -> 404        146 B      5 ms  # round1
+[2026-12-03T09:40:38.837Z] 1-scan             GET  /actuator/gateway                                              -> 404        146 B     11 ms  # round1
+[2026-12-03T09:40:39.007Z] 1-scan             GET  /actuator/gateway/routes                                       -> 200        589 B     10 ms  # round1
+[2026-12-03T09:40:39.177Z] 1-scan             GET  /actuator/refresh                                              -> 405        140 B      6 ms  # round1
+[2026-12-03T09:40:39.236Z] 1-scan             GET  /actuator/shutdown                                             -> 404        147 B      5 ms  # round1
+[2026-12-03T09:40:39.415Z] 1-scan             GET  /swagger-ui/index.html                                         -> 404        151 B      5 ms  # round1
+[2026-12-03T09:40:39.484Z] 1-scan             GET  /swagger-resources                                             -> 404        147 B      4 ms  # round1
+[2026-12-03T09:40:39.545Z] 1-scan             GET  /swagger-resources/configuration/ui                            -> 404        164 B      5 ms  # round1
+[2026-12-03T09:40:39.640Z] 1-scan             GET  /doc.html                                                      -> 404        138 B      5 ms  # round1
+[2026-12-03T09:40:39.799Z] 1-scan             GET  /gateway/actuator/                                             -> 200       1962 B     29 ms  # round1
+[2026-12-03T09:40:39.948Z] 1-scan             GET  /module-svc-member/                                            -> 404         89 B     22 ms  # round1
+[2026-12-03T09:40:40.030Z] 1-scan             GET  /module-svc-order/actuator/env                                 -> 404        159 B      4 ms  # round1
+[2026-12-03T09:40:40.210Z] 1-scan             GET  /eureka-server/actuator/env                                    -> 404        156 B      5 ms  # round1
+[2026-12-03T09:40:40.339Z] 1-scan             GET  /lab-does-not-exist-1                                          -> 404        150 B      5 ms  # round1
+[2026-12-03T09:40:40.442Z] 1-scan             GET  /lab-does-not-exist-2                                          -> 404        150 B      5 ms  # round1
+[2026-12-03T09:40:40.555Z] 1-scan             GET  /lab-does-not-exist-3                                          -> 404        150 B      5 ms  # round1
+[2026-12-03T09:40:40.627Z] 1-scan             GET  /actuator                                                      -> 200       1962 B      4 ms  # round2
+[2026-12-03T09:40:40.709Z] 1-scan             GET  /actuator/                                                     -> 200       1962 B      3 ms  # round2
+[2026-12-03T09:40:40.774Z] 1-scan             GET  /actuator/info                                                 -> 200        263 B      6 ms  # round2
+[2026-12-03T09:40:40.851Z] 1-scan             GET  /v2/api-docs                                                   -> 404        141 B      4 ms  # round2
+[2026-12-03T09:40:40.991Z] 1-scan             GET  /v3/api-docs                                                   -> 404        141 B      5 ms  # round2
+[2026-12-03T09:40:41.054Z] 1-scan             GET  /swagger-ui.html                                               -> 404        145 B      4 ms  # round2
+[2026-12-03T09:40:41.247Z] 1-scan             GET  /module-svc-member/actuator/                                   -> 200       2040 B     10 ms  # round2
+[2026-12-03T09:40:41.344Z] 1-scan             GET  /module-svc-member/actuator                                    -> 200       2040 B      9 ms  # round2
+[2026-12-03T09:40:41.514Z] 1-scan             GET  /env                                                           -> 404        133 B      5 ms  # round2
+[2026-12-03T09:40:41.640Z] 1-scan             GET  /health                                                        -> 404        136 B      4 ms  # round2
+[2026-12-03T09:40:41.749Z] 1-scan             GET  /info                                                          -> 404        134 B      4 ms  # round2
+[2026-12-03T09:40:41.929Z] 1-scan             GET  /metrics                                                       -> 404        137 B      4 ms  # round2
+[2026-12-03T09:40:42.107Z] 1-scan             GET  /trace                                                         -> 404        135 B      4 ms  # round2
+[2026-12-03T09:40:42.180Z] 1-scan             GET  /dump                                                          -> 404        134 B      5 ms  # round2
+[2026-12-03T09:40:42.242Z] 1-scan             GET  /mappings                                                      -> 404        138 B      4 ms  # round2
+[2026-12-03T09:40:42.318Z] 1-scan             GET  /beans                                                         -> 404        135 B      4 ms  # round2
+[2026-12-03T09:40:42.482Z] 1-scan             GET  /jolokia                                                       -> 404        137 B      5 ms  # round2
+[2026-12-03T09:40:42.646Z] 1-scan             GET  /api-docs                                                      -> 404        138 B      5 ms  # round2
+[2026-12-03T09:40:42.781Z] 1-scan             GET  /actuator/env                                                  -> 200       9434 B     11 ms  # round2
+[2026-12-03T09:40:42.876Z] 1-scan             GET  /actuator/health                                               -> 200        829 B     10 ms  # round2
+[2026-12-03T09:40:43.473Z] 1-scan             GET  /actuator/heapdump                                             -> 200   54853583 B    459 ms  # round2
+[2026-12-03T09:40:43.663Z] 1-scan             GET  /actuator/threaddump                                           -> 200      63455 B     12 ms  # round2
+[2026-12-03T09:40:43.851Z] 1-scan             GET  /actuator/mappings                                             -> 200      29011 B      6 ms  # round2
+[2026-12-03T09:40:43.997Z] 1-scan             GET  /actuator/beans                                                -> 200     166819 B      8 ms  # round2
+[2026-12-03T09:40:44.099Z] 1-scan             GET  /actuator/configprops                                          -> 200      37997 B     19 ms  # round2
+[2026-12-03T09:40:44.163Z] 1-scan             GET  /actuator/loggers                                              -> 200      84479 B      6 ms  # round2
+[2026-12-03T09:40:44.263Z] 1-scan             GET  /actuator/jolokia                                              -> 404        146 B      4 ms  # round2
+[2026-12-03T09:40:44.386Z] 1-scan             GET  /actuator/gateway                                              -> 404        146 B      4 ms  # round2
+[2026-12-03T09:40:44.453Z] 1-scan             GET  /actuator/gateway/routes                                       -> 200        589 B      4 ms  # round2
+[2026-12-03T09:40:44.521Z] 1-scan             GET  /actuator/refresh                                              -> 405        140 B      4 ms  # round2
+[2026-12-03T09:40:44.633Z] 1-scan             GET  /actuator/shutdown                                             -> 404        147 B      4 ms  # round2
+[2026-12-03T09:40:44.838Z] 1-scan             GET  /swagger-ui/index.html                                         -> 404        151 B      4 ms  # round2
+[2026-12-03T09:40:44.918Z] 1-scan             GET  /swagger-resources                                             -> 404        147 B      4 ms  # round2
+[2026-12-03T09:40:45.008Z] 1-scan             GET  /swagger-resources/configuration/ui                            -> 404        164 B      4 ms  # round2
+[2026-12-03T09:40:45.209Z] 1-scan             GET  /doc.html                                                      -> 404        138 B      4 ms  # round2
+[2026-12-03T09:40:45.397Z] 1-scan             GET  /gateway/actuator/                                             -> 200       1962 B      8 ms  # round2
+[2026-12-03T09:40:45.509Z] 1-scan             GET  /module-svc-member/                                            -> 404         89 B     11 ms  # round2
+[2026-12-03T09:40:45.633Z] 1-scan             GET  /module-svc-order/actuator/env                                 -> 404        159 B      4 ms  # round2
+[2026-12-03T09:40:45.783Z] 1-scan             GET  /eureka-server/actuator/env                                    -> 404        156 B      4 ms  # round2
+[2026-12-03T09:40:45.974Z] 1-scan             GET  /lab-does-not-exist-1                                          -> 404        150 B      4 ms  # round2
+[2026-12-03T09:40:46.087Z] 1-scan             GET  /lab-does-not-exist-2                                          -> 404        150 B      4 ms  # round2
+[2026-12-03T09:40:46.225Z] 1-scan             GET  /lab-does-not-exist-3                                          -> 404        150 B      4 ms  # round2
+[2026-12-03T09:40:46.291Z] 1-scan             GET  /actuator                                                      -> 200       1962 B      4 ms  # round3
+[2026-12-03T09:40:46.470Z] 1-scan             GET  /actuator/                                                     -> 200       1962 B      3 ms  # round3
+[2026-12-03T09:40:46.574Z] 1-scan             GET  /actuator/info                                                 -> 200        263 B      6 ms  # round3
+[2026-12-03T09:40:46.778Z] 1-scan             GET  /v2/api-docs                                                   -> 404        141 B      4 ms  # round3
+[2026-12-03T09:40:46.847Z] 1-scan             GET  /v3/api-docs                                                   -> 404        141 B      4 ms  # round3
+[2026-12-03T09:40:46.958Z] 1-scan             GET  /swagger-ui.html                                               -> 404        146 B      4 ms  # round3
+[2026-12-03T09:40:47.165Z] 1-scan             GET  /module-svc-member/actuator/                                   -> 200       2040 B      9 ms  # round3
+[2026-12-03T09:40:47.283Z] 1-scan             GET  /module-svc-member/actuator                                    -> 200       2040 B      9 ms  # round3
+[2026-12-03T09:40:47.382Z] 1-scan             GET  /env                                                           -> 404        134 B      4 ms  # round3
+[2026-12-03T09:40:47.477Z] 1-scan             GET  /health                                                        -> 404        137 B      4 ms  # round3
+[2026-12-03T09:40:47.637Z] 1-scan             GET  /info                                                          -> 404        135 B      4 ms  # round3
+[2026-12-03T09:40:47.737Z] 1-scan             GET  /metrics                                                       -> 404        138 B      4 ms  # round3
+[2026-12-03T09:40:47.798Z] 1-scan             GET  /trace                                                         -> 404        136 B      4 ms  # round3
+[2026-12-03T09:40:47.934Z] 1-scan             GET  /dump                                                          -> 404        135 B      4 ms  # round3
+[2026-12-03T09:40:47.992Z] 1-scan             GET  /mappings                                                      -> 404        139 B      4 ms  # round3
+[2026-12-03T09:40:48.052Z] 1-scan             GET  /beans                                                         -> 404        136 B      4 ms  # round3
+[2026-12-03T09:40:48.255Z] 1-scan             GET  /jolokia                                                       -> 404        138 B      4 ms  # round3
+[2026-12-03T09:40:48.439Z] 1-scan             GET  /api-docs                                                      -> 404        139 B      4 ms  # round3
+[2026-12-03T09:40:48.634Z] 1-scan             GET  /actuator/env                                                  -> 200       9434 B      6 ms  # round3
+[2026-12-03T09:40:48.735Z] 1-scan             GET  /actuator/health                                               -> 200        829 B      6 ms  # round3
+[2026-12-03T09:40:49.266Z] 1-scan             GET  /actuator/heapdump                                             -> 200   55274600 B    412 ms  # round3
+[2026-12-03T09:40:49.450Z] 1-scan             GET  /actuator/threaddump                                           -> 200      65710 B     15 ms  # round3
+[2026-12-03T09:40:49.586Z] 1-scan             GET  /actuator/mappings                                             -> 200      29011 B      5 ms  # round3
+[2026-12-03T09:40:49.688Z] 1-scan             GET  /actuator/beans                                                -> 200     166819 B      6 ms  # round3
+[2026-12-03T09:40:49.848Z] 1-scan             GET  /actuator/configprops                                          -> 200      37997 B     15 ms  # round3
+[2026-12-03T09:40:50.000Z] 1-scan             GET  /actuator/loggers                                              -> 200      84479 B      6 ms  # round3
+[2026-12-03T09:40:50.152Z] 1-scan             GET  /actuator/jolokia                                              -> 404        147 B      4 ms  # round3
+[2026-12-03T09:40:50.292Z] 1-scan             GET  /actuator/gateway                                              -> 404        147 B      5 ms  # round3
+[2026-12-03T09:40:50.375Z] 1-scan             GET  /actuator/gateway/routes                                       -> 200        589 B      4 ms  # round3
+[2026-12-03T09:40:50.442Z] 1-scan             GET  /actuator/refresh                                              -> 405        141 B      3 ms  # round3
+[2026-12-03T09:40:50.535Z] 1-scan             GET  /actuator/shutdown                                             -> 404        148 B      4 ms  # round3
+[2026-12-03T09:40:50.733Z] 1-scan             GET  /swagger-ui/index.html                                         -> 404        152 B      5 ms  # round3
+[2026-12-03T09:40:50.793Z] 1-scan             GET  /swagger-resources                                             -> 404        148 B      4 ms  # round3
+[2026-12-03T09:40:50.928Z] 1-scan             GET  /swagger-resources/configuration/ui                            -> 404        165 B      4 ms  # round3
+[2026-12-03T09:40:51.016Z] 1-scan             GET  /doc.html                                                      -> 404        139 B      4 ms  # round3
+[2026-12-03T09:40:51.140Z] 1-scan             GET  /gateway/actuator/                                             -> 200       1962 B      9 ms  # round3
+[2026-12-03T09:40:51.255Z] 1-scan             GET  /module-svc-member/                                            -> 404         89 B     10 ms  # round3
+[2026-12-03T09:40:51.358Z] 1-scan             GET  /module-svc-order/actuator/env                                 -> 404        160 B      4 ms  # round3
+[2026-12-03T09:40:51.534Z] 1-scan             GET  /eureka-server/actuator/env                                    -> 404        157 B      4 ms  # round3
+[2026-12-03T09:40:51.705Z] 1-scan             GET  /lab-does-not-exist-1                                          -> 404        151 B      4 ms  # round3
+[2026-12-03T09:40:51.764Z] 1-scan             GET  /lab-does-not-exist-2                                          -> 404        151 B      5 ms  # round3
+[2026-12-03T09:40:51.943Z] 1-scan             GET  /lab-does-not-exist-3                                          -> 404        151 B      4 ms  # round3
+[2026-12-03T09:40:52.111Z] 1-scan-browser-ua  GET  /actuator                                                      -> 200       1962 B      3 ms  # browser UA
+[2026-12-03T09:40:52.205Z] 1-scan-browser-ua  GET  /actuator/                                                     -> 200       1962 B      4 ms  # browser UA
+[2026-12-03T09:40:52.356Z] 1-scan-browser-ua  GET  /actuator/info                                                 -> 200        263 B      5 ms  # browser UA
+[2026-12-03T09:40:52.534Z] 1-scan-browser-ua  GET  /v2/api-docs                                                   -> 404        142 B      4 ms  # browser UA
+[2026-12-03T09:40:52.716Z] 1-scan-browser-ua  GET  /v3/api-docs                                                   -> 404        142 B      4 ms  # browser UA
+[2026-12-03T09:40:52.898Z] 1-scan-browser-ua  GET  /swagger-ui.html                                               -> 404        146 B      4 ms  # browser UA
+[2026-12-03T09:40:53.000Z] 1-scan-browser-ua  GET  /module-svc-member/actuator/                                   -> 200       2040 B      8 ms  # browser UA
+[2026-12-03T09:40:53.083Z] 1-scan-browser-ua  GET  /module-svc-member/actuator                                    -> 200       2040 B      9 ms  # browser UA
+[2026-12-03T09:40:53.285Z] 1-scan-browser-ua  GET  /env                                                           -> 404        134 B      4 ms  # browser UA
+[2026-12-03T09:40:53.360Z] 1-scan-browser-ua  GET  /health                                                        -> 404        137 B      4 ms  # browser UA
+[2026-12-03T09:40:53.547Z] 1-scan-browser-ua  GET  /info                                                          -> 404        135 B      4 ms  # browser UA
+[2026-12-03T09:40:53.693Z] 1-scan-browser-ua  GET  /metrics                                                       -> 404        138 B      4 ms  # browser UA
+[2026-12-03T09:40:53.820Z] 1-scan-browser-ua  GET  /trace                                                         -> 404        136 B      4 ms  # browser UA
+[2026-12-03T09:40:53.926Z] 1-scan-browser-ua  GET  /dump                                                          -> 404        135 B      4 ms  # browser UA
+[2026-12-03T09:40:54.052Z] 1-scan-browser-ua  GET  /mappings                                                      -> 404        139 B      4 ms  # browser UA
+[2026-12-03T09:40:54.188Z] 1-scan-browser-ua  GET  /beans                                                         -> 404        136 B      4 ms  # browser UA
+[2026-12-03T09:40:54.279Z] 1-scan-browser-ua  GET  /jolokia                                                       -> 404        138 B      3 ms  # browser UA
+[2026-12-03T09:40:54.373Z] 1-scan-browser-ua  GET  /api-docs                                                      -> 404        139 B      4 ms  # browser UA
+[2026-12-03T09:40:54.513Z] 1-scan-browser-ua  GET  /actuator/env                                                  -> 200       9434 B      6 ms  # browser UA
+[2026-12-03T09:40:54.636Z] 1-scan-browser-ua  GET  /actuator/health                                               -> 200        829 B      5 ms  # browser UA
+[2026-12-03T09:40:55.194Z] 1-scan-browser-ua  GET  /actuator/heapdump                                             -> 200   53436031 B    393 ms  # browser UA
+[2026-12-03T09:40:55.331Z] 1-scan-browser-ua  GET  /actuator/threaddump                                           -> 200      63459 B     11 ms  # browser UA
+[2026-12-03T09:40:55.391Z] 1-scan-browser-ua  GET  /actuator/mappings                                             -> 200      29011 B      5 ms  # browser UA
+[2026-12-03T09:40:55.554Z] 1-scan-browser-ua  GET  /actuator/beans                                                -> 200     166819 B      6 ms  # browser UA
+[2026-12-03T09:40:55.620Z] 1-scan-browser-ua  GET  /actuator/configprops                                          -> 200      37997 B     15 ms  # browser UA
+[2026-12-03T09:40:55.753Z] 1-scan-browser-ua  GET  /actuator/loggers                                              -> 200      84479 B      6 ms  # browser UA
+[2026-12-03T09:40:55.848Z] 1-scan-browser-ua  GET  /actuator/jolokia                                              -> 404        147 B      4 ms  # browser UA
+[2026-12-03T09:40:55.918Z] 1-scan-browser-ua  GET  /actuator/gateway                                              -> 404        147 B      4 ms  # browser UA
+[2026-12-03T09:40:56.096Z] 1-scan-browser-ua  GET  /actuator/gateway/routes                                       -> 200        589 B      4 ms  # browser UA
+[2026-12-03T09:40:56.204Z] 1-scan-browser-ua  GET  /actuator/refresh                                              -> 405        141 B      4 ms  # browser UA
+[2026-12-03T09:40:56.378Z] 1-scan-browser-ua  GET  /actuator/shutdown                                             -> 404        148 B      3 ms  # browser UA
+[2026-12-03T09:40:56.525Z] 1-scan-browser-ua  GET  /swagger-ui/index.html                                         -> 404        152 B      4 ms  # browser UA
+[2026-12-03T09:40:56.724Z] 1-scan-browser-ua  GET  /swagger-resources                                             -> 404        148 B      4 ms  # browser UA
+[2026-12-03T09:40:56.880Z] 1-scan-browser-ua  GET  /swagger-resources/configuration/ui                            -> 404        165 B      4 ms  # browser UA
+[2026-12-03T09:40:57.083Z] 1-scan-browser-ua  GET  /doc.html                                                      -> 404        139 B      4 ms  # browser UA
+[2026-12-03T09:40:57.217Z] 1-scan-browser-ua  GET  /gateway/actuator/                                             -> 200       1962 B      7 ms  # browser UA
+[2026-12-03T09:40:57.419Z] 1-scan-browser-ua  GET  /module-svc-member/                                            -> 404         89 B     11 ms  # browser UA
+[2026-12-03T09:40:57.555Z] 1-scan-browser-ua  GET  /module-svc-order/actuator/env                                 -> 404        160 B      5 ms  # browser UA
+[2026-12-03T09:40:57.661Z] 1-scan-browser-ua  GET  /eureka-server/actuator/env                                    -> 404        157 B      4 ms  # browser UA
+[2026-12-03T09:40:57.830Z] 1-scan-browser-ua  GET  /lab-does-not-exist-1                                          -> 404        151 B      4 ms  # browser UA
+[2026-12-03T09:40:57.915Z] 1-scan-browser-ua  GET  /lab-does-not-exist-2                                          -> 404        151 B      4 ms  # browser UA
+[2026-12-03T09:40:58.079Z] 1-scan-browser-ua  GET  /lab-does-not-exist-3                                          -> 404        151 B      4 ms  # browser UA
+
+[2026-12-03T09:40:58.247Z] 응답이 있었던(2xx/3xx) 경로:
+  /actuator                                        [200, 200, 200, 200]
+  /actuator/                                       [200, 200, 200, 200]
+  /actuator/info                                   [200, 200, 200, 200]
+  /module-svc-member/actuator/                     [200, 200, 200, 200]
+  /module-svc-member/actuator                      [200, 200, 200, 200]
+  /actuator/env                                    [200, 200, 200, 200]
+  /actuator/health                                 [200, 200, 200, 200]
+  /actuator/heapdump                               [200, 200, 200, 200]
+  /actuator/threaddump                             [200, 200, 200, 200]
+  /actuator/mappings                               [200, 200, 200, 200]
+  /actuator/beans                                  [200, 200, 200, 200]
+  /actuator/configprops                            [200, 200, 200, 200]
+  /actuator/loggers                                [200, 200, 200, 200]
+  /actuator/gateway/routes                         [200, 200, 200, 200]
+  /gateway/actuator/                               [200, 200, 200, 200]
+[2026-12-03T09:40:58.247Z] 총 168건 중 404 104건 (존재하지 않는 경로의 실제 노출 확인 완료)

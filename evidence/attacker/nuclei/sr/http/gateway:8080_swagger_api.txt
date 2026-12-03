@@ -1,0 +1,2280 @@
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui.html
+
+
+GET /api/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[a1f6b3ac-185] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.yml
+
+
+GET /api/swagger.yml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.54
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.yml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[ce40161c-184] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-docs/swagger.yaml
+
+
+GET /api-docs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux i686; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-docs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[b864d3ef-183] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/v1/swagger.json
+
+
+GET /swagger/v1/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.5.23
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/v1/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[b61ad999-182] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs/swagger.yaml
+
+
+GET /api/api-docs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs/swagger.yaml
+
+
+GET /api/api-docs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/swagger.json
+
+
+GET /api/swagger-ui/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[e0063760-186] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[ee12a5ac-188] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[8b94b90b-187] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/swagger.json
+
+
+GET /api/swagger-ui/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[6375c09b-191] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/swagger.yaml
+
+
+GET /api/swagger-ui/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:87.0) Gecko/20100101 Firefox/87.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[7a1d9d1c-189] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs/swagger.yaml
+
+
+GET /api/apidocs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.108 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[ccbbdd89-190] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/swagger.yaml
+
+
+GET /api/swagger-ui/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[1cd424d6-192] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs/swagger.json
+
+
+GET /api/apidocs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:122.0) Gecko/20100101 Firefox/122.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/doc.json
+
+
+GET /api/doc.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.3.18
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[3fc06c76-193] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/doc.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[8d17d605-194] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs
+
+
+GET /api/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 13.0) AppleWebKit/617.28 (KHTML, like Gecko) Version/17.0 Safari/617.28
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[311b8525-197] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs/swagger.json
+
+
+GET /api/apidocs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.81 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/api-docs
+
+
+GET /api/swagger-ui/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[aa7481d7-196] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[f1ff6ac7-195] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/static/index.html
+
+
+GET /api/swagger/static/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.88 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/static/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[9c0b0ce4-200] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs
+
+
+GET /api/apidocs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs/swagger.yaml
+
+
+GET /api/apidocs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[c7f596af-198] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[e6758b43-201] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger
+
+
+GET /api/swagger HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14.0) AppleWebKit/618.25.8 (KHTML, like Gecko) Version/17.3 Safari/618.25.8
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[5692c6d1-199] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-resources
+
+
+GET /api/swagger-resources HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-resources/restservices/v2/api-docs
+
+
+GET /api/swagger-resources/restservices/v2/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.45
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-resources
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[39f7b1f6-202] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-resources/restservices/v2/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[6f88fc57-203] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/__swagger__/
+
+
+GET /api/__swagger__/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/_swagger_/
+
+
+GET /api/_swagger_/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui/api-docs
+
+
+GET /api/swagger-ui/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/spec/swagger.json
+
+
+GET /api/spec/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686; rv:126.0) Gecko/20100101 Firefox/126.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/__swagger__/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[10dbfc91-205] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/_swagger_/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[8116eeed-207] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/spec/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[93da29f4-206] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[63b72b92-204] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/__swagger__/
+
+
+GET /__swagger__/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36 Edge/16.16299
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/__swagger__/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[3800da3a-208] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/doc.json
+
+
+GET /api/doc.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/spec/swagger.yaml
+
+
+GET /api/spec/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/doc.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[6f745f2b-211] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/spec/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[0448afcc-209] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/ui/index
+
+
+GET /api/swagger/ui/index HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/ui/index
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[7c133c60-210] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/_swagger_/
+
+
+GET /_swagger_/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/v1/swagger-ui/swagger.json
+
+
+GET /api/v1/swagger-ui/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_4) AppleWebKit/537.36 (KHTML, like Gecko) 			Chrome/55.0.2883.95 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/v1/swagger-ui/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[319b92e3-213] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/_swagger_/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[1eae6b2c-212] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/v1/swagger-ui/swagger.yaml
+
+
+GET /api/v1/swagger-ui/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.4.25
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/v1/swagger-ui/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[a9fabfab-214] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs
+
+
+GET /api/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[43ba74c8-215] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docu
+
+
+GET /docu HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-resources/restservices/v2/api-docs
+
+
+GET /swagger-resources/restservices/v2/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11_3_7; en) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.7 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-resources/restservices/v2/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[7a1ce9a7-216] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/docu
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[bf2093a4-217] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger_doc.json
+
+
+GET /api/swagger_doc.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2.1 Safari/605.7.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger_doc.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:03 UTC 2026</div><div>[5d93ffb5-218] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/apidocs
+
+
+GET /api/apidocs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/apidocs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[88fbcfc5-219] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docs/
+
+
+GET /docs/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.9.26
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/docs/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[3acea50a-220] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docs
+
+
+GET /docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[2ec38db0-222] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-doc
+
+
+GET /api-doc HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-doc
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[0972cf6f-224] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger
+
+
+GET /swagger HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.7.23
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[201b158a-223] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger
+
+
+GET /api/swagger HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Ubuntu; Linux i686; rv:126.0) Gecko/20100101 Firefox/126.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[999cf44b-225] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/static/index.html
+
+
+GET /api/swagger/static/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686; rv:121.0) Gecko/20100101 Firefox/121.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/doc/
+
+
+GET /doc/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) LoiLoNote/25.0.1 Version/17.4.1 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/static/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[d57dec70-228] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/springfox.js
+
+
+GET /swagger-ui/springfox.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/doc/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[5d519ecf-226] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/springfox.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[ee61ebb5-227] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui-standalone-preset.js
+
+
+GET /swagger-ui/swagger-ui-standalone-preset.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.14; rv:109.0) Gecko/20100101 Firefox/115.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui-standalone-preset.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[4756fd2a-229] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/webjars/swagger-ui/index.html
+
+
+GET /webjars/swagger-ui/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_2_8; en) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.2 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/webjars/swagger-ui/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[54951b9d-231] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui/swagger-ui-bundle.js
+
+
+GET /swagger-ui/swagger-ui/swagger-ui-bundle.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686; rv:121.0) Gecko/20100101 Firefox/121.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-resources
+
+
+GET /api/swagger-resources HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/webjars/swagger-ui/swagger-ui-bundle.js
+
+
+GET /webjars/swagger-ui/swagger-ui-bundle.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/webjars/swagger-ui/swagger-ui-bundle.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[fe23453e-232] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-resources
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[00bf9c39-230] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui/swagger-ui-bundle.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[03507edc-233] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-resources/restservices/v2/api-docs
+
+
+GET /api/swagger-resources/restservices/v2/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-resources/restservices/v2/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[836c4a34-234] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/__swagger__/
+
+
+GET /api/__swagger__/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/__swagger__/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[e1ea445f-235] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/_swagger_/
+
+
+GET /api/_swagger_/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/_swagger_/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[edf3f94b-236] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/spec/swagger.json
+
+
+GET /api/spec/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/spec/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[4eb48ea7-237] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/spec/swagger.yaml
+
+
+GET /api/spec/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:84.0) Gecko/20100101 Firefox/84.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/spec/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[7f1b2311-238] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/ui/index
+
+
+GET /api/swagger/ui/index HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/ui/index
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[2c74068d-239] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/__swagger__/
+
+
+GET /__swagger__/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/__swagger__/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[51370c27-240] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/_swagger_/
+
+
+GET /_swagger_/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/_swagger_/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[d31373c9-241] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/v1/swagger-ui/swagger.json
+
+
+GET /api/v1/swagger-ui/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/v1/swagger-ui/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[a5280d23-242] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/v1/swagger-ui/swagger.yaml
+
+
+GET /api/v1/swagger-ui/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:125.0) Gecko/20100101 Firefox/125.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/v1/swagger-ui/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[81b2ce28-243] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-resources/restservices/v2/api-docs
+
+
+GET /swagger-resources/restservices/v2/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-resources/restservices/v2/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[61dfe068-244] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger_doc.json
+
+
+GET /api/swagger_doc.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Mobile/15E148 Safari/604.1
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger_doc.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[92b990e0-245] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docu
+
+
+GET /docu HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/docu
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[74574096-246] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docs
+
+
+GET /docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[e9944098-247] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/docs/
+
+
+GET /docs/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/docs/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[687aa96b-248] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger
+
+
+GET /swagger HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[80a7a47f-249] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-doc
+
+
+GET /api-doc HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.11; rv:78.0) Gecko/20100101 Firefox/78.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-doc
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[311d01b6-250] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/doc/
+
+
+GET /doc/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/doc/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[e707bee6-251] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/springfox.js
+
+
+GET /swagger-ui/springfox.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/springfox.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[03a375b5-252] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui-standalone-preset.js
+
+
+GET /swagger-ui/swagger-ui-standalone-preset.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.2; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui-standalone-preset.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[c3eb1cf7-253] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui/swagger-ui-bundle.js
+
+
+GET /swagger-ui/swagger-ui/swagger-ui-bundle.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui/swagger-ui-bundle.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[df5cbbb7-254] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/webjars/swagger-ui/swagger-ui-bundle.js
+
+
+GET /webjars/swagger-ui/swagger-ui-bundle.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/webjars/swagger-ui/swagger-ui-bundle.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[2149e062-255] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/webjars/swagger-ui/index.html
+
+
+GET /webjars/swagger-ui/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux i686; rv:126.0) Gecko/20100101 Firefox/126.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/webjars/swagger-ui/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:04 UTC 2026</div><div>[caf79199-256] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/v1/swagger.json
+
+
+GET /swagger/v1/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/v1/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[db2d2483-260] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/doc
+
+
+GET /api/doc HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/doc
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[8d6c6960-261] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui.js
+
+
+GET /swagger-ui/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11) AppleWebKit/616.16 (KHTML, like Gecko) Version/17.0.90 Safari/616.16
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[afd8ee10-262] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui.html
+
+
+GET /swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.34
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[03022654-263] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.yml
+
+
+GET /api/swagger.yml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/617.2.4.11.12
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.yml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[30b522b8-268] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui.html
+
+
+GET /swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/118.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[9b36e857-270] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/index.html
+
+
+GET /api/swagger/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[5ca348a8-269] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/swagger-ui.html
+
+
+GET /api/swagger/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11_3_7; en) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.7 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[f229b536-271] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui.js
+
+
+GET /swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.108 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[9da00567-272] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/ui/index
+
+
+GET /swagger/ui/index HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:96.0) Gecko/20100101 Firefox/96.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/ui/index
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[5e60d002-273] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/ui/swagger-ui.js
+
+
+GET /swagger/ui/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/ui/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:05 UTC 2026</div><div>[cdf424f8-274] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui/swagger-ui.js
+
+
+GET /swagger-ui/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Ubuntu; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[a0c66775-355] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger.json
+
+
+GET /swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[c8b08621-357] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/swagger-ui.html
+
+
+GET /api/swagger/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.9.17
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[4816e5d3-358] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs/swagger.json
+
+
+GET /api/api-docs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:80.0) Gecko/20100101 Firefox/80.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[be9d78d7-362] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.json
+
+
+GET /api/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.52
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[ae5f183f-365] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/v1/swagger.yaml
+
+
+GET /swagger/v1/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/v1/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[5f307d51-372] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/index.html
+
+
+GET /api/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.5.23
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/docs/
+
+
+GET /api/docs/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:104.0) Gecko/20100101 Firefox/104.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[7207c3a9-374] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/docs/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[02306ed7-377] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-docs/swagger.yaml
+
+
+GET /api-docs/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux i686; rv:123.0) Gecko/20100101 Firefox/123.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-docs/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[52fe7126-378] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/index.html
+
+
+GET /api/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[d3fd0c73-381] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger.yaml
+
+
+GET /swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Ubuntu; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[5c22a472-384] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/swagger-ui.html
+
+
+GET /swagger/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/618.2.7 (KHTML, like Gecko) Version/17.5 Safari/618.2.7
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/index.html
+
+
+GET /swagger/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[df94a227-383] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[5ffc4e19-385] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/swagger-ui.js
+
+
+GET /swagger/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[d89602b9-386] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/api-docs/swagger.json
+
+
+GET /api/api-docs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/api-docs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[d783f8f8-390] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/swagger-ui.html
+
+
+GET /swagger/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11_2_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/v1/swagger.yaml
+
+
+GET /swagger/v1/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14.4) AppleWebKit/616.33 (KHTML, like Gecko) Version/17.6 Safari/616.33
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/doc
+
+
+GET /api/doc HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686; rv:124.0) Gecko/20100101 Firefox/124.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[fa409606-396] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/v1/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[9006bfc7-393] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/api/doc
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[bceaedad-395] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/ui/index
+
+
+GET /swagger/ui/index HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/ui/index
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:07 UTC 2026</div><div>[7774c2f0-399] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api_docs
+
+
+GET /api_docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux i686; rv:122.0) Gecko/20100101 Firefox/122.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api_docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[c72ac56d-467] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/ui/swagger-ui.js
+
+
+GET /swagger/ui/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/17.4
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/ui/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[fb0a197d-468] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger.yaml
+
+
+GET /swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:105.0) Gecko/20100101 Firefox/105.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[31568083-471] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/index.html
+
+
+GET /swagger/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[4b239afc-466] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-docs/swagger.json
+
+
+GET /api-docs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.7.18
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-docs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[908112df-470] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.yaml
+
+
+GET /api/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[f0ac2fdf-472] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.yaml
+
+
+GET /api/swagger.yaml HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.2; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.yaml
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[6af30fbf-474] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger-ui.html
+
+
+GET /api/swagger-ui.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; U; Linux i686; pt-BR; rv:1.9.0.3) Gecko/2008092510 Ubuntu/8.04 (hardy) Firefox/3.0.3
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger-ui.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[f6292753-477] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger.json
+
+
+GET /api/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[f4dbb600-479] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/docs/
+
+
+GET /api/docs/ HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.3.18
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger.json
+
+
+GET /swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/docs/
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[b070d974-482] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[66d08563-483] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api/swagger/index.html
+
+
+GET /api/swagger/index.html HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api/swagger/index.html
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[5c52ca36-485] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api-docs/swagger.json
+
+
+GET /api-docs/swagger.json HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api-docs/swagger.json
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[de9b98ad-487] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger/swagger-ui.js
+
+
+GET /swagger/swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.81 Safari/537.36
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[faa862d4-488] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/swagger-ui.js
+
+
+GET /swagger-ui.js HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686; rv:124.0) Gecko/20100101 Firefox/124.0
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/swagger-ui.js
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[82c2c48c-490] There was an unexpected error (type=Not Found, status=404).</div></body></html>
+[swagger-api] Dumped HTTP request for http://gateway:8080/api_docs
+
+
+GET /api_docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15-620
+Accept: text/html
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[swagger-api] Dumped HTTP response http://gateway:8080/api_docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 284
+Content-Type: text/html;charset=UTF-8
+
+<html><body><h1>Whitelabel Error Page</h1><p>This application has no configured error view, so you are seeing this as a fallback.</p><div id='created'>Thu Dec 03 09:41:10 UTC 2026</div><div>[61f0e288-491] There was an unexpected error (type=Not Found, status=404).</div></body></html>

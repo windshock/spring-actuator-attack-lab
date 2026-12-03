@@ -1,0 +1,40 @@
+[cluster-c4c61ea664145cb4d5c94a1b981ff7775430d9632714db779426df9f317a186f] Dumped HTTP request for http://gateway:8080/integrationgraph
+
+
+GET /integrationgraph HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c4c61ea664145cb4d5c94a1b981ff7775430d9632714db779426df9f317a186f] Dumped HTTP response http://gateway:8080/integrationgraph
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 147
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.671+00:00","path":"/integrationgraph","status":404,"error":"Not Found","message":null,"requestId":"0651f4b9-420"}
+[cluster-c4c61ea664145cb4d5c94a1b981ff7775430d9632714db779426df9f317a186f] Dumped HTTP request for http://gateway:8080/actuator/integrationgraph
+
+
+GET /actuator/integrationgraph HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c4c61ea664145cb4d5c94a1b981ff7775430d9632714db779426df9f317a186f] Dumped HTTP response http://gateway:8080/actuator/integrationgraph
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 156
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.680+00:00","path":"/actuator/integrationgraph","status":404,"error":"Not Found","message":null,"requestId":"4c686d70-426"}

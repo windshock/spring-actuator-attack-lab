@@ -1,0 +1,40 @@
+[cluster-609c8e768df9d6a9e9eb5d6ffb2f4af411779e3ef9a8c070ffb3019e30a20791] Dumped HTTP request for http://gateway:8080/jolokia
+
+
+GET /jolokia HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:123.0) Gecko/20100101 Firefox/123.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-609c8e768df9d6a9e9eb5d6ffb2f4af411779e3ef9a8c070ffb3019e30a20791] Dumped HTTP response http://gateway:8080/jolokia
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 138
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.872+00:00","path":"/jolokia","status":404,"error":"Not Found","message":null,"requestId":"41dbf73a-401"}
+[cluster-609c8e768df9d6a9e9eb5d6ffb2f4af411779e3ef9a8c070ffb3019e30a20791] Dumped HTTP request for http://gateway:8080/actuator/jolokia
+
+
+GET /actuator/jolokia HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686; rv:123.0) Gecko/20100101 Firefox/123.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-609c8e768df9d6a9e9eb5d6ffb2f4af411779e3ef9a8c070ffb3019e30a20791] Dumped HTTP response http://gateway:8080/actuator/jolokia
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 147
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.294+00:00","path":"/actuator/jolokia","status":404,"error":"Not Found","message":null,"requestId":"b365947f-412"}

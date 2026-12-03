@@ -1,0 +1,40 @@
+[cluster-868335ac0447d319e0007a0ac967ef2bab2330b1dc4fa4847e275a5981838e24] Dumped HTTP request for http://gateway:8080/liquibase
+
+
+GET /liquibase HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-868335ac0447d319e0007a0ac967ef2bab2330b1dc4fa4847e275a5981838e24] Dumped HTTP response http://gateway:8080/liquibase
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 140
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.875+00:00","path":"/liquibase","status":404,"error":"Not Found","message":null,"requestId":"442d3b3e-405"}
+[cluster-868335ac0447d319e0007a0ac967ef2bab2330b1dc4fa4847e275a5981838e24] Dumped HTTP request for http://gateway:8080/actuator/liquibase
+
+
+GET /actuator/liquibase HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-868335ac0447d319e0007a0ac967ef2bab2330b1dc4fa4847e275a5981838e24] Dumped HTTP response http://gateway:8080/actuator/liquibase
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 149
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.294+00:00","path":"/actuator/liquibase","status":404,"error":"Not Found","message":null,"requestId":"4b77aa19-413"}

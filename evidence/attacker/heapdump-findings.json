@@ -1,0 +1,105 @@
+{
+  "gateway": {
+    "bytes": 53160427,
+    "sha256": "9e6bfc8be16cf4c954b58679b20cdd43d6ec6644c6d6369707aa714e19cbec8a",
+    "elapsed_ms": 483,
+    "masked_keys": [],
+    "hits": {
+      "lab-secret": {},
+      "lab-cloud-key": {},
+      "jwt": {},
+      "db-endpoint": {},
+      "email": {},
+      "phone": {}
+    },
+    "names": {
+      "홍길동": {
+        "utf16le": 0,
+        "utf16be": 0,
+        "utf8": 0
+      },
+      "김영희": {
+        "utf16le": 0,
+        "utf16be": 0,
+        "utf8": 0
+      },
+      "이철수": {
+        "utf16le": 0,
+        "utf16be": 0,
+        "utf8": 0
+      },
+      "관리자": {
+        "utf16le": 0,
+        "utf16be": 0,
+        "utf8": 0
+      }
+    }
+  },
+  "module-svc-member": {
+    "bytes": 50512030,
+    "sha256": "18034b02fcda746ef6d5146d938fb6e724d18086abfd287deaeb62fc4da000e8",
+    "elapsed_ms": 682,
+    "masked_keys": [
+      "AWS_SECRET_ACCESS_KEY",
+      "DB_PASSWORD",
+      "lab.secrets.api-key",
+      "lab.secrets.cloud-access-key",
+      "lab.secrets.cloud-secret-key",
+      "lab.secrets.db-password",
+      "lab.secrets.jwt-signing-key"
+    ],
+    "hits": {
+      "lab-secret": {
+        "LAB-ONLY-API-KEY-3e4f5a6b7c": 1,
+        "LAB-ONLY-DB-PASSWORD-7f3a9c2e": 3,
+        "LAB-ONLY-JWT-HS256-SIGNING-KEY-5d4c3b2a1f": 1
+      },
+      "lab-cloud-key": {
+        "LABONLYSECRET/00000000000000000000000000": 3,
+        "LABONLYAKIA000000000000": 4
+      },
+      "jwt": {
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsYWJhZG1pbiIsIm1pZCI6MSwiaWF0IjoxNzk2MjkwNzQ5LCJleHAiOjE3OTYyOTI1NDl9.XLOTr7dCRFvI8kgZtIBqXxzib_pMrQFxVtiBQt3OOhU": 1,
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJob25nIiwibWlkIjoyLCJpYXQiOjE3OTYyOTA3NDksImV4cCI6MTc5NjI5MjU0OX0.MIjDv0_ooWVum8IKEZ8k72N7YNkx34oMcxpmFIy1AUo": 1,
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJraW0iLCJtaWQiOjMsImlhdCI6MTc5NjI5MDc0OSwiZXhwIjoxNzk2MjkyNTQ5fQ.OeT_FXcsSWCGfh4tgGCiLtfC6YtRBt012399NAUSVBM": 1
+      },
+      "db-endpoint": {
+        "lab-mysql.spring-actuator-lab.svc.cluster.local:3306": 5
+      },
+      "email": {
+        "admin@lab.example": 2,
+        "lee@lab.example": 2,
+        "kim@lab.example": 2,
+        "hong@lab.example": 2
+      },
+      "phone": {
+        "010-0000-0001": 2,
+        "010-0000-0002": 2,
+        "010-0000-0103": 2,
+        "010-0000-0104": 2
+      }
+    },
+    "names": {
+      "홍길동": {
+        "utf16le": 1,
+        "utf16be": 0,
+        "utf8": 1
+      },
+      "김영희": {
+        "utf16le": 1,
+        "utf16be": 0,
+        "utf8": 1
+      },
+      "이철수": {
+        "utf16le": 1,
+        "utf16be": 0,
+        "utf8": 1
+      },
+      "관리자": {
+        "utf16le": 1,
+        "utf16be": 0,
+        "utf8": 1
+      }
+    }
+  }
+}

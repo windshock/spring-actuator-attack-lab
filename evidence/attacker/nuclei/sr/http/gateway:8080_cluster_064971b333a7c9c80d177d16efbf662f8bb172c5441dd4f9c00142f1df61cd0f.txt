@@ -1,0 +1,40 @@
+[cluster-064971b333a7c9c80d177d16efbf662f8bb172c5441dd4f9c00142f1df61cd0f] Dumped HTTP request for http://gateway:8080/jolokia/search/*:test=test
+
+
+GET /jolokia/search/*:test=test HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-064971b333a7c9c80d177d16efbf662f8bb172c5441dd4f9c00142f1df61cd0f] Dumped HTTP response http://gateway:8080/jolokia/search/*:test=test
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 157
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.756+00:00","path":"/jolokia/search/*:test=test","status":404,"error":"Not Found","message":null,"requestId":"df870b8f-430"}
+[cluster-064971b333a7c9c80d177d16efbf662f8bb172c5441dd4f9c00142f1df61cd0f] Dumped HTTP request for http://gateway:8080/actuator/jolokia/search/*:test=test
+
+
+GET /actuator/jolokia/search/*:test=test HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11_2_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-064971b333a7c9c80d177d16efbf662f8bb172c5441dd4f9c00142f1df61cd0f] Dumped HTTP response http://gateway:8080/actuator/jolokia/search/*:test=test
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 166
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.761+00:00","path":"/actuator/jolokia/search/*:test=test","status":404,"error":"Not Found","message":null,"requestId":"1ac76b48-434"}

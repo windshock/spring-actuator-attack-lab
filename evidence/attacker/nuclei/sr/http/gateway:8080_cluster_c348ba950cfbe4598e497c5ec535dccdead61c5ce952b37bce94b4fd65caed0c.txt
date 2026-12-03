@@ -1,0 +1,40 @@
+[cluster-c348ba950cfbe4598e497c5ec535dccdead61c5ce952b37bce94b4fd65caed0c] Dumped HTTP request for http://gateway:8080/gateway/routes
+
+
+GET /gateway/routes HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c348ba950cfbe4598e497c5ec535dccdead61c5ce952b37bce94b4fd65caed0c] Dumped HTTP response http://gateway:8080/gateway/routes
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.578+00:00","path":"/routes","status":404,"error":"Not Found","message":null,"requestId":"c9f3a5a5-348"}
+[cluster-c348ba950cfbe4598e497c5ec535dccdead61c5ce952b37bce94b4fd65caed0c] Dumped HTTP request for http://gateway:8080/actuator/gateway/routes
+
+
+GET /actuator/gateway/routes HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5.2 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c348ba950cfbe4598e497c5ec535dccdead61c5ce952b37bce94b4fd65caed0c] Dumped HTTP response http://gateway:8080/actuator/gateway/routes
+
+HTTP/1.1 200 OK
+Connection: close
+Transfer-Encoding: chunked
+Content-Type: application/json
+
+[{"predicate":"Paths: [/gateway/**], match trailing slash: true","metadata":{"management.port":"8080"},"route_id":"ReactiveCompositeDiscoveryClient_GATEWAY","filters":["[[RewritePath /gateway/?(?<remaining>.*) = '/${remaining}'], order = 1]"],"uri":"lb://GATEWAY","order":0},{"predicate":"Paths: [/module-svc-member/**], match trailing slash: true","metadata":{"management.port":"8080"},"route_id":"ReactiveCompositeDiscoveryClient_MODULE-SVC-MEMBER","filters":["[[RewritePath /module-svc-member/?(?<remaining>.*) = '/${remaining}'], order = 1]"],"uri":"lb://MODULE-SVC-MEMBER","order":0}]

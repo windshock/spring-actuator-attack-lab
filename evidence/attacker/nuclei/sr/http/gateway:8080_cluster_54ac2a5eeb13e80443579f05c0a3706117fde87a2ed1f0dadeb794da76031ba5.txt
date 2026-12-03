@@ -1,0 +1,20 @@
+[cluster-54ac2a5eeb13e80443579f05c0a3706117fde87a2ed1f0dadeb794da76031ba5] Dumped HTTP request for http://gateway:8080/error
+
+
+GET /error HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686; rv:127.0) Gecko/20100101 Firefox/127.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-54ac2a5eeb13e80443579f05c0a3706117fde87a2ed1f0dadeb794da76031ba5] Dumped HTTP response http://gateway:8080/error
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 136
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.854+00:00","path":"/error","status":404,"error":"Not Found","message":null,"requestId":"21d706da-451"}

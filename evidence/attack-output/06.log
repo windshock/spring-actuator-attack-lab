@@ -1,0 +1,33 @@
+[2026-12-03T09:44:08.070Z] === 5단계 내부 서비스 호출 ===
+[2026-12-03T09:44:08.070Z] --- 내부 API 호출 (인증 없음) ---
+[2026-12-03T09:44:08.085Z] 5-internal-service GET  /module-svc-member/api/members/2                               -> 200        126 B     14 ms  # 회원 1건 조회 (ID 만으로)
+[2026-12-03T09:44:08.085Z] GET /module-svc-member/api/members/2 -> 200  # 회원 1건 조회 (ID 만으로)
+  {"id":2,"loginId":"hong","name":"홍길동","phone":"010-0000-0002","email":"hong@lab.example","grade":"GOLD","dormant":false}
+[2026-12-03T09:44:08.097Z] 5-internal-service GET  /module-svc-member/api/admin/members                           -> 200        514 B     12 ms  # 숨겨진 관리자 API: 전체 회원 목록
+[2026-12-03T09:44:08.097Z] GET /module-svc-member/api/admin/members -> 200  # 숨겨진 관리자 API: 전체 회원 목록
+  [{"id":1,"loginId":"labadmin","name":"관리자","phone":"010-0000-0001","email":"admin@lab.example","grade":"ADMIN","dormant":false},{"id":2,"loginId":"hong","name":"홍길동","phone":"010-0000-0002","email":"hong@lab.example","grade":"GOLD","dormant":false},{"id":3,"loginId":"kim","name":"김영희","phone":"010-0000-0103","email":"kim@lab.example","grade":"SILVER","dormant":false},{"id":4,"loginId":"lee","name"
+[2026-12-03T09:44:08.107Z] 5-internal-service POST /module-svc-member/api/auth/login                              -> 200        211 B      9 ms  # 로그인 → JWT 발급
+[2026-12-03T09:44:08.107Z] POST /module-svc-member/api/auth/login -> 200  # 로그인 → JWT 발급
+  {"result":"SUCCESS","accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsYWJhZG1pbiIsIm1pZCI6MSwiaWF0IjoxNzk2MjkxMDQ4LCJleHAiOjE3OTYyOTI4NDh9.IDhtG6HDqIjTA9iiMnfK458OB8QxLZXKIYUwSwlwQOI","memberId":1}
+[2026-12-03T09:44:08.114Z] 5-internal-service GET  /module-svc-member/api/members/me                              -> 200         63 B      6 ms  # 발급받은 JWT 로 본인 조회
+[2026-12-03T09:44:08.114Z] GET /module-svc-member/api/members/me -> 200  # 발급받은 JWT 사용
+  {"result":"OK","grade":"ADMIN","name":"관리자","memberId":1}
+[2026-12-03T09:44:08.114Z] --- 회원 서비스의 actuator 도 직접 도달 ---
+[2026-12-03T09:44:08.123Z] 5-internal-service GET  /module-svc-member/actuator/health                             -> 200        575 B      8 ms  # actuator via service id
+[2026-12-03T09:44:08.123Z] GET /module-svc-member/actuator/health -> 200 (575 B)
+[2026-12-03T09:44:08.132Z] 5-internal-service GET  /module-svc-member/actuator/info                               -> 200        253 B      8 ms  # actuator via service id
+[2026-12-03T09:44:08.132Z] GET /module-svc-member/actuator/info -> 200 (253 B)
+[2026-12-03T09:44:08.141Z] 5-internal-service GET  /module-svc-member/actuator/loggers                            -> 200      66208 B      8 ms  # actuator via service id
+[2026-12-03T09:44:08.141Z] GET /module-svc-member/actuator/loggers -> 200 (66208 B)
+[2026-12-03T09:44:08.141Z] --- 다른 내부 서비스 ID 추측 ---
+[2026-12-03T09:44:08.146Z] 5-internal-service GET  /module-svc-order/actuator/env                                 -> 404        160 B      4 ms  # guess service id
+[2026-12-03T09:44:08.147Z] GET /module-svc-order/actuator/env -> 404
+[2026-12-03T09:44:08.153Z] 5-internal-service GET  /module-svc-coupon/actuator/env                                -> 404        161 B      5 ms  # guess service id
+[2026-12-03T09:44:08.153Z] GET /module-svc-coupon/actuator/env -> 404
+[2026-12-03T09:44:08.156Z] 5-internal-service GET  /module-svc-point/actuator/env                                 -> 404        160 B      2 ms  # guess service id
+[2026-12-03T09:44:08.156Z] GET /module-svc-point/actuator/env -> 404
+[2026-12-03T09:44:08.158Z] 5-internal-service GET  /eureka-server/actuator/env                                    -> 404        157 B      2 ms  # guess service id
+[2026-12-03T09:44:08.158Z] GET /eureka-server/actuator/env -> 404
+[2026-12-03T09:44:08.162Z] 5-internal-service GET  /config-server/actuator/env                                    -> 404        157 B      3 ms  # guess service id
+[2026-12-03T09:44:08.162Z] GET /config-server/actuator/env -> 404
+[2026-12-03T09:44:08.163Z] 저장: internal-service.json

@@ -1,0 +1,135 @@
+{
+  "direct": {
+    "actuator": {
+      "status": 200,
+      "bytes": 1962
+    },
+    "actuator/info": {
+      "status": 200,
+      "bytes": 263
+    },
+    "actuator/env": {
+      "status": 200,
+      "bytes": 9434
+    },
+    "actuator/health": {
+      "status": 200,
+      "bytes": 829
+    },
+    "actuator/mappings": {
+      "status": 200,
+      "bytes": 29011
+    },
+    "actuator/beans": {
+      "status": 200,
+      "bytes": 166819
+    },
+    "actuator/configprops": {
+      "status": 200,
+      "bytes": 37997
+    },
+    "actuator/threaddump": {
+      "status": 200,
+      "bytes": 63436
+    },
+    "actuator/httptrace": {
+      "status": 404,
+      "bytes": 149
+    },
+    "actuator/loggers": {
+      "status": 200,
+      "bytes": 84479
+    },
+    "actuator/metrics": {
+      "status": 200,
+      "bytes": 917
+    },
+    "actuator/gateway/routes": {
+      "status": 200,
+      "bytes": 589
+    },
+    "actuator/conditions": {
+      "status": 200,
+      "bytes": 146045
+    }
+  },
+  "via_member": {
+    "module-svc-member/actuator/": {
+      "status": 200,
+      "bytes": 2040
+    },
+    "module-svc-member/actuator/info": {
+      "status": 200,
+      "bytes": 253
+    },
+    "module-svc-member/actuator/env": {
+      "status": 200,
+      "bytes": 11858
+    },
+    "module-svc-member/actuator/health": {
+      "status": 200,
+      "bytes": 575
+    },
+    "module-svc-member/actuator/loggers": {
+      "status": 200,
+      "bytes": 65297
+    },
+    "module-svc-member/v2/api-docs": {
+      "status": 200,
+      "bytes": 6643
+    },
+    "module-svc-member/v3/api-docs": {
+      "status": 200,
+      "bytes": 6850
+    },
+    "module-svc-member/swagger-resources": {
+      "status": 200,
+      "bytes": 92
+    },
+    "module-svc-member/swagger-ui.html": {
+      "status": 404,
+      "bytes": 104
+    }
+  },
+  "masked_keys": [],
+  "services": [
+    "GATEWAY",
+    "MODULE-SVC-MEMBER"
+  ],
+  "api_paths": [
+    "/api/admin/members",
+    "/api/auth/login",
+    "/api/members/me",
+    "/api/members/{id}",
+    "/error"
+  ],
+  "info": {
+    "app": {
+      "name": "gateway",
+      "description": "API Gateway (lab)"
+    },
+    "git": {
+      "branch": "main",
+      "commit": {
+        "id": "1ab2c3d",
+        "time": "2026-12-03T00:00:00Z"
+      }
+    },
+    "build": {
+      "artifact": "gateway",
+      "name": "gateway",
+      "time": "2026-12-03T09:32:59.897Z",
+      "version": "1.0.0",
+      "group": "lab.actuator"
+    }
+  },
+  "route_prefixes": [
+    "/gateway/**",
+    "/module-svc-member/**"
+  ],
+  "api_title": "module-svc-member API",
+  "swagger_ui": {
+    "status": 200,
+    "bytes": 3129
+  }
+}

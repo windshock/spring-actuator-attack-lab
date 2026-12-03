@@ -1,0 +1,5 @@
+NAME                                 READY   STATUS    RESTARTS      AGE     IP             NODE                  NOMINATED NODE   READINESS GATES
+attacker-67f4c686d8-z54pm            1/1     Running   0             3h3m    10.233.69.79   dfirtx-worker-dev06   <none>           <none>
+eureka-server-79cffc77ff-bkrnc       1/1     Running   0             7m47s   10.233.69.89   dfirtx-worker-dev06   <none>           <none>
+gateway-7474579f44-pdwxt             1/1     Running   0             7m47s   10.233.69.90   dfirtx-worker-dev06   <none>           <none>
+module-svc-member-68fdbcccd6-mkvtv   0/1     Running   1 (14s ago)   86s     10.233.69.92   dfirtx-worker-dev06   <none>           <none>

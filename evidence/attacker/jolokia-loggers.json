@@ -1,0 +1,7 @@
+{
+  "jolokia_version_status": 200,
+  "jolokia_read_status": 200,
+  "jolokia_leaks_system_property_secret": true,
+  "loggers_status": 200,
+  "shutdown_status": 200
+}

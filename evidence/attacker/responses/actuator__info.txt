@@ -1,0 +1,1 @@
+{"app":{"name":"gateway","description":"API Gateway (lab)"},"git":{"branch":"main","commit":{"id":"1ab2c3d","time":"2026-12-03T00:00:00Z"}},"build":{"artifact":"gateway","name":"gateway","time":"2026-12-03T09:32:59.897Z","version":"1.0.0","group":"lab.actuator"}}

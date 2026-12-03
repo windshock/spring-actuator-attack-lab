@@ -33,7 +33,7 @@ OUT_CSV = os.path.join(ROOT, "evidence", "timeline.csv")
 OUT_MD = os.path.join(ROOT, "evidence", "stage_summary.md")
 
 SERVICES = ("gateway", "module-svc-member", "eureka-server")
-SERVICE_PREFIX = {"module-svc-member": "/module-svc-member"}
+SERVICE_PREFIX = {"module-svc-member": "/module-svc-member", "gateway": "/gateway"}
 MATCH_WINDOW_SECONDS = 5.0
 DEFAULT_TAGS = "pre-reset,final"
 LEGIT_EUREKA = "http://eureka-server:8761/eureka/"
@@ -71,11 +71,11 @@ TOMCAT = re.compile(r'^(\S+) - - \[([^\]]+)\] "(\S+) (\S+)(?: (\S+))?" (\d{3}) (
 # 애플리케이션 로그(접속 로그 제외)에서 공격과 관련해 볼 만한 줄. (제목, 정규식)
 APP_TRACE = [
     ("애플리케이션 시작", re.compile(r"Started \w+Application in")),
-    ("Eureka 클라이언트 내림(refresh 와 shutdown 공통)", re.compile(r"Shutting down DiscoveryClient \.\.\.|^Unregistering \.\.\.")),
+    ("Eureka 클라이언트 내림(refresh 와 shutdown 공통)",
+     re.compile(r"Shutting down DiscoveryClient \.\.\.|^Unregistering \.\.\.|Completed shut down of DiscoveryClient")),
     ("Eureka 클라이언트 재초기화(refresh 의 흔적)",
      re.compile(r"Setting initial instance status as|Resolving eureka endpoints via configuration")),
-    ("컨테이너·컨텍스트 종료(shutdown 의 흔적)",
-     re.compile(r"Stopping service \[Tomcat\]|Completed shut down of DiscoveryClient")),
+    ("웹 컨테이너 종료(shutdown 의 흔적)", re.compile(r"Stopping service \[Tomcat\]")),
     ("Eureka 통신 실패",
      re.compile(r"Request execution failure with status code 404|Request execution failed with message|"
                 r"Request execution error|was unable to send heartbeat|registration failed|"
@@ -97,6 +97,14 @@ def to_int(value):
         return int(value)
     except (TypeError, ValueError):
         return 0
+
+
+def tomcat_time(text):
+    """Tomcat %t 형식('03/Dec/2026:09:44:01 +0000')을 epoch 초로. 못 바꾸면 None."""
+    try:
+        return datetime.strptime(text, "%d/%b/%Y:%H:%M:%S %z").timestamp()
+    except ValueError:
+        return None
 
 
 # ───────────── 입력 ─────────────
@@ -185,11 +193,14 @@ def parse_line(service, kube_ts, body):
     if service == "module-svc-member":
         tomcat = TOMCAT.match(body)
         if tomcat:
-            method, _, path = tomcat.group(4).partition(" ")
             return "record", {
-                "ts": ts, "service": service, "source": "tomcat-access", "remote": tomcat.group(1),
-                "xff": tomcat.group(11), "method": method, "path": path, "status": tomcat.group(7),
-                "bytes": tomcat.group(8), "ua": tomcat.group(9), "ms": tomcat.group(10)}
+                # Tomcat AccessLogValve 는 줄을 모아서 한꺼번에 쓴다. 그래서 kubectl 이 붙이는 시각은
+                # 요청 시각이 아니라 flush 시각이다. 대조에는 줄 안의 애플리케이션 시각(%t, 초 단위)을 쓴다.
+                "ts": tomcat_time(tomcat.group(2)) or ts, "kube_ts": ts,
+                "service": service, "source": "tomcat-access", "remote": tomcat.group(1),
+                "method": tomcat.group(3), "path": tomcat.group(4), "status": tomcat.group(6),
+                "bytes": tomcat.group(7), "ua": tomcat.group(8), "ms": tomcat.group(10),
+                "xff": tomcat.group(11)}
 
     boot = BOOT.match(body)
     if not boot:
@@ -218,6 +229,32 @@ def parse_line(service, kube_ts, body):
 
 # ───────────── 라벨 ─────────────
 
+def enrich(records):
+    """access log 기록에 같은 요청의 AUDIT 줄에서 UA·XFF 를 채운다.
+
+    게이트웨이의 Reactor Netty access log 에는 UA 가 없다. 두 로그는 같은 요청을 거의 같은 시각에
+    남기므로 서비스·메서드·경로가 같고 1.5초 안에 있는 AUDIT 줄을 짝으로 삼는다.
+    """
+    audits = defaultdict(list)
+    for record in records:
+        if record["source"] == "audit":
+            audits[(record["service"], record["method"], record["path"])].append(record)
+    paired = unpaired = 0
+    for record in records:
+        if record["source"] not in ACCESS_SOURCES or record["ua"]:
+            continue
+        best = None
+        for audit in audits.get((record["service"], record["method"], record["path"]), ()):
+            gap = abs(audit["ts"] - record["ts"])
+            if gap <= 1.5 and (best is None or gap < abs(best["ts"] - record["ts"])):
+                best = audit
+        if best:
+            record["ua"], record["xff"] = best["ua"], best["xff"]
+            paired += 1
+        else:
+            unpaired += 1
+    return paired, unpaired
+
 def path_matches(record, attacker_path):
     if attacker_path == record["path"]:
         return True
@@ -227,6 +264,12 @@ def path_matches(record, attacker_path):
 
 def label(record, attacker_rows, nuclei_window):
     """접속 요청 하나에 단계 라벨을 붙인다."""
+    # Nuclei 는 자체 기록이 없고 UA 도 브라우저 흉내라 실행 창으로 판단한다. 창이 시작되면
+    # 직전 단계와 같은 경로를 요청해도 Nuclei 로 본다(창을 먼저 본다).
+    if nuclei_window and nuclei_window[0] - 0.5 <= record["ts"] <= nuclei_window[1] + 0.5:
+        if record["ua"].startswith("kube-probe") or record["remote"] == "127.0.0.1":
+            return "probe"
+        return "1-scan-nuclei"
     candidates = [row for row in attacker_rows
                   if row[1] == record["method"] and path_matches(record, row[2])
                   and abs(row[0] - record["ts"]) <= MATCH_WINDOW_SECONDS]
@@ -234,8 +277,6 @@ def label(record, attacker_rows, nuclei_window):
         return min(candidates, key=lambda item: abs(item[0] - record["ts"]))[3]
     if record["ua"].startswith("kube-probe") or record["remote"] == "127.0.0.1":
         return "probe"
-    if nuclei_window and nuclei_window[0] - 1 <= record["ts"] <= nuclei_window[1] + 1:
-        return "1-scan-nuclei"
     return "other"
 
 
@@ -322,9 +363,11 @@ def summarize(records, app_lines):
     out.append("")
 
     def stage_of(ts):
+        # 요청 뒤에 늦게 찍히는 흔적(Eureka 클라이언트가 3초 뒤에 Unregistering, 종료 절차 등)까지
+        # 그 단계 것으로 본다.
         best = None
         for stage, (start, end) in spans.items():
-            if start - 0.5 <= ts <= end + 2.0:
+            if start - 0.5 <= ts <= end + 6.0:
                 best = stage
         return best
 
@@ -359,6 +402,8 @@ def summarize(records, app_lines):
     for url, count in urls.most_common(20):
         kind = "정상" if url == LEGIT_EUREKA.rstrip("/") else "**비정상(공격자)**"
         out.append(f"- `{url}` ×{count} — {kind}")
+    if not urls:
+        out.append("_(애플리케이션 로그에 Eureka 주소가 적힌 줄이 없다)_")
     out.append("")
     return "\n".join(out) + "\n"
 
@@ -374,6 +419,7 @@ def main(argv):
         sys.exit(f"캡처 디렉터리가 없습니다: {', '.join(missing)} (evidence/logs/<tag>/)")
 
     records, app_lines = load(tag_list)
+    paired, unpaired = enrich(records)
     attacker_rows = load_attacker_rows()
     nuclei_window = load_nuclei_window()
     for record in records:
@@ -383,7 +429,8 @@ def main(argv):
     with open(OUT_MD, "w") as handle:
         handle.write(summarize(records, app_lines))
     stages = Counter(record["stage"] for record in records)
-    print(f"tags={tag_list} records={len(records)} app_lines={len(app_lines)}")
+    print(f"tags={tag_list} records={len(records)} app_lines={len(app_lines)} "
+          f"(access log ↔ AUDIT 짝 {paired}, 짝 없음 {unpaired})")
     for stage, count in sorted(stages.items()):
         print(f"  {stage:<30} {count:>5}")
     print(f"wrote {os.path.relpath(OUT_CSV, ROOT)}, {os.path.relpath(OUT_MD, ROOT)}")

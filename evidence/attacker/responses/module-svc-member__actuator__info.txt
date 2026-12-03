@@ -1,0 +1,1 @@
+{"app":{"name":"module-svc-member"},"git":{"branch":"main","commit":{"id":"9f8e7d6","time":"2026-12-03T00:00:00Z"}},"build":{"artifact":"member-service","name":"member-service","time":"2026-12-03T09:32:59.904Z","version":"1.0.0","group":"lab.actuator"}}

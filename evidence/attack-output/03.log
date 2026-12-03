@@ -1,0 +1,40 @@
+[2026-12-03T09:44:00.794Z] === 2단계 정보 수집 ===
+[2026-12-03T09:44:00.802Z] 2-recon            GET  /actuator                                                      -> 200       1962 B      7 ms
+[2026-12-03T09:44:00.807Z] 2-recon            GET  /actuator/info                                                 -> 200        263 B      4 ms
+[2026-12-03T09:44:00.812Z] 2-recon            GET  /actuator/env                                                  -> 200       9434 B      4 ms
+[2026-12-03T09:44:00.817Z] 2-recon            GET  /actuator/health                                               -> 200        829 B      3 ms
+[2026-12-03T09:44:00.821Z] 2-recon            GET  /actuator/mappings                                             -> 200      29011 B      4 ms
+[2026-12-03T09:44:00.827Z] 2-recon            GET  /actuator/beans                                                -> 200     166819 B      5 ms
+[2026-12-03T09:44:00.840Z] 2-recon            GET  /actuator/configprops                                          -> 200      37997 B     12 ms
+[2026-12-03T09:44:00.863Z] 2-recon            GET  /actuator/threaddump                                           -> 200      63436 B     22 ms
+[2026-12-03T09:44:00.868Z] 2-recon            GET  /actuator/httptrace                                            -> 404        149 B      4 ms
+[2026-12-03T09:44:00.874Z] 2-recon            GET  /actuator/loggers                                              -> 200      84479 B      5 ms
+[2026-12-03T09:44:00.877Z] 2-recon            GET  /actuator/metrics                                              -> 200        917 B      2 ms
+[2026-12-03T09:44:00.880Z] 2-recon            GET  /actuator/gateway/routes                                       -> 200        589 B      2 ms
+[2026-12-03T09:44:00.884Z] 2-recon            GET  /actuator/conditions                                           -> 200     146045 B      4 ms
+[2026-12-03T09:44:00.896Z] 2-recon            GET  /module-svc-member/actuator/                                   -> 200       2040 B     10 ms
+[2026-12-03T09:44:00.965Z] 2-recon            GET  /module-svc-member/actuator/info                               -> 200        253 B     67 ms
+[2026-12-03T09:44:00.995Z] 2-recon            GET  /module-svc-member/actuator/env                                -> 200      11858 B     29 ms
+[2026-12-03T09:44:01.005Z] 2-recon            GET  /module-svc-member/actuator/health                             -> 200        575 B      9 ms
+[2026-12-03T09:44:01.062Z] 2-recon            GET  /module-svc-member/actuator/loggers                            -> 200      65297 B     56 ms
+[2026-12-03T09:44:01.191Z] 2-recon            GET  /module-svc-member/v2/api-docs                                 -> 200       6643 B    128 ms
+[2026-12-03T09:44:01.362Z] 2-recon            GET  /module-svc-member/v3/api-docs                                 -> 200       6850 B    170 ms
+[2026-12-03T09:44:01.378Z] 2-recon            GET  /module-svc-member/swagger-resources                           -> 200         92 B     15 ms
+[2026-12-03T09:44:01.481Z] 2-recon            GET  /module-svc-member/swagger-ui.html                             -> 404        104 B    102 ms
+[2026-12-03T09:44:01.489Z] 2-recon            GET  /actuator/info                                                 -> 200        263 B      7 ms  # info
+[2026-12-03T09:44:01.489Z] actuator/info = {'app': {'name': 'gateway', 'description': 'API Gateway (lab)'}, 'git': {'branch': 'main', 'commit': {'id': '1ab2c3d', 'time': '2026-12-03T00:00:00Z'}}, 'build': {'artifact': 'gateway', 'name': 'gateway', 'time': '2026-12-03T09:32:59.897Z', 'version': '1.0.0', 'group': 'lab.actuator'}}
+[2026-12-03T09:44:01.495Z] 2-recon            GET  /actuator/env                                                  -> 200       9434 B      5 ms  # env
+[2026-12-03T09:44:01.495Z] actuator/env: 가려진 민감 키 0개 (키 이름은 노출)
+[2026-12-03T09:44:01.498Z] 2-recon            GET  /actuator/gateway/routes                                       -> 200        589 B      2 ms  # routes → service id
+[2026-12-03T09:44:01.499Z] 내부 서비스 ID: ['GATEWAY', 'MODULE-SVC-MEMBER']
+[2026-12-03T09:44:01.499Z] 서비스 ID 자동 생성 경로: ['/gateway/**', '/module-svc-member/**']
+[2026-12-03T09:44:01.560Z] 2-recon            GET  /module-svc-member/v2/api-docs                                 -> 200       6643 B     60 ms  # api-docs
+[2026-12-03T09:44:01.560Z] api-docs 제목: module-svc-member API  /  API 경로 5개
+  /api/admin/members  ← 인증 없는 관리자 API
+  /api/auth/login
+  /api/members/me
+  /api/members/{id}
+  /error
+[2026-12-03T09:44:01.569Z] 2-recon            GET  /module-svc-member/swagger-ui/index.html                       -> 200       3129 B      9 ms  # swagger-ui
+[2026-12-03T09:44:01.569Z] swagger-ui/index.html: 200 (3129 B)
+[2026-12-03T09:44:01.570Z] 저장: responses/, recon-summary.json

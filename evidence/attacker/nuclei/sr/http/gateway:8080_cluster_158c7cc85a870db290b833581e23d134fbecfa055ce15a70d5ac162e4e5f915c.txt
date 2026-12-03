@@ -1,0 +1,40 @@
+[cluster-158c7cc85a870db290b833581e23d134fbecfa055ce15a70d5ac162e4e5f915c] Dumped HTTP request for http://gateway:8080/status
+
+
+GET /status HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.4.21
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-158c7cc85a870db290b833581e23d134fbecfa055ce15a70d5ac162e4e5f915c] Dumped HTTP response http://gateway:8080/status
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.765+00:00","path":"/status","status":404,"error":"Not Found","message":null,"requestId":"72f9fd57-439"}
+[cluster-158c7cc85a870db290b833581e23d134fbecfa055ce15a70d5ac162e4e5f915c] Dumped HTTP request for http://gateway:8080/actuator/status
+
+
+GET /actuator/status HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.2.18
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-158c7cc85a870db290b833581e23d134fbecfa055ce15a70d5ac162e4e5f915c] Dumped HTTP response http://gateway:8080/actuator/status
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 146
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.768+00:00","path":"/actuator/status","status":404,"error":"Not Found","message":null,"requestId":"1fde7f14-441"}

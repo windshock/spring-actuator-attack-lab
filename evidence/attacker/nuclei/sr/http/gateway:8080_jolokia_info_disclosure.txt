@@ -1,0 +1,608 @@
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 203
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.687+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName","status":404,"error":"Not Found","message":null,"requestId":"805a8428-257"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 208
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.761+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId","status":404,"error":"Not Found","message":null,"requestId":"b82a3549-258"}
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 215
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.761+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion","status":404,"error":"Not Found","message":null,"requestId":"73739518-259"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14.3) AppleWebKit/616.24 (KHTML, like Gecko) Version/17.2 Safari/616.24
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 203
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.862+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName","status":404,"error":"Not Found","message":null,"requestId":"6c2360f9-266"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 216
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.865+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion","status":404,"error":"Not Found","message":null,"requestId":"f35ca6fe-264"}
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 214
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.861+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor","status":404,"error":"Not Found","message":null,"requestId":"c880a64c-265"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 207
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.964+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion","status":404,"error":"Not Found","message":null,"requestId":"4c6ed02e-276"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh, Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 215
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.671+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor","status":404,"error":"Not Found","message":null,"requestId":"6692ea3b-353"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 215
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.677+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion","status":404,"error":"Not Found","message":null,"requestId":"07975bbd-360"}
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 204
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.676+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName","status":404,"error":"Not Found","message":null,"requestId":"a4ac29c6-359"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 207
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.682+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion","status":404,"error":"Not Found","message":null,"requestId":"8da2a7a2-364"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.61
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 208
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.685+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId","status":404,"error":"Not Found","message":null,"requestId":"057f0dbd-366"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/java.lang:type=Memory
+
+
+GET /jolokia/read/java.lang:type=Memory HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/java.lang:type=Memory
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 165
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.752+00:00","path":"/jolokia/read/java.lang:type=Memory","status":404,"error":"Not Found","message":null,"requestId":"a7ad378c-368"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/java.lang:type=Memory
+
+
+GET /actuator/jolokia/read/java.lang:type=Memory HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:100.0) Gecko/20100101 Firefox/100.0
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 206
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.754+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor","status":404,"error":"Not Found","message":null,"requestId":"669dbd4a-371"}
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/java.lang:type=Memory
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 174
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.754+00:00","path":"/actuator/jolokia/read/java.lang:type=Memory","status":404,"error":"Not Found","message":null,"requestId":"cca6053c-370"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 216
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.754+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVersion","status":404,"error":"Not Found","message":null,"requestId":"d8fe91ad-369"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 212
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.761+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName","status":404,"error":"Not Found","message":null,"requestId":"8ee80480-373"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 213
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.762+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName","status":404,"error":"Not Found","message":null,"requestId":"43ea7d3a-375"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_1_8; en) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0.4 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 206
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.765+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion","status":404,"error":"Not Found","message":null,"requestId":"ecb54ce8-376"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_2_8; en) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.2 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 205
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.768+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor","status":404,"error":"Not Found","message":null,"requestId":"3f42fc9e-379"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/118.0
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 215
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.770+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor","status":404,"error":"Not Found","message":null,"requestId":"6c6f9496-382"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/java.lang:type=Memory
+
+
+GET /jolokia/read/java.lang:type=Memory HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/java.lang:type=Memory
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 165
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.854+00:00","path":"/jolokia/read/java.lang:type=Memory","status":404,"error":"Not Found","message":null,"requestId":"1fea1030-387"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 212
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.858+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationName","status":404,"error":"Not Found","message":null,"requestId":"dabd8fbb-392"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Safari/605.1.15
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 214
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.868+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor","status":404,"error":"Not Found","message":null,"requestId":"c6497501-397"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; WOW64; rv:41.0) Gecko/20100101 Firefox/127.0.2 (x64 de)
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 199
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.869+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId","status":404,"error":"Not Found","message":null,"requestId":"a33c7361-398"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 205
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.872+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVendor","status":404,"error":"Not Found","message":null,"requestId":"2d8f83bd-402"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.2.21
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 199
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.671+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/MBeanServerId","status":404,"error":"Not Found","message":null,"requestId":"41dd644d-465"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/java.lang:type=Memory
+
+
+GET /actuator/jolokia/read/java.lang:type=Memory HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/java.lang:type=Memory
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 174
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.682+00:00","path":"/actuator/jolokia/read/java.lang:type=Memory","status":404,"error":"Not Found","message":null,"requestId":"623c3f6f-473"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux i686; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 206
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.685+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/SpecificationVersion","status":404,"error":"Not Found","message":null,"requestId":"481f82b4-475"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14) AppleWebKit/616.19.3 (KHTML, like Gecko) Version/17.6.11 Safari/616.19.3
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 204
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.687+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName","status":404,"error":"Not Found","message":null,"requestId":"af50c408-476"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+
+GET /jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; CrOS x86_64 14816.131.5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 206
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.757+00:00","path":"/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationVendor","status":404,"error":"Not Found","message":null,"requestId":"a87a2f8c-481"}
+[jolokia-info-disclosure] Dumped HTTP request for http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+
+GET /actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.25
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[jolokia-info-disclosure] Dumped HTTP response http://gateway:8080/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 213
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.854+00:00","path":"/actuator/jolokia/read/JMImplementation:type=MBeanServerDelegate/ImplementationName","status":404,"error":"Not Found","message":null,"requestId":"625e6ee5-486"}

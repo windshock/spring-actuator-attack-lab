@@ -8,6 +8,8 @@
 # 07 은 회원 서비스를 Eureka 레지스트리에서 이탈시킨다(게이트웨이 경로가 404 이 된다).
 # 실제 공격자는 되돌리지 않는다. 랩을 계속 쓰려면 운영자가 파드를 재시작해야 한다.
 # 08 의 shutdown 으로 회원 서비스 컨테이너가 한 번 더 재시작된다.
+# 07 의 게이트웨이 refresh 로 게이트웨이가 Eureka 에 DOWN 으로 남을 수 있다(health 503, readiness 실패).
+# 끝난 뒤 scripts/reset_gateway.sh 가 상태를 확인하고 필요하면 재시작한다.
 #
 # 파드가 재시작되면 이전 컨테이너의 로그는 kubectl logs --previous 로 한 세대만 남는다.
 # 그래서 단계마다 서버 로그 스냅샷을 찍는다(evidence/logs/snap-NN/). 재시작 직전의 것은 pre-reset,
@@ -20,11 +22,11 @@ set -euo pipefail
 source "$(dirname "$0")/common.sh"
 
 START="${1:-01}"
-mkdir -p "$ROOT/evidence/attack-output"
 
 stage() {
   local tag="$1"; shift
   printf '\n===== [%s] %s  %s UTC =====\n' "$tag" "$*" "$(date -u +%H:%M:%S)"
+  mkdir -p "$ROOT/evidence/attack-output"
   k exec deploy/attacker -- "$@" 2>&1 | tee "$ROOT/evidence/attack-output/$tag.log"
   "$ROOT/scripts/capture_logs.sh" "snap-$tag" >/dev/null
 }
@@ -59,5 +61,9 @@ fi
 later 90 && stage 90 python3 /attack/90_cleanup_routes.py
 
 "$ROOT/scripts/capture_logs.sh" final >/dev/null
+if later 07; then
+  printf '\n===== [운영자] 게이트웨이 상태 확인(refresh 로 Eureka DOWN 등록 시 재시작) =====\n'
+  "$ROOT/scripts/reset_gateway.sh"
+fi
 "$ROOT/scripts/pull_evidence.sh"
 printf '\n===== 공격 종료 %s UTC =====\n' "$(date -u +%H:%M:%S)"

@@ -1,0 +1,40 @@
+[cluster-15e97feddd898d7ccc24b56bab269c8830ba72ee05e3a23978cfb7ba18f3e912] Dumped HTTP request for http://gateway:8080
+
+
+GET / HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-15e97feddd898d7ccc24b56bab269c8830ba72ee05e3a23978cfb7ba18f3e912] Dumped HTTP response http://gateway:8080
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 131
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.754+00:00","path":"/","status":404,"error":"Not Found","message":null,"requestId":"ce0794dc-428"}
+[cluster-15e97feddd898d7ccc24b56bab269c8830ba72ee05e3a23978cfb7ba18f3e912] Dumped HTTP request for http://gateway:8080/actuator
+
+
+GET /actuator HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-15e97feddd898d7ccc24b56bab269c8830ba72ee05e3a23978cfb7ba18f3e912] Dumped HTTP response http://gateway:8080/actuator
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 1962
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"_links":{"self":{"href":"http://gateway:8080/actuator","templated":false},"beans":{"href":"http://gateway:8080/actuator/beans","templated":false},"caches":{"href":"http://gateway:8080/actuator/caches","templated":false},"caches-cache":{"href":"http://gateway:8080/actuator/caches/{cache}","templated":true},"health-path":{"href":"http://gateway:8080/actuator/health/{*path}","templated":true},"health":{"href":"http://gateway:8080/actuator/health","templated":false},"info":{"href":"http://gateway:8080/actuator/info","templated":false},"conditions":{"href":"http://gateway:8080/actuator/conditions","templated":false},"configprops":{"href":"http://gateway:8080/actuator/configprops","templated":false},"configprops-prefix":{"href":"http://gateway:8080/actuator/configprops/{prefix}","templated":true},"env":{"href":"http://gateway:8080/actuator/env","templated":false},"env-toMatch":{"href":"http://gateway:8080/actuator/env/{toMatch}","templated":true},"loggers":{"href":"http://gateway:8080/actuator/loggers","templated":false},"loggers-name":{"href":"http://gateway:8080/actuator/loggers/{name}","templated":true},"heapdump":{"href":"http://gateway:8080/actuator/heapdump","templated":false},"threaddump":{"href":"http://gateway:8080/actuator/threaddump","templated":false},"metrics-requiredMetricName":{"href":"http://gateway:8080/actuator/metrics/{requiredMetricName}","templated":true},"metrics":{"href":"http://gateway:8080/actuator/metrics","templated":false},"scheduledtasks":{"href":"http://gateway:8080/actuator/scheduledtasks","templated":false},"mappings":{"href":"http://gateway:8080/actuator/mappings","templated":false},"refresh":{"href":"http://gateway:8080/actuator/refresh","templated":false},"features":{"href":"http://gateway:8080/actuator/features","templated":false},"serviceregistry":{"href":"http://gateway:8080/actuator/serviceregistry","templated":false},"gateway":{"href":"http://gateway:8080/actuator/gateway","templated":false}}}

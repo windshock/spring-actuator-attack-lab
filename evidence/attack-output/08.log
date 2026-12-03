@@ -1,0 +1,25 @@
+[2026-12-03T09:46:31.661Z] === 4단계: jolokia / loggers / shutdown ===
+[2026-12-03T09:46:31.661Z] --- jolokia ---
+[2026-12-03T09:46:31.762Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/jolokia                            -> 200        750 B    101 ms  # jolokia version
+[2026-12-03T09:46:31.762Z] GET /module-svc-member/actuator/jolokia -> 200  {"request":{"type":"version"},"value":{"agent":"1.6.2","protocol":"7.2","config":{"listenForHttpService":"true","authIgn
+[2026-12-03T09:46:31.775Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/jolokia/read/java.lang:type=Runtime/SystemProperties -> 200       2445 B     12 ms  # jolokia read system properties
+[2026-12-03T09:46:31.775Z] GET .../read/java.lang:type=Runtime/SystemProperties -> 200 (2445 B), 시스템 속성 비밀값 노출: True
+[2026-12-03T09:46:31.775Z] --- loggers ---
+[2026-12-03T09:46:31.794Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/loggers                            -> 200      65297 B     18 ms  # list loggers
+[2026-12-03T09:46:31.794Z] GET /module-svc-member/actuator/loggers -> 200 (65297 B)
+[2026-12-03T09:46:31.805Z] 4-jolokia-loggers-shutdown POST /module-svc-member/actuator/loggers/ROOT                       -> 204          0 B     10 ms  # set ROOT log level to DEBUG
+[2026-12-03T09:46:31.805Z] POST /module-svc-member/actuator/loggers/ROOT {configuredLevel:DEBUG} -> 204
+[2026-12-03T09:46:31.864Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/info                               -> 200        253 B     59 ms  # probe after ROOT=DEBUG
+[2026-12-03T09:46:31.864Z]   → 대조 요청 GET /module-svc-member/actuator/info -> 200
+[2026-12-03T09:46:31.875Z] 4-jolokia-loggers-shutdown POST /module-svc-member/actuator/loggers/ROOT                       -> 204          0 B     10 ms  # set ROOT log level to OFF
+[2026-12-03T09:46:31.875Z] POST /module-svc-member/actuator/loggers/ROOT {configuredLevel:OFF} -> 204
+[2026-12-03T09:46:31.884Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/info                               -> 200        253 B      7 ms  # probe after ROOT=OFF
+[2026-12-03T09:46:31.884Z]   → 대조 요청 GET /module-svc-member/actuator/info -> 200
+[2026-12-03T09:46:31.890Z] 4-jolokia-loggers-shutdown POST /module-svc-member/actuator/loggers/ROOT                       -> 204          0 B      5 ms  # set ROOT log level to INFO
+[2026-12-03T09:46:31.890Z] POST /module-svc-member/actuator/loggers/ROOT {configuredLevel:INFO} -> 204
+[2026-12-03T09:46:31.899Z] 4-jolokia-loggers-shutdown GET  /module-svc-member/actuator/info                               -> 200        253 B      9 ms  # probe after ROOT=INFO
+[2026-12-03T09:46:31.899Z]   → 대조 요청 GET /module-svc-member/actuator/info -> 200
+[2026-12-03T09:46:31.899Z] --- shutdown ---
+[2026-12-03T09:46:31.956Z] 4-shutdown         POST /module-svc-member/actuator/shutdown                           -> 200         35 B     56 ms  # POST shutdown
+[2026-12-03T09:46:31.956Z] POST /module-svc-member/actuator/shutdown -> 200  {"message":"Shutting down, bye..."}
+[2026-12-03T09:46:31.957Z] 저장: jolokia-loggers.json

@@ -1,0 +1,3 @@
+queried at 2026-12-03T10:08:25Z
+GATEWAY gateway-7474579f44-pdwxt:gateway:8080 status=DOWN overridden= lastUpdated=2026-12-03T09:44:12Z ip=10.233.69.90
+MODULE-SVC-MEMBER module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 status=UP overridden= lastUpdated=2026-12-03T09:46:45Z ip=10.233.69.92

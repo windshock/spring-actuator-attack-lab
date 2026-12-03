@@ -1,0 +1,34 @@
+{
+  "source": "/Users/1004276/Downloads/spring-actuator",
+  "ref": null,
+  "source_commit": "841a7b3762488d00e29a9e70a24e3a391c57dc27",
+  "source_worktree_dirty": false,
+  "label": "spring-actuator-20261203-4",
+  "tool": "gradle",
+  "tasks": "bootJar",
+  "deps_only": false,
+  "subdir": ".",
+  "jdk": "11",
+  "image": "eclipse-temurin:11-jdk",
+  "exit_code": 0,
+  "job": "jvm-build-1203093250-2415",
+  "namespace": "jvm-build",
+  "node": "dfirtx-worker-dev06",
+  "pvc": "jvm-build-data",
+  "remote_dir": "/data/builds/spring-actuator-20261203-4",
+  "completed_at": "2026-12-03T09:33:19.368261+00:00",
+  "artifacts": [
+    {
+      "name": "eureka-server.jar",
+      "sha256": "cef451bafbfa9495185589a38618893dc40f4a92413073a960a48b2d4d9bc3c4"
+    },
+    {
+      "name": "gateway.jar",
+      "sha256": "131f9722fd9819bfc01c09572b50f95be0cc22e12a18d7ad00323c56a38949ab"
+    },
+    {
+      "name": "member-service.jar",
+      "sha256": "12b58299d188c9c7542f51297ace80f929e72e6f25d2459a190264c8c2046448"
+    }
+  ]
+}

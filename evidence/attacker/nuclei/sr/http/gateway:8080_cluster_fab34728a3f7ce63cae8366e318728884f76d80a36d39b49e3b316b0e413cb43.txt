@@ -1,0 +1,40 @@
+[cluster-fab34728a3f7ce63cae8366e318728884f76d80a36d39b49e3b316b0e413cb43] Dumped HTTP request for http://gateway:8080/features
+
+
+GET /features HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-fab34728a3f7ce63cae8366e318728884f76d80a36d39b49e3b316b0e413cb43] Dumped HTTP response http://gateway:8080/features
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 139
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.162+00:00","path":"/features","status":404,"error":"Not Found","message":null,"requestId":"b2c05b3a-291"}
+[cluster-fab34728a3f7ce63cae8366e318728884f76d80a36d39b49e3b316b0e413cb43] Dumped HTTP request for http://gateway:8080/actuator/features
+
+
+GET /actuator/features HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.4.18
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-fab34728a3f7ce63cae8366e318728884f76d80a36d39b49e3b316b0e413cb43] Dumped HTTP response http://gateway:8080/actuator/features
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 682
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"enabled":[{"type":"com.netflix.discovery.EurekaClient","name":"Eureka Client","version":"1.10.17","vendor":null},{"type":"org.springframework.cloud.client.discovery.composite.CompositeDiscoveryClient","name":"DiscoveryClient","version":"3.1.0","vendor":"Pivotal Software, Inc."},{"type":"org.springframework.cloud.loadbalancer.blocking.client.BlockingLoadBalancerClient","name":"LoadBalancerClient","version":"3.1.0","vendor":"Pivotal Software, Inc."},{"type":"org.springframework.cloud.client.discovery.composite.reactive.ReactiveCompositeDiscoveryClient","name":"ReactiveDiscoveryClient","version":"3.1.0","vendor":"Pivotal Software, Inc."}],"disabled":["ReactiveLoadBalancer"]}

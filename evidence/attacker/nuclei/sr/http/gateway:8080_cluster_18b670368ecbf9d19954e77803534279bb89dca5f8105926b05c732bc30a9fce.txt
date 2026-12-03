@@ -1,0 +1,40 @@
+[cluster-18b670368ecbf9d19954e77803534279bb89dca5f8105926b05c732bc30a9fce] Dumped HTTP request for http://gateway:8080/health
+
+
+GET /health HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-18b670368ecbf9d19954e77803534279bb89dca5f8105926b05c732bc30a9fce] Dumped HTTP response http://gateway:8080/health
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 137
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.764+00:00","path":"/health","status":404,"error":"Not Found","message":null,"requestId":"40934cf6-437"}
+[cluster-18b670368ecbf9d19954e77803534279bb89dca5f8105926b05c732bc30a9fce] Dumped HTTP request for http://gateway:8080/actuator/health
+
+
+GET /actuator/health HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-18b670368ecbf9d19954e77803534279bb89dca5f8105926b05c732bc30a9fce] Dumped HTTP response http://gateway:8080/actuator/health
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 829
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"status":"UP","components":{"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","details":{"services":["gateway","module-svc-member"]}},"eureka":{"description":"Remote status from Eureka server","status":"UP","details":{"applications":{"GATEWAY":1,"MODULE-SVC-MEMBER":1}}}}},"diskSpace":{"status":"UP","details":{"total":34292629504,"free":17303728128,"threshold":10485760,"exists":true}},"livenessState":{"status":"UP"},"ping":{"status":"UP"},"reactiveDiscoveryClients":{"status":"UP","components":{"Simple Reactive Discovery Client":{"status":"UP","details":{"services":[]}},"Spring Cloud Eureka Reactive Discovery Client":{"status":"UP","details":{"services":["gateway","module-svc-member"]}}}},"readinessState":{"status":"UP"},"refreshScope":{"status":"UP"}},"groups":["liveness","readiness"]}

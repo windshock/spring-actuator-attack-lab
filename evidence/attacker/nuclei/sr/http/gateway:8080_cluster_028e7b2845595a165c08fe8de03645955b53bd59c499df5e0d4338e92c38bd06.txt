@@ -1,0 +1,40 @@
+[cluster-028e7b2845595a165c08fe8de03645955b53bd59c499df5e0d4338e92c38bd06] Dumped HTTP request for http://gateway:8080/loggingConfig
+
+
+GET /loggingConfig HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.45
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-028e7b2845595a165c08fe8de03645955b53bd59c499df5e0d4338e92c38bd06] Dumped HTTP response http://gateway:8080/loggingConfig
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 144
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.173+00:00","path":"/loggingConfig","status":404,"error":"Not Found","message":null,"requestId":"b0eeba07-293"}
+[cluster-028e7b2845595a165c08fe8de03645955b53bd59c499df5e0d4338e92c38bd06] Dumped HTTP request for http://gateway:8080/actuator/loggingConfig
+
+
+GET /actuator/loggingConfig HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.9.21
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-028e7b2845595a165c08fe8de03645955b53bd59c499df5e0d4338e92c38bd06] Dumped HTTP response http://gateway:8080/actuator/loggingConfig
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 153
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.177+00:00","path":"/actuator/loggingConfig","status":404,"error":"Not Found","message":null,"requestId":"197858e7-294"}

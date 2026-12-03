@@ -1,0 +1,40 @@
+[cluster-c58ca1b0fa7acd06289531886ad04426275ca43edf40ff4a54792119ecfc444e] Dumped HTTP request for http://gateway:8080/info
+
+
+GET /info HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c58ca1b0fa7acd06289531886ad04426275ca43edf40ff4a54792119ecfc444e] Dumped HTTP response http://gateway:8080/info
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 135
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.987+00:00","path":"/info","status":404,"error":"Not Found","message":null,"requestId":"3da9ccce-281"}
+[cluster-c58ca1b0fa7acd06289531886ad04426275ca43edf40ff4a54792119ecfc444e] Dumped HTTP request for http://gateway:8080/actuator/info
+
+
+GET /actuator/info HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Safari/537.36 HeyTapBrowser/45.11.0.1.1 Chrome/91.0.4472.88
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-c58ca1b0fa7acd06289531886ad04426275ca43edf40ff4a54792119ecfc444e] Dumped HTTP response http://gateway:8080/actuator/info
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 263
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"app":{"name":"gateway","description":"API Gateway (lab)"},"git":{"branch":"main","commit":{"id":"1ab2c3d","time":"2026-12-03T00:00:00Z"}},"build":{"artifact":"gateway","name":"gateway","time":"2026-12-03T09:32:59.897Z","version":"1.0.0","group":"lab.actuator"}}

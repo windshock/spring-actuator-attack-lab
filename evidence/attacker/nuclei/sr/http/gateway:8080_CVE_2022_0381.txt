@@ -1,0 +1,36 @@
+[CVE-2022-0381] Dumped HTTP request for http://gateway:8080/wp-content/plugins/embed-swagger/readme.txt
+
+
+GET /wp-content/plugins/embed-swagger/readme.txt HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Connection: close
+Accept-Encoding: gzip
+
+
+[CVE-2022-0381] Dumped HTTP response http://gateway:8080/wp-content/plugins/embed-swagger/readme.txt
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 174
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:05.767+00:00","path":"/wp-content/plugins/embed-swagger/readme.txt","status":404,"error":"Not Found","message":null,"requestId":"e03a57d5-267"}
+[CVE-2022-0381] Dumped HTTP request for http://gateway:8080/wp-content/plugins/embed-swagger/readme.txt
+
+
+GET /wp-content/plugins/embed-swagger/readme.txt HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.4.22
+Connection: close
+Accept-Encoding: gzip
+
+
+[CVE-2022-0381] Dumped HTTP response http://gateway:8080/wp-content/plugins/embed-swagger/readme.txt
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 174
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.856+00:00","path":"/wp-content/plugins/embed-swagger/readme.txt","status":404,"error":"Not Found","message":null,"requestId":"59874ed9-388"}

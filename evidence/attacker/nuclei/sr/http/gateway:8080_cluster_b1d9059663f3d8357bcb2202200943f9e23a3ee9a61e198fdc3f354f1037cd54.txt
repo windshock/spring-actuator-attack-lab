@@ -1,0 +1,60 @@
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP request for http://gateway:8080/profile
+
+
+GET /profile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP response http://gateway:8080/profile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 138
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.858+00:00","path":"/profile","status":404,"error":"Not Found","message":null,"requestId":"cef1e3ad-489"}
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP request for http://gateway:8080/api/profile
+
+
+GET /api/profile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.13; rv:88.0) Gecko/20100101 Firefox/88.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP response http://gateway:8080/api/profile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 142
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.864+00:00","path":"/api/profile","status":404,"error":"Not Found","message":null,"requestId":"2da4a89d-492"}
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP request for http://gateway:8080/alps/profile
+
+
+GET /alps/profile HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux i686; rv:123.0) Gecko/20100101 Firefox/123.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-b1d9059663f3d8357bcb2202200943f9e23a3ee9a61e198fdc3f354f1037cd54] Dumped HTTP response http://gateway:8080/alps/profile
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 143
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:10.868+00:00","path":"/alps/profile","status":404,"error":"Not Found","message":null,"requestId":"fe5f4459-493"}

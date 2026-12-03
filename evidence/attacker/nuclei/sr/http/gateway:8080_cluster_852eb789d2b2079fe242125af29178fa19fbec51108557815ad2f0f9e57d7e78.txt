@@ -1,0 +1,40 @@
+[cluster-852eb789d2b2079fe242125af29178fa19fbec51108557815ad2f0f9e57d7e78] Dumped HTTP request for http://gateway:8080/metrics
+
+
+GET /metrics HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux i686; rv:121.0) Gecko/20100101 Firefox/121.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-852eb789d2b2079fe242125af29178fa19fbec51108557815ad2f0f9e57d7e78] Dumped HTTP response http://gateway:8080/metrics
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 138
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.954+00:00","path":"/metrics","status":404,"error":"Not Found","message":null,"requestId":"4b6c43be-410"}
+[cluster-852eb789d2b2079fe242125af29178fa19fbec51108557815ad2f0f9e57d7e78] Dumped HTTP request for http://gateway:8080/actuator/metrics
+
+
+GET /actuator/metrics HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-852eb789d2b2079fe242125af29178fa19fbec51108557815ad2f0f9e57d7e78] Dumped HTTP response http://gateway:8080/actuator/metrics
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 917
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"names":["application.ready.time","application.started.time","disk.free","disk.total","executor.active","executor.completed","executor.pool.core","executor.pool.max","executor.pool.size","executor.queue.remaining","executor.queued","http.server.requests","jvm.buffer.count","jvm.buffer.memory.used","jvm.buffer.total.capacity","jvm.classes.loaded","jvm.classes.unloaded","jvm.gc.live.data.size","jvm.gc.max.data.size","jvm.gc.memory.allocated","jvm.gc.memory.promoted","jvm.gc.overhead","jvm.gc.pause","jvm.memory.committed","jvm.memory.max","jvm.memory.usage.after.gc","jvm.memory.used","jvm.threads.daemon","jvm.threads.live","jvm.threads.peak","jvm.threads.states","logback.events","process.cpu.usage","process.files.max","process.files.open","process.start.time","process.uptime","spring.cloud.gateway.requests","spring.cloud.gateway.routes.count","system.cpu.count","system.cpu.usage","system.load.average.1m"]}

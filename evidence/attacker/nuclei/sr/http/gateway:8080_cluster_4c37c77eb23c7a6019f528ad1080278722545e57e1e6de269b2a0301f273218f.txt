@@ -1,0 +1,40 @@
+[cluster-4c37c77eb23c7a6019f528ad1080278722545e57e1e6de269b2a0301f273218f] Dumped HTTP request for http://gateway:8080/scheduledtasks
+
+
+GET /scheduledtasks HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:71.0) Gecko/20100101 Firefox/71.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-4c37c77eb23c7a6019f528ad1080278722545e57e1e6de269b2a0301f273218f] Dumped HTTP response http://gateway:8080/scheduledtasks
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 145
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:07.875+00:00","path":"/scheduledtasks","status":404,"error":"Not Found","message":null,"requestId":"7cc5b284-406"}
+[cluster-4c37c77eb23c7a6019f528ad1080278722545e57e1e6de269b2a0301f273218f] Dumped HTTP request for http://gateway:8080/actuator/scheduledtasks
+
+
+GET /actuator/scheduledtasks HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_1_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.5 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-4c37c77eb23c7a6019f528ad1080278722545e57e1e6de269b2a0301f273218f] Dumped HTTP response http://gateway:8080/actuator/scheduledtasks
+
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 54
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+
+{"cron":[],"fixedDelay":[],"fixedRate":[],"custom":[]}

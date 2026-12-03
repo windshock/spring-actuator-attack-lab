@@ -1,0 +1,40 @@
+[cluster-b6964e0aee6dda4c1df221c322f7962f33ee1bbe2cfab762d0881a97c157be02] Dumped HTTP request for http://gateway:8080/static/%5c%5c..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/windows/win.ini
+
+
+GET /static/%255c%255c..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/windows/win.ini HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-b6964e0aee6dda4c1df221c322f7962f33ee1bbe2cfab762d0881a97c157be02] Dumped HTTP response http://gateway:8080/static/%5c%5c..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/windows/win.ini
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 235
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.291+00:00","path":"/static/%255c%255c..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/windows/win.ini","status":404,"error":"Not Found","message":null,"requestId":"9b80e4e1-408"}
+[cluster-b6964e0aee6dda4c1df221c322f7962f33ee1bbe2cfab762d0881a97c157be02] Dumped HTTP request for http://gateway:8080/spring-mvc-showcase/resources/%5c%5c..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/windows/win.ini
+
+
+GET /spring-mvc-showcase/resources/%255c%255c..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/windows/win.ini HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-b6964e0aee6dda4c1df221c322f7962f33ee1bbe2cfab762d0881a97c157be02] Dumped HTTP response http://gateway:8080/spring-mvc-showcase/resources/%5c%5c..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/..%5c/windows/win.ini
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 258
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.674+00:00","path":"/spring-mvc-showcase/resources/%255c%255c..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/..%255c/windows/win.ini","status":404,"error":"Not Found","message":null,"requestId":"387dc710-421"}

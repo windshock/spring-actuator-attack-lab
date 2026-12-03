@@ -1,0 +1,40 @@
+[cluster-d897c50ff064dc9c29172f5a87378dde51775ff35819419dff374e7f5e6a38ba] Dumped HTTP request for http://gateway:8080/httptrace
+
+
+GET /httptrace HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-d897c50ff064dc9c29172f5a87378dde51775ff35819419dff374e7f5e6a38ba] Dumped HTTP response http://gateway:8080/httptrace
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 140
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.770+00:00","path":"/httptrace","status":404,"error":"Not Found","message":null,"requestId":"82023c9a-444"}
+[cluster-d897c50ff064dc9c29172f5a87378dde51775ff35819419dff374e7f5e6a38ba] Dumped HTTP request for http://gateway:8080/actuator/httptrace
+
+
+GET /actuator/httptrace HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-d897c50ff064dc9c29172f5a87378dde51775ff35819419dff374e7f5e6a38ba] Dumped HTTP response http://gateway:8080/actuator/httptrace
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 149
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:08.777+00:00","path":"/actuator/httptrace","status":404,"error":"Not Found","message":null,"requestId":"b8d3cad3-448"}

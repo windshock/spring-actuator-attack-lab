@@ -1,0 +1,1000 @@
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080
+
+
+GET / HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux i686; rv:125.0) Gecko/20100101 Firefox/125.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 131
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.181+00:00","path":"/","status":404,"error":"Not Found","message":null,"requestId":"6eddb768-295"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/api-docs
+
+
+GET /api/api-docs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/api-docs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 143
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.188+00:00","path":"/api/api-docs","status":404,"error":"Not Found","message":null,"requestId":"710252bf-296"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/api-browser
+
+
+GET /api/api-browser HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1.1 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/api-browser
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 146
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.194+00:00","path":"/api/api-browser","status":404,"error":"Not Found","message":null,"requestId":"4c9547f5-297"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/cluster
+
+
+GET /api/cluster HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.8.17
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/cluster
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 142
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.197+00:00","path":"/api/cluster","status":404,"error":"Not Found","message":null,"requestId":"b1754dd4-298"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/dashboards
+
+
+GET /api/dashboards HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/dashboards
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 145
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.254+00:00","path":"/api/dashboards","status":404,"error":"Not Found","message":null,"requestId":"2f66715d-299"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/events/definitions
+
+
+GET /api/events/definitions HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64; rv:77.0) Gecko/20100101 Firefox/77.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/events/definitions
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 153
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.257+00:00","path":"/api/events/definitions","status":404,"error":"Not Found","message":null,"requestId":"310be09b-300"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/events/definitions/validate
+
+
+GET /api/events/definitions/validate HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/events/definitions/validate
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 162
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.261+00:00","path":"/api/events/definitions/validate","status":404,"error":"Not Found","message":null,"requestId":"3add81d5-301"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/events/notifications/test
+
+
+GET /api/events/notifications/test HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11) AppleWebKit/618.31.14 (KHTML, like Gecko) Version/17.7 Safari/618.31.14
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/events/notifications/test
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 160
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.264+00:00","path":"/api/events/notifications/test","status":404,"error":"Not Found","message":null,"requestId":"4e51b2ae-302"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/events/search
+
+
+GET /api/events/search HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.101 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/events/search
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 148
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.266+00:00","path":"/api/events/search","status":404,"error":"Not Found","message":null,"requestId":"e5dec736-303"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/free-enterprise/license
+
+
+GET /api/free-enterprise/license HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:108.0) Gecko/20100101 Firefox/108.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/free-enterprise/license
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 158
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.269+00:00","path":"/api/free-enterprise/license","status":404,"error":"Not Found","message":null,"requestId":"eacdf556-304"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/checkSubscriptions
+
+
+GET /api/plugins/org.graylog.enterprise.integrations/office365/checkSubscriptions HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/checkSubscriptions
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 207
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.272+00:00","path":"/api/plugins/org.graylog.enterprise.integrations/office365/checkSubscriptions","status":404,"error":"Not Found","message":null,"requestId":"ca6aac59-305"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/inputs
+
+
+GET /api/plugins/org.graylog.enterprise.integrations/office365/inputs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.44 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/inputs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 195
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.275+00:00","path":"/api/plugins/org.graylog.enterprise.integrations/office365/inputs","status":404,"error":"Not Found","message":null,"requestId":"2c19c15d-306"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/startSubscription
+
+
+GET /api/plugins/org.graylog.enterprise.integrations/office365/startSubscription HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; WebView/3.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.18362
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.enterprise.integrations/office365/startSubscription
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 206
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.277+00:00","path":"/api/plugins/org.graylog.enterprise.integrations/office365/startSubscription","status":404,"error":"Not Found","message":null,"requestId":"a0d9f5bd-307"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/cloudwatch/log_groups
+
+
+GET /api/plugins/org.graylog.integrations/aws/cloudwatch/log_groups HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux i686; rv:121.0) Gecko/20100101 Firefox/121.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/cloudwatch/log_groups
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 193
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.280+00:00","path":"/api/plugins/org.graylog.integrations/aws/cloudwatch/log_groups","status":404,"error":"Not Found","message":null,"requestId":"caeaa0b0-308"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/inputs
+
+
+GET /api/plugins/org.graylog.integrations/aws/inputs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:102.0) Gecko/20100101 Firefox/102.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/inputs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 178
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.283+00:00","path":"/api/plugins/org.graylog.integrations/aws/inputs","status":404,"error":"Not Found","message":null,"requestId":"87380aba-309"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_stream
+
+
+GET /api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_stream HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Debian; Linux i686; rv:126.0) Gecko/20100101 Firefox/126.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_stream
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 204
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.286+00:00","path":"/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_stream","status":404,"error":"Not Found","message":null,"requestId":"4120af44-310"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription
+
+
+GET /api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_1_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.5 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 210
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.289+00:00","path":"/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription","status":404,"error":"Not Found","message":null,"requestId":"35d9b64a-311"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription_policy
+
+
+GET /api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription_policy HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription_policy
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 217
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.292+00:00","path":"/api/plugins/org.graylog.integrations/aws/kinesis/auto_setup/create_subscription_policy","status":404,"error":"Not Found","message":null,"requestId":"8c89812c-312"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/health_check
+
+
+GET /api/plugins/org.graylog.integrations/aws/kinesis/health_check HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.2 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/health_check
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 192
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.295+00:00","path":"/api/plugins/org.graylog.integrations/aws/kinesis/health_check","status":404,"error":"Not Found","message":null,"requestId":"0a003ab7-313"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/streams
+
+
+GET /api/plugins/org.graylog.integrations/aws/kinesis/streams HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (ZZ; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.integrations/aws/kinesis/streams
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 187
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.297+00:00","path":"/api/plugins/org.graylog.integrations/aws/kinesis/streams","status":404,"error":"Not Found","message":null,"requestId":"c37c7653-314"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.archive/archives/catalog/rebuild
+
+
+GET /api/plugins/org.graylog.plugins.archive/archives/catalog/rebuild HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.archive/archives/catalog/rebuild
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 195
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.301+00:00","path":"/api/plugins/org.graylog.plugins.archive/archives/catalog/rebuild","status":404,"error":"Not Found","message":null,"requestId":"4c5402b6-315"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.archive/backends
+
+
+GET /api/plugins/org.graylog.plugins.archive/backends HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14.0) AppleWebKit/618.25.8 (KHTML, like Gecko) Version/17.3 Safari/618.25.8
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.archive/backends
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 179
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.304+00:00","path":"/api/plugins/org.graylog.plugins.archive/backends","status":404,"error":"Not Found","message":null,"requestId":"824109e8-316"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.archive/cluster/archives/catalog/rebuild
+
+
+GET /api/plugins/org.graylog.plugins.archive/cluster/archives/catalog/rebuild HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.93 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.archive/cluster/archives/catalog/rebuild
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 203
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.356+00:00","path":"/api/plugins/org.graylog.plugins.archive/cluster/archives/catalog/rebuild","status":404,"error":"Not Found","message":null,"requestId":"54fef140-317"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.collector/configurations
+
+
+GET /api/plugins/org.graylog.plugins.collector/configurations HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.collector/configurations
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 187
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.359+00:00","path":"/api/plugins/org.graylog.plugins.collector/configurations","status":404,"error":"Not Found","message":null,"requestId":"18752bb7-318"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.license/licenses/verify
+
+
+GET /api/plugins/org.graylog.plugins.license/licenses/verify HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.license/licenses/verify
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 186
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.362+00:00","path":"/api/plugins/org.graylog.plugins.license/licenses/verify","status":404,"error":"Not Found","message":null,"requestId":"52a10ce3-319"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.report/reports
+
+
+GET /api/plugins/org.graylog.plugins.report/reports HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.report/reports
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 177
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.366+00:00","path":"/api/plugins/org.graylog.plugins.report/reports","status":404,"error":"Not Found","message":null,"requestId":"42b2b533-320"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.security/team-sync/test/backend
+
+
+GET /api/plugins/org.graylog.plugins.security/team-sync/test/backend HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.security/team-sync/test/backend
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 194
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.369+00:00","path":"/api/plugins/org.graylog.plugins.security/team-sync/test/backend","status":404,"error":"Not Found","message":null,"requestId":"cc90a7f1-321"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/plugins/org.graylog.plugins.security/teams
+
+
+GET /api/plugins/org.graylog.plugins.security/teams HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:84.0) Gecko/20100101 Firefox/84.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/plugins/org.graylog.plugins.security/teams
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 177
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.372+00:00","path":"/api/plugins/org.graylog.plugins.security/teams","status":404,"error":"Not Found","message":null,"requestId":"e10fc515-322"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/scheduler/jobs
+
+
+GET /api/scheduler/jobs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/scheduler/jobs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 149
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.375+00:00","path":"/api/scheduler/jobs","status":404,"error":"Not Found","message":null,"requestId":"06dcc882-323"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/authentication/services/backends
+
+
+GET /api/system/authentication/services/backends HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/authentication/services/backends
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 174
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.378+00:00","path":"/api/system/authentication/services/backends","status":404,"error":"Not Found","message":null,"requestId":"9c8a61bd-324"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/authentication/services/test/backend/connection
+
+
+GET /api/system/authentication/services/test/backend/connection HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.11; rv:78.0) Gecko/20100101 Firefox/78.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/authentication/services/test/backend/connection
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 189
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.381+00:00","path":"/api/system/authentication/services/test/backend/connection","status":404,"error":"Not Found","message":null,"requestId":"f326e4ca-325"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/authentication/services/test/backend/login
+
+
+GET /api/system/authentication/services/test/backend/login HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/authentication/services/test/backend/login
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 184
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.384+00:00","path":"/api/system/authentication/services/test/backend/login","status":404,"error":"Not Found","message":null,"requestId":"88dbe196-326"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system
+
+
+GET /api/system HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 141
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.386+00:00","path":"/api/system","status":404,"error":"Not Found","message":null,"requestId":"be231298-327"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/content_packs
+
+
+GET /api/system/content_packs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Knoppix; Linux i686; rv:125.0) Gecko/20100101 Firefox/125.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/content_packs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 155
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.389+00:00","path":"/api/system/content_packs","status":404,"error":"Not Found","message":null,"requestId":"c15f9884-328"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/indexer/cluster/health
+
+
+GET /api/system/indexer/cluster/health HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.6.27
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/indexer/cluster/health
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 164
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.392+00:00","path":"/api/system/indexer/cluster/health","status":404,"error":"Not Found","message":null,"requestId":"2e719dc2-329"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/indexer/cluster/name
+
+
+GET /api/system/indexer/cluster/name HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/indexer/cluster/name
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 162
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.394+00:00","path":"/api/system/indexer/cluster/name","status":404,"error":"Not Found","message":null,"requestId":"d526415c-330"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/debug/events/cluster
+
+
+GET /api/system/debug/events/cluster HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Safari/605.1.25
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/debug/events/cluster
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 162
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.397+00:00","path":"/api/system/debug/events/cluster","status":404,"error":"Not Found","message":null,"requestId":"5a180e2b-331"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/debug/events/local
+
+
+GET /api/system/debug/events/local HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/debug/events/local
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 160
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.454+00:00","path":"/api/system/debug/events/local","status":404,"error":"Not Found","message":null,"requestId":"58c5b19c-332"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/jobs
+
+
+GET /api/system/jobs HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Fedora; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/jobs
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 146
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.458+00:00","path":"/api/system/jobs","status":404,"error":"Not Found","message":null,"requestId":"d6288dcc-333"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/pipelines/pipeline
+
+
+GET /api/system/pipelines/pipeline HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/pipelines/pipeline
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 160
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.461+00:00","path":"/api/system/pipelines/pipeline","status":404,"error":"Not Found","message":null,"requestId":"ece32bb5-334"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/pipelines/rule
+
+
+GET /api/system/pipelines/rule HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/pipelines/rule
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 156
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.465+00:00","path":"/api/system/pipelines/rule","status":404,"error":"Not Found","message":null,"requestId":"c04b6575-335"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/urlwhitelist/check
+
+
+GET /api/system/urlwhitelist/check HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/urlwhitelist/check
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 160
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.467+00:00","path":"/api/system/urlwhitelist/check","status":404,"error":"Not Found","message":null,"requestId":"91c5a92f-336"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/system/urlwhitelist/generate_regex
+
+
+GET /api/system/urlwhitelist/generate_regex HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.6.22
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/system/urlwhitelist/generate_regex
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 169
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.471+00:00","path":"/api/system/urlwhitelist/generate_regex","status":404,"error":"Not Found","message":null,"requestId":"d2a122b5-337"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views
+
+
+GET /api/views HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:88.0) Gecko/20100101 Firefox/88.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 140
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.474+00:00","path":"/api/views","status":404,"error":"Not Found","message":null,"requestId":"13163093-338"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views/fields
+
+
+GET /api/views/fields HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/118.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views/fields
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 147
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.476+00:00","path":"/api/views/fields","status":404,"error":"Not Found","message":null,"requestId":"e0196f46-339"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views/forValue
+
+
+GET /api/views/forValue HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.14; rv:109.0) Gecko/20100101 Firefox/115.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views/forValue
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 149
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.479+00:00","path":"/api/views/forValue","status":404,"error":"Not Found","message":null,"requestId":"9383db1c-340"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views/search/messages
+
+
+GET /api/views/search/messages HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views/search/messages
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 156
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.482+00:00","path":"/api/views/search/messages","status":404,"error":"Not Found","message":null,"requestId":"6c637a6e-341"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views/search/metadata
+
+
+GET /api/views/search/metadata HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 11) AppleWebKit/616.17 (KHTML, like Gecko) Version/17.3.75 Safari/616.17
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views/search/metadata
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 156
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.485+00:00","path":"/api/views/search/metadata","status":404,"error":"Not Found","message":null,"requestId":"b95a3c16-342"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/views/search/sync
+
+
+GET /api/views/search/sync HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (CentOS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/views/search/sync
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 152
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.487+00:00","path":"/api/views/search/sync","status":404,"error":"Not Found","message":null,"requestId":"f2a65d86-343"}
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP request for http://gateway:8080/api/users
+
+
+GET /api/users HTTP/1.1
+Host: gateway:8080
+User-Agent: Mozilla/5.0 (SS; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+Connection: close
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+
+[cluster-30d8e3494bbf2044ad5c9e765bb66769c90aa8aa090278c282b689fb6203be1e] Dumped HTTP response http://gateway:8080/api/users
+
+HTTP/1.1 404 Not Found
+Connection: close
+Content-Length: 140
+Content-Type: application/json
+
+{"timestamp":"2026-12-03T09:41:06.490+00:00","path":"/api/users","status":404,"error":"Not Found","message":null,"requestId":"a4a5b1c3-344"}

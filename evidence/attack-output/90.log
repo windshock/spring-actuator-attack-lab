@@ -1,0 +1,5 @@
+[2026-12-03T09:46:48.304Z] === 남은 라우트 정리 ===
+[2026-12-03T09:46:48.310Z] 9-cleanup          GET  /actuator/gateway/routes                                       -> 200        315 B      6 ms  # list routes
+[2026-12-03T09:46:48.311Z] 현재 라우트: ['ReactiveCompositeDiscoveryClient_MODULE-SVC-MEMBER']
+[2026-12-03T09:46:48.314Z] 9-cleanup          GET  /actuator/gateway/routes                                       -> 200        315 B      2 ms  # routes after cleanup
+[2026-12-03T09:46:48.314Z] 정리 후 라우트: ['ReactiveCompositeDiscoveryClient_MODULE-SVC-MEMBER']
