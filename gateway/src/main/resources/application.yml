@@ -25,6 +25,11 @@ management:
       exposure:
         # [취약 설정] 모든 actuator 엔드포인트를 노출한다 (gateway, env, heapdump 포함)
         include: '*'
+  info:
+    env:
+      # [취약 설정] /actuator/info 에 info.* 설정값(앱 이름, Git 정보)을 노출한다.
+      # Spring Boot 2.6 부터는 기본값이 false 라서 켜야 나온다.
+      enabled: true
   endpoint:
     health:
       # [취약 설정] 연동 상태가 상세히 보인다

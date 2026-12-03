@@ -13,3 +13,6 @@ build/
 # 스크립트 캐시
 __pycache__/
 .staged-build
+
+# 단계별 로그 스냅샷 (pre-reset, final 만 보관한다)
+evidence/logs/snap-*/

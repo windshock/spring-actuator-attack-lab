@@ -5,6 +5,11 @@
 클라우드 키·개인정보를 추출한다. /actuator/env 에서는 ****** 로 가려졌던 값이
 힙 덤프에는 그대로 남아 있는지 비교한다.
 
+힙 덤프 안의 문자열 표현(JDK 11 compact strings, 랩의 JDK 에서 실험으로 확인):
+  - ASCII/Latin-1 문자열은 1바이트(Latin-1)로 저장된다 → 그냥 바이트 검색으로 보인다.
+  - 한글 등 비 Latin 문자열은 UTF-16 으로 저장되는데 바이트 순서가 네이티브 순서다
+    (x86 에서는 little-endian). 따라서 UTF-16LE 로 찾아야 한다. UTF-16BE 로는 안 보인다.
+
 사용: python3 04_heapdump.py
 """
 import base64
@@ -22,15 +27,16 @@ TARGETS = [
     ("module-svc-member", "module-svc-member/actuator/heapdump"),
 ]
 
-# hprof 안에서 찾을 패턴. ASCII 문자열은 Latin-1 바이트 배열로, 한글 등은 UTF-16BE 로 저장된다.
+# (키, 표시명, 정규식) — ASCII 범위라 1바이트 저장분을 그대로 찾는다.
 PATTERNS = [
     ("lab-secret", "비밀값(LAB-ONLY)", re.compile(rb"LAB-ONLY-[A-Za-z0-9/\-]{4,}")),
     ("lab-cloud-key", "클라우드 키(합성)", re.compile(rb"LABONLY[A-Za-z0-9/]{8,}")),
-    ("jwt", "JWT 세션 토큰", re.compile(rb"eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{16,}")),
-    ("db-endpoint", "내부 DB 주소", re.compile(rb"lab-mysql\.spring-actuator-lab\.svc\.cluster\.local:3306")),
+    ("jwt", "JWT 세션 토큰",
+     re.compile(rb"eyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{16,}")),
+    ("db-endpoint", "내부 DB 주소",
+     re.compile(rb"lab-mysql\.spring-actuator-lab\.svc\.cluster\.local:3306")),
     ("email", "이메일(합성)", re.compile(rb"[a-z]+@lab\.example")),
-    ("phone", "휴대전화번호(합성, UTF-16BE)",
-     re.compile("010-0000-".encode("utf-16-be") + rb"(?:\x00[0-9]){4}")),
+    ("phone", "휴대전화번호(합성)", re.compile(rb"010-0000-[0-9]{4}")),
 ]
 NAMES = ["홍길동", "김영희", "이철수", "관리자"]
 SENSITIVE_KEY = re.compile(r"password|secret|key|token|credential", re.I)
@@ -55,17 +61,22 @@ def download(target, path):
     # 실제로 hprof 인지 확인한다 (매직: JAVA PROFILE 1.0.2)
     with open(out, "rb") as handle:
         magic = handle.read(18)
-    L.log(f"내려받음: {row['resp_bytes']:,} B  sha256={row['sha256']}  magic={magic!r}")
+    L.log(f"내려받음: {row['resp_bytes']:,} B  {row['elapsed_ms']} ms  sha256={row['sha256']}  magic={magic!r}")
     return {"target": target, "path": "/" + path, "bytes": row["resp_bytes"], "sha256": row["sha256"],
             "elapsed_ms": row["elapsed_ms"], "magic": magic.decode("latin-1"), "file": out}
 
 
 def scan(data):
+    """ASCII 패턴과 한글 이름(UTF-16LE/BE)의 출현 횟수를 센다."""
     hits = {key: Counter() for key, _, _ in PATTERNS}
     for key, _, pattern in PATTERNS:
         for match in pattern.finditer(data):
-            hits[key][match.group(0)] += 1
-    names = Counter({name: data.count(name.encode("utf-16-be")) for name in NAMES})
+            hits[key][match.group(0).decode("latin-1")] += 1
+    names = {}
+    for name in NAMES:
+        names[name] = {"utf16le": data.count(name.encode("utf-16-le")),
+                       "utf16be": data.count(name.encode("utf-16-be")),
+                       "utf8": data.count(name.encode("utf-8"))}
     return hits, names
 
 
@@ -88,15 +99,18 @@ def render(result, hits, names, masked):
     for name, source in sorted(masked.items()):
         lines.append(f"    - `{name}` (출처: {source})")
     lines.append("")
-    lines.append("| 분류 | 가려짐 여부 | 값 (LAB 전용 합성값) | 발견 횟수 |")
+    lines.append("| 분류 | 힙 덤프에서 | 값 (LAB 전용 합성값) | 발견 횟수 |")
     lines.append("|---|---|---|---|")
-    for key, title, pattern in PATTERNS:
+    for key, title, _ in PATTERNS:
         for value, count in hits[key].most_common(12):
-            shown = value.decode("utf-16-be") if "UTF-16BE" in title else value.decode("latin-1")
-            lines.append(f"| {title} | heapdump 평문 | `{shown}` | {count} |")
-    for name, count in names.items():
-        if count:
-            lines.append(f"| 회원 이름(합성) | heapdump 평문 | `{name}` | {count} |")
+            shown = value
+            if key == "jwt":
+                shown = value[:24] + "…  payload=" + jwt_payload(value)
+            lines.append(f"| {title} | 평문 | `{shown}` | {count} |")
+    for name, encodings in names.items():
+        if encodings["utf16le"] or encodings["utf16be"]:
+            lines.append(f"| 회원 이름(합성) | 평문 (UTF-16LE {encodings['utf16le']}, UTF-16BE {encodings['utf16be']}) "
+                         f"| `{name}` | {encodings['utf16le'] + encodings['utf16be']} |")
     lines.append("")
     return lines
 
@@ -122,18 +136,16 @@ def main():
             "bytes": result["bytes"], "sha256": digest, "elapsed_ms": result["elapsed_ms"],
             "masked_keys": sorted(masked),
             "hits": {key: dict(values) for key, values in hits.items()},
-            "names": dict(names),
+            "names": names,
         }
         L.log(f"{result['target']}: 추출 결과")
         for key, title, _ in PATTERNS:
             for value, count in hits[key].most_common(5):
-                shown = value.decode("utf-16-be") if "UTF-16BE" in title else value.decode("latin-1")
-                if key == "jwt":
-                    shown = shown[:24] + "…  payload=" + jwt_payload(shown)
+                shown = value[:24] + "…  payload=" + jwt_payload(value) if key == "jwt" else value
                 print(f"  [{title}] {shown}  (×{count})")
-        for name, count in names.items():
-            if count:
-                print(f"  [회원 이름(합성)] {name}  (×{count})")
+        for name, encodings in names.items():
+            if encodings["utf16le"] or encodings["utf16be"]:
+                print(f"  [회원 이름(합성)] {name}  (UTF-16LE ×{encodings['utf16le']})")
         # 덤프 파일은 크므로 결과를 뽑은 뒤 지운다. 해시와 추출 결과만 남긴다.
         os.remove(result["file"])
         L.log(f"{result['target']}: sha256 재확인 {digest == result['sha256']}, 덤프 파일 삭제")

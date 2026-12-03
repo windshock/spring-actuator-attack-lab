@@ -32,11 +32,14 @@ echo "$START" > "$OUT/start.txt"
 echo "[nuclei] start $START  target=$GATEWAY  templates=$(ls /attack/nuclei-templates/*.yaml | wc -l)"
 
 # -duc : 바이너리·템플릿 자동 업데이트 검사를 끈다. 받아 둔 버전과 템플릿을 그대로 쓴다.
+# -system-resolvers : Nuclei 의 자체 DNS 확인자는 클러스터 내부 이름(gateway)을 풀지 못한다. 시스템 확인자를 쓴다.
 # -srd : 매칭된 요청/응답을 저장해 증거로 쓴다.
-timeout 900 "$BIN" -duc -silent -nc -t /attack/nuclei-templates -u "$GATEWAY" \
-  -srd "$OUT/sr" -o "$OUT/findings.txt" || echo "[nuclei] exit=$?"
+# -silent 를 빼고 run.log 에 전체 출력을 남긴다. 로드된 템플릿 수, OAST 서버 상태, 실패 이유가 여기에 보인다.
+"$BIN" -duc -nc -system-resolvers -t /attack/nuclei-templates -u "$GATEWAY" \
+  -srd "$OUT/sr" -o "$OUT/findings.txt" > "$OUT/run.log" 2>&1 || echo "[nuclei] exit=$?"
 
 END=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 echo "$END" > "$OUT/end.txt"
+grep -E '^\[(INF|WRN|ERR)\]' "$OUT/run.log" | grep -vE 'metrics server|nuclei-ignore|cloud is disabled' | head -40
 echo "[nuclei] end $END  findings: $(grep -c . "$OUT/findings.txt" 2>/dev/null || echo 0)"
 echo "[nuclei] saved to $OUT"

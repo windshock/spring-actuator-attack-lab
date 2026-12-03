@@ -32,10 +32,16 @@ management:
       exposure:
         # [취약 설정] 모든 actuator 엔드포인트를 노출한다
         include: '*'
+  info:
+    env:
+      # [취약 설정] /actuator/info 에 info.* 설정값(앱 이름, Git 정보)을 노출한다.
+      # Spring Boot 2.6 부터는 기본값이 false 라서 켜야 나온다.
+      enabled: true
   endpoint:
     env:
       post:
-        # [취약 설정] POST /actuator/env 로 설정 값을 바꿀 수 있다
+        # [취약 설정] POST /actuator/env 로 설정 값을 바꿀 수 있다.
+        # Spring Cloud(spring-cloud-context) 기능이고 기본값은 false 다. 운영에서 켜는 경우가 있다.
         enabled: true
     shutdown:
       # [취약 설정] POST /actuator/shutdown 으로 서비스를 내릴 수 있다
