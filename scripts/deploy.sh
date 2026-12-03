@@ -23,6 +23,12 @@ kubectl --kubeconfig "$K" -n "$NS" create configmap attacker-nuclei-templates \
 
 kubectl --kubeconfig "$K" apply -f "$ROOT/k8s/lab.yaml"
 
+# 적용 결과를 검증한다. 매니페스트의 문서 구분 실수 등으로 객체가 조용히 빠질 수 있다.
+for svc in eureka-server gateway module-svc-member; do
+  kubectl --kubeconfig "$K" -n "$NS" get service "$svc" >/dev/null 2>&1 \
+    || { echo "service/$svc 가 생성되지 않았습니다. k8s/lab.yaml 을 확인하세요."; exit 1; }
+done
+
 if [ "$WAIT" = 1 ]; then
   for d in eureka-server gateway module-svc-member attacker; do
     k rollout status "deploy/$d" --timeout=420s

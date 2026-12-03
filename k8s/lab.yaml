@@ -70,6 +70,7 @@ spec:
     - port: 8761
       targetPort: 8761
 
+---
 # ───────────── API Gateway (CVE-2022-22947, Spring Cloud Gateway 3.1.0) ─────────────
 apiVersion: apps/v1
 kind: Deployment
@@ -97,8 +98,8 @@ spec:
         - name: gateway
           image: eclipse-temurin:11-jdk
           imagePullPolicy: IfNotPresent
-          # reactor.netty.http.server.accesslog=true : Reactor Netty 기본 access log 활성화
-          command: [java, -Dreactor.netty.http.server.accesslog=true, -Xmx320m, -jar, /jars/gateway.jar]
+          # reactor.netty.http.server.accessLogEnabled : Reactor Netty 기본 access log 활성화 (1.0.32 기준 속성명. 옛 이름인 ...accesslog 는 무시된다)
+          command: [java, -Dreactor.netty.http.server.accessLogEnabled=true, -Xmx320m, -jar, /jars/gateway.jar]
           ports:
             - containerPort: 8080
           readinessProbe:
@@ -136,6 +137,7 @@ spec:
     - port: 8080
       targetPort: 8080
 
+---
 # ───────────── 회원 서비스 (actuator 전체 노출 + swagger + jolokia) ─────────────
 apiVersion: apps/v1
 kind: Deployment
@@ -214,6 +216,7 @@ spec:
     - port: 8080
       targetPort: 8080
 
+---
 # ───────────── 공격자 (클러스터 안의 별도 파드, 실제 공격자 IP 가 로그에 남도록) ─────────────
 apiVersion: apps/v1
 kind: Deployment

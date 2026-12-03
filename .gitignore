@@ -12,3 +12,4 @@ build/
 
 # 스크립트 캐시
 __pycache__/
+.staged-build

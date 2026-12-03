@@ -1,0 +1,26 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/7.6.4/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :eureka-server:clean UP-TO-DATE
+> Task :gateway:clean UP-TO-DATE
+> Task :member-service:clean UP-TO-DATE
+> Task :eureka-server:bootBuildInfo
+> Task :eureka-server:compileJava
+> Task :eureka-server:processResources
+> Task :eureka-server:classes
+> Task :eureka-server:bootJarMainClassName
+> Task :eureka-server:bootJar
+> Task :gateway:bootBuildInfo
+> Task :gateway:compileJava
+> Task :gateway:processResources
+> Task :gateway:classes
+> Task :gateway:bootJarMainClassName
+> Task :gateway:bootJar
+> Task :member-service:bootBuildInfo
+> Task :member-service:compileJava
+> Task :member-service:processResources
+> Task :member-service:classes
+> Task :member-service:bootJarMainClassName
+> Task :member-service:bootJar
+
+BUILD SUCCESSFUL in 22s
+18 actionable tasks: 15 executed, 3 up-to-date
