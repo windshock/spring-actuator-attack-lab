@@ -1,0 +1,22 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+eureka:
+  client:
+    # 자기 자신에는 등록하지 않는 단독 레지스트리
+    register-with-eureka: false
+    fetch-registry: false
+
+# 레지스트리는 올바르게 설정된 기준선으로 둔다: health/info만 노출, 상세 정보는 숨김
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never

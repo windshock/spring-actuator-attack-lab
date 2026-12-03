@@ -1,0 +1,9 @@
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
+    // /v2/api-docs, /v3/api-docs, /swagger-ui.html, /swagger-resources, /webjars 를 노출하기 위한 구형 API 문서 라이브러리
+    implementation 'io.springfox:springfox-boot-starter:3.0.0'
+    // /actuator/jolokia (JMX 원격 조작)
+    implementation 'org.jolokia:jolokia-core:1.6.2'
+}

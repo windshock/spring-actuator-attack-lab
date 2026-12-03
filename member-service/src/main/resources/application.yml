@@ -1,0 +1,67 @@
+server:
+  port: 8080
+  tomcat:
+    accesslog:
+      # /dev/stdout 트릭: Tomcat access log 를 컨테이너 표준 출력으로 보낸다.
+      # X-Forwarded-For 를 함께 남기지 않으면 게이트웨이 뒤에서는 %h 가 게이트웨이 IP 로만 보인다.
+      enabled: true
+      directory: /dev
+      prefix: stdout
+      suffix: ""
+      file-date-format: ""
+      pattern: '%h %l %u %t "%r" %s %b "%{User-Agent}i" "%{Referer}i" %D xff=%{X-Forwarded-For}i'
+
+spring:
+  application:
+    name: module-svc-member
+  mvc:
+    pathmatch:
+      # springfox 3.0.0 이 Boot 2.6+ 기본값(path-pattern-parser)과 맞지 않아 되돌린다
+      matching-strategy: ant_path_matcher
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        # [취약 설정] 모든 actuator 엔드포인트를 노출한다
+        include: '*'
+  endpoint:
+    env:
+      post:
+        # [취약 설정] POST /actuator/env 로 설정 값을 바꿀 수 있다
+        enabled: true
+    shutdown:
+      # [취약 설정] POST /actuator/shutdown 으로 서비스를 내릴 수 있다
+      enabled: true
+    health:
+      # [취약 설정] 연동 상태가 상세히 보인다
+      show-details: always
+
+# /actuator/info 에 노출되는 값. git 정보는 실제 커밋이 아니라 흉내낸 합성값이다.
+info:
+  app:
+    name: module-svc-member
+  git:
+    branch: main
+    commit:
+      id: 9f8e7d6
+      time: 2026-12-03T00:00:00Z
+
+# LAB 전용 합성 비밀값. 실제 자격증명이 아니다.
+# DB 비밀번호·클라우드 키는 환경변수에서, 나머지는 이 파일이나 JVM 시스템 속성(-Dlab.secrets.api-key)에서 온다.
+# 출처가 달라도 /actuator/env 에서는 ****** 로 가려지고 힙 덤프에는 평문으로 남는다.
+lab:
+  secrets:
+    db-host: ${DB_HOST}
+    db-user: ${DB_USER}
+    db-password: ${DB_PASSWORD}
+    jwt-signing-key: LAB-ONLY-JWT-HS256-SIGNING-KEY-5d4c3b2a1f
+    cloud-access-key: ${AWS_ACCESS_KEY_ID}
+    cloud-secret-key: ${AWS_SECRET_ACCESS_KEY}

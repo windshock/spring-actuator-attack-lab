@@ -1,0 +1,52 @@
+// Spring Boot Actuator 노출 + CVE-2022-22947 공격 랩.
+// 빌드는 Mac에서 돌리지 않고 DFIRtx dev 클러스터 빌더(scripts/build.sh)로 한다.
+//
+// 플러그인은 plugins {} 블록 대신 buildscript 방식으로 가져온다.
+// 클러스터에서 plugins.gradle.org 도달 여부가 확인되지 않았고, 두 플러그인은
+// Maven Central에도 올라와 있어 그쪽만으로 해석되도록 한다.
+
+buildscript {
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'org.springframework.boot:spring-boot-gradle-plugin:2.6.15'
+        classpath 'io.spring.dependency-management:io.spring.dependency-management.gradle.plugin:1.0.15.RELEASE'
+    }
+}
+
+subprojects {
+    apply plugin: 'java'
+    apply plugin: 'org.springframework.boot'
+    apply plugin: 'io.spring.dependency-management'
+
+    group = 'lab.actuator'
+    version = '1.0.0'
+
+    java {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    repositories {
+        mavenCentral()
+    }
+
+    dependencyManagement {
+        imports {
+            // 2021.0.0 = Spring Cloud Gateway 3.1.0 + Spring Cloud Netflix 3.1.0.
+            // Gateway 3.1.0은 CVE-2022-22947 영향 버전이다(수정 버전 3.1.1). 올리지 말 것.
+            mavenBom "org.springframework.cloud:spring-cloud-dependencies:2021.0.0"
+        }
+    }
+
+    springBoot {
+        // /actuator/info 에 빌드 정보(build.artifact, build.version, build.time) 노출
+        buildInfo()
+    }
+
+    bootJar {
+        // 빌더가 하위 프로젝트 JAR을 한 디렉터리에 평평하게 모으므로 이름이 겹치면 안 된다.
+        archiveFileName = "${project.name}.jar"
+    }
+}

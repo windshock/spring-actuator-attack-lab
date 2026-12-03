@@ -1,0 +1,2 @@
+rootProject.name = 'spring-actuator-attack-lab'
+include 'eureka-server', 'gateway', 'member-service'

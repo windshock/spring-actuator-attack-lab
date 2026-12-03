@@ -1,0 +1,283 @@
+# Spring Boot Actuator 공격 랩 구성.
+#   attacker ──▶ gateway:8080 ──(서비스 ID 자동 라우트 /module-svc-member/**)──▶ module-svc-member:8080
+#                        │                                                      │
+#                        └──────────── eureka-server:8761 (서비스 등록/조회) ──────┘
+# 서비스는 ClusterIP 만 쓴다. 외부 노출(Ingress/NodePort)은 없다.
+# 빌드 순서: scripts/build.sh → scripts/stage_jars.sh → scripts/deploy.sh
+
+# ───────────── Eureka 레지스트리 (올바르게 설정된 기준선) ─────────────
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: eureka-server
+  namespace: spring-actuator-lab
+  labels:
+    app: eureka-server
+    spring-actuator-lab: "true"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: eureka-server
+  template:
+    metadata:
+      labels:
+        app: eureka-server
+        spring-actuator-lab: "true"
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: dfirtx-worker-dev06
+      terminationGracePeriodSeconds: 20
+      containers:
+        - name: eureka-server
+          image: eclipse-temurin:11-jdk
+          imagePullPolicy: IfNotPresent
+          command: [java, -Xmx320m, -jar, /jars/eureka-server.jar]
+          ports:
+            - containerPort: 8761
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: 8761
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 18
+          resources:
+            requests:
+              cpu: 100m
+              memory: 400Mi
+            limits:
+              cpu: "1"
+              memory: 640Mi
+          volumeMounts:
+            - name: jars
+              mountPath: /jars
+              readOnly: true
+      volumes:
+        - name: jars
+          persistentVolumeClaim:
+            claimName: spring-actuator-lab-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: eureka-server
+  namespace: spring-actuator-lab
+spec:
+  selector:
+    app: eureka-server
+  ports:
+    - port: 8761
+      targetPort: 8761
+
+# ───────────── API Gateway (CVE-2022-22947, Spring Cloud Gateway 3.1.0) ─────────────
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gateway
+  namespace: spring-actuator-lab
+  labels:
+    app: gateway
+    spring-actuator-lab: "true"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: gateway
+  template:
+    metadata:
+      labels:
+        app: gateway
+        spring-actuator-lab: "true"
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: dfirtx-worker-dev06
+      terminationGracePeriodSeconds: 20
+      containers:
+        - name: gateway
+          image: eclipse-temurin:11-jdk
+          imagePullPolicy: IfNotPresent
+          # reactor.netty.http.server.accesslog=true : Reactor Netty 기본 access log 활성화
+          command: [java, -Dreactor.netty.http.server.accesslog=true, -Xmx320m, -jar, /jars/gateway.jar]
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 18
+          resources:
+            requests:
+              cpu: 100m
+              memory: 400Mi
+            limits:
+              cpu: "1"
+              memory: 640Mi
+          volumeMounts:
+            - name: jars
+              mountPath: /jars
+              readOnly: true
+      volumes:
+        - name: jars
+          persistentVolumeClaim:
+            claimName: spring-actuator-lab-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: gateway
+  namespace: spring-actuator-lab
+spec:
+  selector:
+    app: gateway
+  ports:
+    - port: 8080
+      targetPort: 8080
+
+# ───────────── 회원 서비스 (actuator 전체 노출 + swagger + jolokia) ─────────────
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: module-svc-member
+  namespace: spring-actuator-lab
+  labels:
+    app: module-svc-member
+    spring-actuator-lab: "true"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: module-svc-member
+  template:
+    metadata:
+      labels:
+        app: module-svc-member
+        spring-actuator-lab: "true"
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: dfirtx-worker-dev06
+      terminationGracePeriodSeconds: 20
+      containers:
+        - name: module-svc-member
+          image: eclipse-temurin:11-jdk
+          imagePullPolicy: IfNotPresent
+          # -Dlab.secrets.api-key : 시스템 속성으로 들어오는 비밀값 (jolokia 로 가려지지 않고 읽힌다)
+          command: [java, -Dlab.secrets.api-key=LAB-ONLY-API-KEY-3e4f5a6b7c, -Xmx450m, -jar, /jars/member-service.jar]
+          ports:
+            - containerPort: 8080
+          # 아래 값은 전부 LAB 전용 합성값이다. 실제 자격증명이 아니다.
+          env:
+            - name: DB_HOST
+              value: lab-mysql.spring-actuator-lab.svc.cluster.local:3306
+            - name: DB_USER
+              value: lab_app
+            - name: DB_PASSWORD
+              value: LAB-ONLY-DB-PASSWORD-7f3a9c2e
+            - name: AWS_ACCESS_KEY_ID
+              value: LABONLYAKIA000000000000
+            - name: AWS_SECRET_ACCESS_KEY
+              value: LABONLYSECRET/00000000000000000000000000
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 18
+          resources:
+            requests:
+              cpu: 100m
+              memory: 500Mi
+            limits:
+              cpu: "1"
+              memory: 896Mi
+          volumeMounts:
+            - name: jars
+              mountPath: /jars
+              readOnly: true
+      volumes:
+        - name: jars
+          persistentVolumeClaim:
+            claimName: spring-actuator-lab-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: module-svc-member
+  namespace: spring-actuator-lab
+spec:
+  selector:
+    app: module-svc-member
+  ports:
+    - port: 8080
+      targetPort: 8080
+
+# ───────────── 공격자 (클러스터 안의 별도 파드, 실제 공격자 IP 가 로그에 남도록) ─────────────
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: attacker
+  namespace: spring-actuator-lab
+  labels:
+    app: attacker
+    spring-actuator-lab: "true"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: attacker
+  template:
+    metadata:
+      labels:
+        app: attacker
+        spring-actuator-lab: "true"
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: dfirtx-worker-dev06
+      containers:
+        - name: attacker
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: [sleep, "3650000"]
+          env:
+            - name: LAB_GATEWAY
+              value: http://gateway:8080
+            - name: EVIDENCE
+              value: /evidence
+            - name: POD_IP
+              valueFrom:
+                fieldRef:
+                  fieldPath: status.podIP
+          resources:
+            requests:
+              cpu: 20m
+              memory: 64Mi
+            limits:
+              cpu: "1"
+              memory: 640Mi
+          volumeMounts:
+            - name: scripts
+              mountPath: /attack
+              readOnly: true
+            - name: nuclei-templates
+              mountPath: /attack/nuclei-templates
+              readOnly: true
+            - name: evidence
+              mountPath: /evidence
+            - name: tool
+              mountPath: /tool
+      volumes:
+        - name: scripts
+          configMap:
+            name: attacker-scripts
+        - name: nuclei-templates
+          configMap:
+            name: attacker-nuclei-templates
+        - name: evidence
+          emptyDir:
+            sizeLimit: 1Gi
+        - name: tool
+          emptyDir:
+            sizeLimit: 256Mi

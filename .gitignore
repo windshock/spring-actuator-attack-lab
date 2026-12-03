@@ -1,0 +1,14 @@
+# Gradle / 빌드 산출물 (JAR은 클러스터 PVC에만 둔다)
+.gradle/
+build/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 힙 덤프는 해시와 추출 결과만 보관한다
+*.hprof
+
+# macOS
+.DS_Store
+
+# 스크립트 캐시
+__pycache__/
