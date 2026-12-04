@@ -5,40 +5,39 @@
 
 | 단계 | 시각 | 요청 | 게이트웨이 | 회원 서비스 | 초당 요청 | 상태 코드 | 응답 바이트 합계 | 최대 응답 1건 |
 |---|---|---|---|---|---|---|---|---|
-| kubelet readiness probe (공격과 무관) | 09:39:34–09:46:44 | 71 | 40 | 31 | 0.2 | {'2xx': 58, '5xx': 13} | 51,970 | 901 |
-| 1단계 탐색 — 경로 대량 요청 (스크립트) | 09:40:33–09:40:51 | 142 | 131 | 11 | 7.8 | {'2xx': 58, '4xx': 84} | 162,914,046 | 55,274,600 |
-| 1단계 탐색 — 같은 경로를 브라우저 UA 로 재요청 | 09:40:52–09:40:58 | 48 | 44 | 4 | 7.9 | {'2xx': 20, '4xx': 28} | 53,850,278 | 53,436,031 |
+| kubelet readiness probe (공격과 무관) | 09:39:34–09:46:44 | 83 | 44 | 39 | 0.2 | {'2xx': 70, '5xx': 13} | 59,939 | 901 |
+| 1단계 탐색 — 경로 대량 요청 (스크립트) | 09:40:33–09:40:51 | 138 | 129 | 9 | 7.6 | {'2xx': 54, '4xx': 84} | 162,911,214 | 55,274,600 |
+| 1단계 탐색 — 같은 경로를 브라우저 UA 로 재요청 | 09:40:52–09:40:58 | 46 | 43 | 3 | 7.6 | {'2xx': 18, '4xx': 28} | 53,848,862 | 53,436,031 |
 | 1단계 탐색 — 실제 스캐너 Nuclei | 09:41:03–09:41:10 | 310 | 310 | 0 | 43.6 | {'2xx': 15, '4xx': 295} | 606,151 | 166,819 |
-| 2단계 정보 수집 | 09:44:00–09:44:04 | 40 | 28 | 12 | 9.4 | {'2xx': 37, '4xx': 3} | 760,762 | 166,819 |
+| 2단계 정보 수집 | 09:44:00–09:44:01 | 38 | 27 | 11 | 24.2 | {'2xx': 35, '4xx': 3} | 759,346 | 166,819 |
 | 3단계 탈취 — heapdump | 09:44:02–09:44:05 | 5 | 3 | 2 | 1.8 | {'2xx': 5} | 154,208,223 | 53,160,427 |
 | 4단계 RCE — CVE-2022-22947 | 09:44:06–09:44:07 | 13 | 13 | 0 | 28.5 | {'2xx': 13} | 8,345 | 5,283 |
 | 5단계 내부 서비스 호출 | 09:44:08–09:44:08 | 19 | 12 | 7 | 116.8 | {'2xx': 14, '4xx': 5} | 136,794 | 66,284 |
 | 4단계 RCE 체인 — env POST + refresh | 09:44:09–09:45:21 | 9 | 6 | 3 | 0.1 | {'2xx': 8, '4xx': 1} | 447 | 137 |
-| 운영자 대기 (재시작 뒤 경로 정상화 확인) | 09:45:54–09:46:48 | 13 | 8 | 5 | 0.2 | {'2xx': 7, '5xx': 6} | 4,987 | 610 |
+| 운영자 조치 (회원 서비스 재시작·정상화 대기) | 09:45:55–09:46:48 | 9 | 8 | 1 | 0.2 | {'2xx': 3, '5xx': 6} | 2,682 | 598 |
 | 4단계 — jolokia·loggers | 09:46:31–09:46:31 | 18 | 9 | 9 | 20.0 | {'2xx': 18} | 138,571 | 65,366 |
 | 4단계 — shutdown | 09:46:31–09:46:31 | 2 | 1 | 1 | 2.1 | {'2xx': 2} | 70 | 35 |
 | 정리 — 남은 라우트 삭제 | 09:46:48–09:46:48 | 2 | 2 | 0 | 502.8 | {'2xx': 2} | 630 | 315 |
 
 ## kubelet readiness probe (공격과 무관)
 
-- 시각: 09:39:34.000 – 09:46:44.031 UTC (430.0초), 요청 71건
+- 시각: 09:39:34.000 – 09:46:44.031 UTC (430.0초), 요청 83건
 - 서버가 본 클라이언트 IP: ['10.233.69.1']
 - 10초 버킷 최다 요청: 2건
 - 경로(서비스·메서드·경로 조합 2가지):
-  - `GET /actuator/health` (gateway) ×40 → 200,503
-  - `GET /actuator/health` (module-svc-member) ×31 → 200
+  - `GET /actuator/health` (gateway) ×44 → 200,503
+  - `GET /actuator/health` (module-svc-member) ×39 → 200
 - User-Agent:
-  - `kube-probe/1.36` ×71
+  - `kube-probe/1.36` ×83
 
 ## 1단계 탐색 — 경로 대량 요청 (스크립트)
 
-- 시각: 09:40:33.852 – 09:40:51.943 UTC (18.1초), 요청 142건
-- 서버가 본 클라이언트 IP: ['10.233.69.1', '10.233.69.79', '10.233.69.90']
+- 시각: 09:40:33.852 – 09:40:51.943 UTC (18.1초), 요청 138건
+- 서버가 본 클라이언트 IP: ['10.233.69.79', '10.233.69.90']
 - X-Forwarded-For: ['10.233.69.79']
-- 10초 버킷 최다 요청: 80건
-- 경로(서비스·메서드·경로 조합 46가지):
+- 10초 버킷 최다 요청: 78건
+- 경로(서비스·메서드·경로 조합 45가지):
   - `GET /actuator/` (gateway) ×6 → 200
-  - `GET /actuator/health` (gateway) ×5 → 200
   - `GET /actuator` (gateway) ×3 → 200
   - `GET /actuator/` (module-svc-member) ×3 → 200
   - `GET /actuator/info` (gateway) ×3 → 200
@@ -59,6 +58,7 @@
   - `GET /jolokia` (gateway) ×3 → 404
   - `GET /api-docs` (gateway) ×3 → 404
   - `GET /actuator/env` (gateway) ×3 → 200
+  - `GET /actuator/health` (gateway) ×3 → 200
   - `GET /actuator/heapdump` (gateway) ×3 → 200
   - `GET /actuator/threaddump` (gateway) ×3 → 200
   - `GET /actuator/mappings` (gateway) ×3 → 200
@@ -82,20 +82,17 @@
   - `GET /lab-does-not-exist-1` (gateway) ×3 → 404
   - `GET /lab-does-not-exist-2` (gateway) ×3 → 404
   - `GET /lab-does-not-exist-3` (gateway) ×3 → 404
-  - `GET /actuator/health` (module-svc-member) ×2 → 200
 - User-Agent:
   - `spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)` ×138
-  - `kube-probe/1.36` ×4
 
 ## 1단계 탐색 — 같은 경로를 브라우저 UA 로 재요청
 
-- 시각: 09:40:52.000 – 09:40:58.079 UTC (6.1초), 요청 48건
-- 서버가 본 클라이언트 IP: ['10.233.69.1', '10.233.69.79', '10.233.69.90']
+- 시각: 09:40:52.000 – 09:40:58.079 UTC (6.1초), 요청 46건
+- 서버가 본 클라이언트 IP: ['10.233.69.79', '10.233.69.90']
 - X-Forwarded-For: ['10.233.69.79']
-- 10초 버킷 최다 요청: 48건
-- 경로(서비스·메서드·경로 조합 46가지):
+- 10초 버킷 최다 요청: 46건
+- 경로(서비스·메서드·경로 조합 45가지):
   - `GET /actuator/` (gateway) ×2 → 200
-  - `GET /actuator/health` (gateway) ×2 → 200
   - `GET /actuator/` (module-svc-member) ×1 → 200
   - `GET /actuator` (gateway) ×1 → 200
   - `GET /actuator/info` (gateway) ×1 → 200
@@ -111,12 +108,12 @@
   - `GET /metrics` (gateway) ×1 → 404
   - `GET /trace` (gateway) ×1 → 404
   - `GET /dump` (gateway) ×1 → 404
-  - `GET /actuator/health` (module-svc-member) ×1 → 200
   - `GET /mappings` (gateway) ×1 → 404
   - `GET /beans` (gateway) ×1 → 404
   - `GET /jolokia` (gateway) ×1 → 404
   - `GET /api-docs` (gateway) ×1 → 404
   - `GET /actuator/env` (gateway) ×1 → 200
+  - `GET /actuator/health` (gateway) ×1 → 200
   - `GET /actuator/heapdump` (gateway) ×1 → 200
   - `GET /actuator/threaddump` (gateway) ×1 → 200
   - `GET /actuator/mappings` (gateway) ×1 → 200
@@ -142,7 +139,6 @@
   - `GET /lab-does-not-exist-3` (gateway) ×1 → 404
 - User-Agent:
   - `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36` ×46
-  - `kube-probe/1.36` ×2
 
 ## 1단계 탐색 — 실제 스캐너 Nuclei
 
@@ -213,21 +209,20 @@
 
 ## 2단계 정보 수집
 
-- 시각: 09:44:00.000 – 09:44:04.274 UTC (4.3초), 요청 40건
-- 서버가 본 클라이언트 IP: ['10.233.69.1', '10.233.69.79', '10.233.69.90']
-- 10초 버킷 최다 요청: 40건
+- 시각: 09:44:00.000 – 09:44:01.570 UTC (1.6초), 요청 38건
+- 서버가 본 클라이언트 IP: ['10.233.69.79', '10.233.69.90']
+- 10초 버킷 최다 요청: 38건
 - 경로(서비스·메서드·경로 조합 33가지):
   - `GET /actuator/info` (gateway) ×2 → 200
   - `GET /actuator/env` (gateway) ×2 → 200
-  - `GET /actuator/health` (gateway) ×2 → 200
   - `GET /actuator/gateway/routes` (gateway) ×2 → 200
-  - `GET /actuator/health` (module-svc-member) ×2 → 200
   - `GET /v2/api-docs` (module-svc-member) ×2 → 200
   - `GET /module-svc-member/v2/api-docs` (gateway) ×2 → 200
   - `GET /actuator/` (module-svc-member) ×1 → 200
   - `GET /actuator/info` (module-svc-member) ×1 → 200
   - `GET /actuator/env` (module-svc-member) ×1 → 200
   - `GET /actuator` (gateway) ×1 → 200
+  - `GET /actuator/health` (gateway) ×1 → 200
   - `GET /actuator/mappings` (gateway) ×1 → 200
   - `GET /actuator/beans` (gateway) ×1 → 200
   - `GET /actuator/configprops` (gateway) ×1 → 200
@@ -239,6 +234,7 @@
   - `GET /module-svc-member/actuator/` (gateway) ×1 → 200
   - `GET /module-svc-member/actuator/info` (gateway) ×1 → 200
   - `GET /module-svc-member/actuator/env` (gateway) ×1 → 200
+  - `GET /actuator/health` (module-svc-member) ×1 → 200
   - `GET /actuator/loggers` (module-svc-member) ×1 → 200
   - `GET /v3/api-docs` (module-svc-member) ×1 → 200
   - `GET /swagger-resources` (module-svc-member) ×1 → 200
@@ -252,7 +248,6 @@
   - `GET /module-svc-member/swagger-ui/index.html` (gateway) ×1 → 200
 - User-Agent:
   - `spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)` ×38
-  - `kube-probe/1.36` ×2
 
 ## 3단계 탈취 — heapdump
 
@@ -327,17 +322,16 @@
 - User-Agent:
   - `spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)` ×10
 
-## 운영자 대기 (재시작 뒤 경로 정상화 확인)
+## 운영자 조치 (회원 서비스 재시작·정상화 대기)
 
-- 시각: 09:45:54.000 – 09:46:48.095 UTC (54.1초), 요청 13건
-- 서버가 본 클라이언트 IP: ['10.233.69.1', '10.233.69.79', '10.233.69.90']
+- 시각: 09:45:55.259 – 09:46:48.095 UTC (52.8초), 요청 9건
+- 서버가 본 클라이언트 IP: ['10.233.69.79', '10.233.69.90']
 - 10초 버킷 최다 요청: 4건
 - 경로(서비스·메서드·경로 조합 2가지):
   - `GET /module-svc-member/actuator/health` (gateway) ×8 → 200,500
-  - `GET /actuator/health` (module-svc-member) ×5 → 200
+  - `GET /actuator/health` (module-svc-member) ×1 → 200
 - User-Agent:
   - `spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib)` ×11
-  - `kube-probe/1.36` ×4
 
 ## 4단계 — jolokia·loggers
 
@@ -386,8 +380,8 @@
 - 2026-12-03 09:39:12.852 [gateway] INFO `lab.gateway.GatewayApplication` : Started GatewayApplication in 8.362 seconds (JVM running for 9.429)  ← 단계 밖
 - 2026-12-03 09:39:13.057 [eureka-server] INFO `lab.eureka.EurekaServerApplication` : Started EurekaServerApplication in 8.693 seconds (JVM running for 9.648)  ← 단계 밖
 - 2026-12-03 09:39:13.471 [module-svc-member] INFO `lab.member.MemberServiceApplication` : Started MemberServiceApplication in 9.183 seconds (JVM running for 10.042)  ← 단계 밖
-- 2026-12-03 09:45:33.563 [module-svc-member] INFO `lab.member.MemberServiceApplication` : Started MemberServiceApplication in 8.703 seconds (JVM running for 9.546)  ← kubelet readiness probe (공격과 무관)
-- 2026-12-03 09:46:44.987 [module-svc-member] INFO `lab.member.MemberServiceApplication` : Started MemberServiceApplication in 8.095 seconds (JVM running for 8.934)  ← 운영자 대기 (재시작 뒤 경로 정상화 확인)
+- 2026-12-03 09:45:33.563 [module-svc-member] INFO `lab.member.MemberServiceApplication` : Started MemberServiceApplication in 8.703 seconds (JVM running for 9.546)  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
+- 2026-12-03 09:46:44.987 [module-svc-member] INFO `lab.member.MemberServiceApplication` : Started MemberServiceApplication in 8.095 seconds (JVM running for 8.934)  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
 
 ### Eureka 클라이언트 내림(refresh 와 shutdown 공통) — 12건
 
@@ -419,10 +413,10 @@
 - 2026-12-03 09:44:13.095 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← 4단계 RCE 체인 — env POST + refresh
 - 2026-12-03 09:45:21.366 [module-svc-member] INFO `o.s.c.n.eureka.InstanceInfoFactory` : Setting initial instance status as: STARTING  ← 4단계 RCE 체인 — env POST + refresh
 - 2026-12-03 09:45:21.367 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← 4단계 RCE 체인 — env POST + refresh
-- 2026-12-03 09:45:31.982 [module-svc-member] INFO `o.s.c.n.eureka.InstanceInfoFactory` : Setting initial instance status as: STARTING  ← kubelet readiness probe (공격과 무관)
-- 2026-12-03 09:45:32.168 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← kubelet readiness probe (공격과 무관)
-- 2026-12-03 09:46:43.669 [module-svc-member] INFO `o.s.c.n.eureka.InstanceInfoFactory` : Setting initial instance status as: STARTING  ← 운영자 대기 (재시작 뒤 경로 정상화 확인)
-- 2026-12-03 09:46:43.784 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← 운영자 대기 (재시작 뒤 경로 정상화 확인)
+- 2026-12-03 09:45:31.982 [module-svc-member] INFO `o.s.c.n.eureka.InstanceInfoFactory` : Setting initial instance status as: STARTING  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
+- 2026-12-03 09:45:32.168 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
+- 2026-12-03 09:46:43.669 [module-svc-member] INFO `o.s.c.n.eureka.InstanceInfoFactory` : Setting initial instance status as: STARTING  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
+- 2026-12-03 09:46:43.784 [module-svc-member] INFO `c.n.d.s.r.aws.ConfigClusterResolver` : Resolving eureka endpoints via configuration  ← 운영자 조치 (회원 서비스 재시작·정상화 대기)
 
 ### 웹 컨테이너 종료(shutdown 의 흔적) — 1건
 

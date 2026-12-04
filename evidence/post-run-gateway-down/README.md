@@ -53,4 +53,6 @@
 | `operator-restart.txt` | 운영자 재시작 기록 |
 
 이 뒤로는 `scripts/run_attack.sh` 가 끝날 때 `scripts/reset_gateway.sh` 로 상태를 확인하고 필요하면
-재시작한다. 그 기록은 `evidence/post-run-gateway/` 에 남는다.
+재시작한다. 그 기록은 `evidence/post-run-gateway/` 에 남는다(실행할 때마다 덮어쓴다).
+
+같은 요청의 재현 실험(2026-12-04, 게이트웨이 3회 중 2회 재현)은 `evidence/refresh-experiment/` 에 있다.

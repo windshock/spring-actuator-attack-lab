@@ -50,7 +50,7 @@ STAGE_TITLES = {
     "4-jolokia-loggers-shutdown": "4단계 — jolokia·loggers",
     "4-shutdown": "4단계 — shutdown",
     "9-cleanup": "정리 — 남은 라우트 삭제",
-    "operator-wait": "운영자 대기 (재시작 뒤 경로 정상화 확인)",
+    "operator-wait": "운영자 조치 (회원 서비스 재시작·정상화 대기)",
     "probe": "kubelet readiness probe (공격과 무관)",
     "other": "기타 (어느 단계에도 대조되지 않음)",
     "aftermath": "단계 사이·뒤에 남은 요청 (공격 여파 포함)",
@@ -267,17 +267,22 @@ def label(record, attacker_rows, nuclei_window):
     # Nuclei 는 자체 기록이 없고 UA 도 브라우저 흉내라 실행 창으로 판단한다. 창이 시작되면
     # 직전 단계와 같은 경로를 요청해도 Nuclei 로 본다(창을 먼저 본다).
     if nuclei_window and nuclei_window[0] - 0.5 <= record["ts"] <= nuclei_window[1] + 0.5:
-        if record["ua"].startswith("kube-probe") or record["remote"] == "127.0.0.1":
+        if is_probe(record):
             return "probe"
         return "1-scan-nuclei"
+    # probe 는 공격자가 health 를 부른 단계와 경로·시각이 같을 수 있어 먼저 가른다.
+    if is_probe(record):
+        return "probe"
     candidates = [row for row in attacker_rows
                   if row[1] == record["method"] and path_matches(record, row[2])
                   and abs(row[0] - record["ts"]) <= MATCH_WINDOW_SECONDS]
     if candidates:
         return min(candidates, key=lambda item: abs(item[0] - record["ts"]))[3]
-    if record["ua"].startswith("kube-probe") or record["remote"] == "127.0.0.1":
-        return "probe"
     return "other"
+
+
+def is_probe(record):
+    return record["ua"].startswith("kube-probe") or record["remote"] == "127.0.0.1"
 
 
 # ───────────── 출력 ─────────────
@@ -364,11 +369,21 @@ def summarize(records, app_lines):
 
     def stage_of(ts):
         # 요청 뒤에 늦게 찍히는 흔적(Eureka 클라이언트가 3초 뒤에 Unregistering, 종료 절차 등)까지
-        # 그 단계 것으로 본다.
+        # 그 단계 것으로 본다. probe 와 other 는 전 구간에 흩어져 있어 단계 판정에 쓰지 않는다.
+        def within(start, end):
+            return start - 0.5 <= ts <= end + 6.0
+
         best = None
         for stage, (start, end) in spans.items():
-            if start - 0.5 <= ts <= end + 6.0:
+            if stage not in ("probe", "other", "operator-wait") and within(start, end):
                 best = stage
+        if best is None and "operator-wait" in spans:
+            # 운영자 조치는 앞 공격 단계가 끝난 직후부터 본다. 재시작으로 새로 뜬 pod 의 기동 로그까지 포함된다.
+            start, end = spans["operator-wait"]
+            before = [spans[other][1] for other in spans
+                      if spans[other][0] < start and other not in ("probe", "other")]
+            if before and within(max(before), end):
+                best = "operator-wait"
         return best
 
     hits = defaultdict(list)

@@ -1,0 +1,24 @@
+2026-12-04 08:53:55.683  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-04 08:53:58.281  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-04 08:53:58.284  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-6864dc477d-csl5q:gateway:8080 - deregister  status: 200
+2026-12-04 08:53:58.287  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-04 08:53:58.289  INFO 1 --- [or-http-epoll-4] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-04 08:53:58.290  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-04 08:53:58.290  INFO 1 --- [or-http-epoll-4] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-04 08:53:58.291  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-04 08:53:58.306  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-04 08:53:58.307  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-04 08:53:58.308  INFO 1 --- [or-http-epoll-4] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-04 08:53:58.309  INFO 1 --- [or-http-epoll-4] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796374438309 with initial instances count: 2
+2026-12-04 08:53:58.353  INFO 1 --- [oundedElastic-9] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application GATEWAY with eureka with status DOWN
+2026-12-04 08:53:58.353  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796374438353, current=DOWN, previous=STARTING]
+2026-12-04 08:53:58.354  INFO 1 --- [oundedElastic-9] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application GATEWAY with eureka with status UP
+2026-12-04 08:53:58.354  INFO 1 --- [oundedElastic-9] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796374438354, current=UP, previous=DOWN]
+2026-12-04 08:53:58.354  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-6864dc477d-csl5q:gateway:8080: registering service...
+2026-12-04 08:53:58.365  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_GATEWAY/gateway-6864dc477d-csl5q:gateway:8080 - registration status: 204

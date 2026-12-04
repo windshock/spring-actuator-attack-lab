@@ -1,6 +1,7 @@
-checked at 2026-12-03T10:16:41Z
-registry: GATEWAY gateway-85c7dccc64-xg5bk:gateway:8080 status=UP ip=10.233.69.93
+checked at 2026-12-04T08:48:19Z
+registry: GATEWAY gateway-85c7dccc64-xg5bk:gateway:8080 status=DOWN ip=10.233.69.93
 registry: MODULE-SVC-MEMBER module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 status=UP ip=10.233.69.92
-health via service (http://gateway:8080): 200
-health via pod (http://10.233.69.93:8080): 200
-gateway healthy: True
+registry: no GATEWAY instance with status UP
+health via gateway (http://gateway:8080): 503
+health via pod (10.233.69.93): 503
+gateway healthy: False

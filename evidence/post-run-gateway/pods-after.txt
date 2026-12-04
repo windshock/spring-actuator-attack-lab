@@ -1,0 +1,2 @@
+gateway-6864dc477d-csl5q	10.233.69.94	True	2026-12-04T08:48:50Z
+gateway-85c7dccc64-xg5bk	10.233.69.93	False	2026-12-04T08:48:34Z

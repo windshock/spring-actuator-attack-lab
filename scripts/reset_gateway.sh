@@ -18,7 +18,7 @@ conditions() {
   k get pod -l app=gateway -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.status.podIP}{"\t"}{range .status.conditions[?(@.type=="Ready")]}{.status}{"\t"}{.lastTransitionTime}{end}{"\n"}{end}'
 }
 running_pod() { k get pod -l app=gateway --no-headers | awk '$3=="Running"{print $1; exit}'; }
-state() { k exec deploy/attacker -- python3 /attack/gateway_state.py "$(k get pod "$1" -o jsonpath='{.status.podIP}')"; }
+state() { k exec deploy/attacker -- python3 /attack/service_state.py gateway "$(k get pod "$1" -o jsonpath='{.status.podIP}')"; }
 
 conditions > "$OUT/pods-before.txt"
 POD="$(running_pod)"

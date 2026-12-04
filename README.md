@@ -88,9 +88,9 @@ JAR 은 PVC 에만 두고 Mac 으로 내려받지 않는다.
 
 | 단계 | 요청 | 걸린 시간 | 서버 로그에 남은 것 |
 |---|---|---|---|
-| 1 탐색(스크립트 + 브라우저 UA) | 190 | 24초 | 404 위주, `GET /actuator/heapdump` 200 (51.5~55.3 MB) 4회 |
+| 1 탐색(스크립트 + 브라우저 UA) | 184 | 24초 | 404 위주, `GET /actuator/heapdump` 200 (51.5~55.3 MB) 4회 |
 | 1 탐색(Nuclei) | 310 | 7초 | 221가지 경로, 404 95%, UA 261가지. 매칭 15종 |
-| 2 정보수집 | 40 | 4초 | env·beans·routes·api-docs 200 |
+| 2 정보수집 | 38 | 2초 | env·beans·routes·api-docs 200 |
 | 3 heapdump | 5 | 3초 | 게이트웨이 53.2 MB, 회원 서비스 50.5 MB. 애플리케이션 로그엔 없음 |
 | 4 CVE-2022-22947 | 13 | 0.5초 | `POST /actuator/gateway/routes/…` 201, `refresh` 200. `uid=0(root)`. 애플리케이션 로그엔 없음 |
 | 5 내부 서비스 호출 | 19 | 0.2초 | `/module-svc-member/api/admin/members` 200 |
@@ -120,7 +120,8 @@ JAR 은 PVC 에만 두고 Mac 으로 내려받지 않는다.
 - **`POST /actuator/env` 는 기본으로 405 다.** `management.endpoint.env.post.enabled=true` 인
   서비스만 200 이다(랩에서는 회원 서비스만 켰다). Nuclei 와 공격자의 시도는 405 로 남는다.
 - **게이트웨이 자체에 `/actuator/refresh` 가 들어가면 Eureka 등록이 `DOWN` 으로 남을 수 있다.**
-  그러면 health 503, readiness 실패다. `scripts/reset_gateway.sh` 이 재시작으로 복구한다.
+  재현 실험 3회 중 2회다(`scripts/experiment_refresh.sh`, 회원 서비스는 1회 실험에서 `UP` 유지).
+  그러면 health 503, readiness 실패다. `scripts/reset_gateway.sh` 이 상태를 확인하고 재시작으로 복구한다.
 - **Tomcat access log 는 몰아서 기록되고 시각은 초 단위다.** 회원 서비스 heapdump 줄은 5초 뒤에
   기록됐다. `kubectl logs --timestamps` 의 시각은 수집 시각(로컬 시간대)이다.
 - **Kubernetes 에서 Spring Boot 는 전달 헤더 처리를 기본으로 켠다.** `server.forward-headers-strategy`

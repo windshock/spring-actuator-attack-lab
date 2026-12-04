@@ -27,11 +27,11 @@ ts,service,source,stage,remote,xff,method,path,status,bytes,ua,ms
 2026-12-03T09:40:33.852Z,gateway,audit,1-scan,10.233.69.79,-,GET,/actuator,200,1962,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),5
 2026-12-03T09:40:33.988Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/,200,1962,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),4
 2026-12-03T09:40:33.988Z,gateway,audit,1-scan,10.233.69.79,-,GET,/actuator/,200,1962,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),4
-2026-12-03T09:40:34.000Z,module-svc-member,tomcat-access,1-scan,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,5
+2026-12-03T09:40:34.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,5
 2026-12-03T09:40:34.000Z,module-svc-member,tomcat-access,1-scan,10.233.69.90,10.233.69.79,GET,/actuator/,200,2040,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),11
-2026-12-03T09:40:34.034Z,module-svc-member,audit,1-scan,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
-2026-12-03T09:40:34.035Z,gateway,audit,1-scan,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
-2026-12-03T09:40:34.035Z,gateway,netty-access,1-scan,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
+2026-12-03T09:40:34.034Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
+2026-12-03T09:40:34.035Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
+2026-12-03T09:40:34.035Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
 2026-12-03T09:40:34.193Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/info,200,263,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),8
 2026-12-03T09:40:34.194Z,gateway,audit,1-scan,10.233.69.79,-,GET,/actuator/info,200,263,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),7
 2026-12-03T09:40:34.350Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/v2/api-docs,404,141,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),27
@@ -171,10 +171,10 @@ ts,service,source,stage,remote,xff,method,path,status,bytes,ua,ms
 2026-12-03T09:40:43.851Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/mappings,200,29011,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),5
 2026-12-03T09:40:43.997Z,gateway,audit,1-scan,10.233.69.79,-,GET,/actuator/beans,200,166819,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),6
 2026-12-03T09:40:43.998Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/beans,200,166819,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),7
-2026-12-03T09:40:44.000Z,module-svc-member,tomcat-access,1-scan,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,6
-2026-12-03T09:40:44.035Z,gateway,audit,1-scan,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
-2026-12-03T09:40:44.035Z,gateway,netty-access,1-scan,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
-2026-12-03T09:40:44.035Z,module-svc-member,audit,1-scan,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,5
+2026-12-03T09:40:44.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,6
+2026-12-03T09:40:44.035Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
+2026-12-03T09:40:44.035Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
+2026-12-03T09:40:44.035Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,5
 2026-12-03T09:40:44.099Z,gateway,audit,1-scan,10.233.69.79,-,GET,/actuator/configprops,200,37997,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),16
 2026-12-03T09:40:44.099Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/configprops,200,37997,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),17
 2026-12-03T09:40:44.162Z,gateway,netty-access,1-scan,10.233.69.79,-,GET,/actuator/loggers,200,84479,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),4
@@ -339,10 +339,10 @@ ts,service,source,stage,remote,xff,method,path,status,bytes,ua,ms
 2026-12-03T09:40:53.819Z,gateway,audit,1-scan-browser-ua,10.233.69.79,-,GET,/trace,404,136,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",2
 2026-12-03T09:40:53.926Z,gateway,netty-access,1-scan-browser-ua,10.233.69.79,-,GET,/dump,404,135,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",3
 2026-12-03T09:40:53.926Z,gateway,audit,1-scan-browser-ua,10.233.69.79,-,GET,/dump,404,135,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",2
-2026-12-03T09:40:54.000Z,module-svc-member,tomcat-access,1-scan-browser-ua,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,4
-2026-12-03T09:40:54.033Z,module-svc-member,audit,1-scan-browser-ua,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
-2026-12-03T09:40:54.034Z,gateway,audit,1-scan-browser-ua,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,4
-2026-12-03T09:40:54.034Z,gateway,netty-access,1-scan-browser-ua,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
+2026-12-03T09:40:54.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,4
+2026-12-03T09:40:54.033Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
+2026-12-03T09:40:54.034Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,4
+2026-12-03T09:40:54.034Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
 2026-12-03T09:40:54.051Z,gateway,netty-access,1-scan-browser-ua,10.233.69.79,-,GET,/mappings,404,139,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",2
 2026-12-03T09:40:54.052Z,gateway,audit,1-scan-browser-ua,10.233.69.79,-,GET,/mappings,404,139,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",2
 2026-12-03T09:40:54.188Z,gateway,netty-access,1-scan-browser-ua,10.233.69.79,-,GET,/beans,404,136,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",2
@@ -1174,11 +1174,11 @@ ts,service,source,stage,remote,xff,method,path,status,bytes,ua,ms
 2026-12-03T09:44:01.570Z,gateway,netty-access,2-recon,10.233.69.79,-,GET,/module-svc-member/swagger-ui/index.html,200,3129,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),8
 2026-12-03T09:44:02.954Z,gateway,audit,3-heapdump,10.233.69.79,-,GET,/actuator/heapdump,200,53160427,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),479
 2026-12-03T09:44:02.954Z,gateway,netty-access,3-heapdump,10.233.69.79,-,GET,/actuator/heapdump,200,53160427,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),480
-2026-12-03T09:44:04.000Z,module-svc-member,tomcat-access,2-recon,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,4
+2026-12-03T09:44:04.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,587,kube-probe/1.36,4
 2026-12-03T09:44:04.000Z,module-svc-member,tomcat-access,3-heapdump,10.233.69.90,10.233.69.79,GET,/actuator/heapdump,200,50512030,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),678
-2026-12-03T09:44:04.034Z,gateway,audit,2-recon,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
-2026-12-03T09:44:04.034Z,gateway,netty-access,2-recon,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
-2026-12-03T09:44:04.274Z,module-svc-member,audit,2-recon,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
+2026-12-03T09:44:04.034Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,5
+2026-12-03T09:44:04.034Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,200,829,kube-probe/1.36,6
+2026-12-03T09:44:04.274Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,575,kube-probe/1.36,2
 2026-12-03T09:44:04.676Z,module-svc-member,audit,3-heapdump,10.233.69.79,-,GET,/actuator/heapdump,200,50512030,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),677
 2026-12-03T09:44:04.676Z,gateway,audit,3-heapdump,10.233.69.79,-,GET,/module-svc-member/actuator/heapdump,200,50512030,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),680
 2026-12-03T09:44:04.676Z,gateway,netty-access,3-heapdump,10.233.69.79,-,GET,/module-svc-member/actuator/heapdump,200,50512030,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),681
@@ -1303,27 +1303,27 @@ ts,service,source,stage,remote,xff,method,path,status,bytes,ua,ms
 2026-12-03T09:45:34.032Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,4
 2026-12-03T09:45:44.033Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,4
 2026-12-03T09:45:44.034Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,5
-2026-12-03T09:45:54.000Z,module-svc-member,tomcat-access,operator-wait,10.233.69.1,-,GET,/actuator/health,200,610,kube-probe/1.36,127
+2026-12-03T09:45:54.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,610,kube-probe/1.36,127
 2026-12-03T09:45:54.035Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,5
 2026-12-03T09:45:54.035Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,6
-2026-12-03T09:45:54.989Z,module-svc-member,audit,operator-wait,10.233.69.1,-,GET,/actuator/health,200,598,kube-probe/1.36,95
+2026-12-03T09:45:54.989Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,598,kube-probe/1.36,95
 2026-12-03T09:45:55.259Z,gateway,netty-access,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),10
 2026-12-03T09:45:55.259Z,gateway,audit,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),9
-2026-12-03T09:46:04.000Z,module-svc-member,tomcat-access,operator-wait,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,5
+2026-12-03T09:46:04.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,5
 2026-12-03T09:46:04.032Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,3
 2026-12-03T09:46:04.032Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,3
-2026-12-03T09:46:04.841Z,module-svc-member,audit,operator-wait,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
+2026-12-03T09:46:04.841Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
 2026-12-03T09:46:10.267Z,gateway,audit,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,200,-,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),10005
-2026-12-03T09:46:14.000Z,module-svc-member,tomcat-access,operator-wait,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,5
+2026-12-03T09:46:14.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,5
 2026-12-03T09:46:14.031Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,3
 2026-12-03T09:46:14.032Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,3
-2026-12-03T09:46:14.841Z,module-svc-member,audit,operator-wait,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
+2026-12-03T09:46:14.841Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
 2026-12-03T09:46:18.367Z,gateway,netty-access,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),3098
 2026-12-03T09:46:18.367Z,gateway,audit,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),3097
-2026-12-03T09:46:24.000Z,module-svc-member,tomcat-access,operator-wait,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,4
+2026-12-03T09:46:24.000Z,module-svc-member,tomcat-access,probe,10.233.69.1,-,GET,/actuator/health,200,565,kube-probe/1.36,4
 2026-12-03T09:46:24.031Z,gateway,audit,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,3
 2026-12-03T09:46:24.031Z,gateway,netty-access,probe,10.233.69.1,-,GET,/actuator/health,503,901,kube-probe/1.36,4
-2026-12-03T09:46:24.840Z,module-svc-member,audit,operator-wait,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
+2026-12-03T09:46:24.840Z,module-svc-member,audit,probe,10.233.69.1,-,GET,/actuator/health,200,553,kube-probe/1.36,3
 2026-12-03T09:46:26.430Z,gateway,netty-access,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),3060
 2026-12-03T09:46:26.430Z,gateway,audit,operator-wait,10.233.69.79,-,GET,/module-svc-member/actuator/health,500,161,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),3060
 2026-12-03T09:46:31.000Z,module-svc-member,tomcat-access,operator-wait,10.233.69.90,10.233.69.79,GET,/actuator/health,200,565,spring-actuator-lab-scanner/1.0 (+lab-only; python-urllib),5

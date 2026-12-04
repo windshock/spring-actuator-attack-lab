@@ -1,0 +1,61 @@
+2026-12-04 08:48:59.861  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-04 08:49:02.863  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-04 08:49:02.867  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - deregister  status: 200
+2026-12-04 08:49:02.868  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-04 08:49:02.871  INFO 1 --- [nio-8080-exec-2] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-04 08:49:02.871  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-04 08:49:02.871  INFO 1 --- [nio-8080-exec-2] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-04 08:49:02.872  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-04 08:49:02.879  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-04 08:49:02.880  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-04 08:49:02.880  INFO 1 --- [nio-8080-exec-2] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-04 08:49:02.881  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796374142881 with initial instances count: 2
+2026-12-04 08:49:02.882  INFO 1 --- [nio-8080-exec-2] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MODULE-SVC-MEMBER with eureka with status DOWN
+2026-12-04 08:49:02.882  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796374142882, current=DOWN, previous=STARTING]
+2026-12-04 08:49:02.882  INFO 1 --- [nio-8080-exec-2] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MODULE-SVC-MEMBER with eureka with status UP
+2026-12-04 08:49:02.882  INFO 1 --- [nio-8080-exec-2] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796374142882, current=UP, previous=DOWN]
+2026-12-04 08:49:02.883  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080: registering service...
+2026-12-04 08:49:02.891  INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MODULE-SVC-MEMBER/module-svc-member-68fdbcccd6-mkvtv:module-svc-member:8080 - registration status: 204
+10.233.69.94 - - [04/Dec/2026:08:48:59 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 2 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:48:59 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:02 +0000] "POST /actuator/refresh HTTP/1.1" 200 2 "Python-urllib/3.12" "-" 3203 xff=10.233.69.79
+10.233.69.94 - - [04/Dec/2026:08:49:03 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:03 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:08 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:08 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:14 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:14 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:19 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:19 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:25 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 2 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:25 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:30 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:30 +0000] "GET /actuator/health HTTP/1.1" 200 632 "Python-urllib/3.12" "-" 2 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:36 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:36 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:41 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:41 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:46 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:46 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 0 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:52 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:52 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 2 xff=-
+10.233.69.94 - - [04/Dec/2026:08:49:57 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:49:57 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:03 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:03 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:08 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:08 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:14 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:14 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 0 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:19 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:19 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:24 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:24 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=-
+10.233.69.94 - - [04/Dec/2026:08:50:30 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 1 xff=10.233.69.79
+10.233.69.79 - - [04/Dec/2026:08:50:30 +0000] "GET /actuator/health HTTP/1.1" 200 587 "Python-urllib/3.12" "-" 2 xff=-

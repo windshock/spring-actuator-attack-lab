@@ -25,8 +25,8 @@
    끄는 요청 자체가 애플리케이션 로그에서 빠졌다. 접속 로그는 애플리케이션 로거와 분리해서
    남겨야 한다.
 5. **공격이 끝난 뒤에도 상태가 남는다.** 이번 실행에서는 게이트웨이가 Eureka 에 `DOWN` 으로
-   등록된 채 남아 health 가 503, readiness 실패가 되었다(4.5 절). `health 503` 과 pod 재시작은
-   공격의 결과 신호다.
+   등록된 채 남아 health 가 503, readiness 실패가 되었다(4.5 절). 재현 실험에서는 3회 중 2회였다.
+   `health 503` 과 pod 재시작은 공격의 결과 신호다.
 
 ## 1. 실험 조건
 
@@ -155,11 +155,11 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 
 | 실행 | 시각 | 요청 | 10초 최다 | 경로 가지 수 | 상태 코드 | 응답 합계 |
 |---|---|---|---|---|---|---|
-| 스크립트 3회 | 09:40:33–09:40:51 | 142 | 80 | 46 | 2xx 58, 4xx 84 | 162.9 MB |
-| 브라우저 UA 1회 | 09:40:52–09:40:58 | 48 | 48 | 46 | 2xx 20, 4xx 28 | 53.9 MB |
+| 스크립트 3회 | 09:40:33–09:40:51 | 138 | 78 | 45 | 2xx 54, 4xx 84 | 162.9 MB |
+| 브라우저 UA 1회 | 09:40:52–09:40:58 | 46 | 46 | 45 | 2xx 18, 4xx 28 | 53.8 MB |
 | Nuclei | 09:41:03–09:41:10 | 310 | 281 | 221 | 2xx 15, 4xx 295 | 0.6 MB |
 
-건수·경로 가지 수는 접속 로그 기준이며 kubelet probe 몇 건, 게이트웨이 자기 자신 호출의 안쪽 줄,
+건수·경로 가지 수는 접속 로그 기준이고 kubelet probe 는 뺐다. 게이트웨이 자기 자신 호출의 안쪽 줄과
 서비스 ID 경로로 전달된 회원 서비스 쪽 줄이 섞여 있다. 스크립트가 보낸 경로는 41가지다.
 
 ```text
@@ -169,7 +169,7 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 2026-12-03 09:40:37.776 INFO 1 --- [or-http-epoll-1] reactor.netty.http.server.AccessLog : 10.233.69.79 - - [03/Dec/2026:09:40:37 +0000] "GET /actuator/heapdump HTTP/1.1" 200 51542350 640
 ```
 
-- 닫힌 경로는 404, 열린 경로는 200 이 짧은 시간에 섞여 나온다. 404 비율은 스크립트 59%,
+- 닫힌 경로는 404, 열린 경로는 200 이 짧은 시간에 섞여 나온다. 404 비율은 스크립트 61%,
   Nuclei 95% 다.
 - `GET /actuator/refresh` 의 405 는 엔드포인트가 존재하고 POST 만 받는다는 뜻이다. 공격자에게는
   다음 목표를 알려주는 응답이다.
@@ -179,7 +179,7 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 - 서비스 ID 경로(`/module-svc-member/actuator/`)도 200 이다. 게이트웨이가 Eureka 등록 이름으로
   라우팅해 준다는 뜻이고, 회원 서비스의 접속 로그에도 같은 요청이 남는다.
 - **UA 로는 스캐너를 골라낼 수 없다.** Nuclei 는 310건에 261가지 브라우저 UA 를 섞어 보냈다.
-  랩 스크립트의 브라우저 UA 재요청(48건)도 같은 경로를 일반 Chrome UA 로 불렀다.
+  랩 스크립트의 브라우저 UA 재요청(46건)도 같은 경로를 일반 Chrome UA 로 불렀다.
 - 이 창에서 맞은 템플릿은 15개(`springboot-heapdump` critical, `springboot-gateway` medium,
   `CVE-2018-1273`, `jolokia_info_disclosure` 등)다. Nuclei 도 `POST /actuator/env` 를 보냈고
   405 를 받았다.
@@ -195,7 +195,7 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 
 ### 4.2 2단계: 정보 수집
 
-열려 있는 엔드포인트를 읽는다. 40건, 4.3초. 응답 합계 0.76 MB.
+열려 있는 엔드포인트를 읽는다. 38건, 1.6초. 응답 합계 0.76 MB.
 
 | 요청 | 상태 | 크기 | 공격자가 얻은 것 |
 |---|---|---|---|
@@ -320,6 +320,8 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 2026-12-03 09:44:12.353 INFO 1 --- [oundedElastic-1] o.s.c.n.e.s.EurekaServiceRegistry : Unregistering application GATEWAY with eureka with status DOWN
 2026-12-03 09:44:12.353 INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=DOWN, previous=STARTING]
 2026-12-03 09:44:12.353 INFO 1 --- [oundedElastic-1] o.s.c.n.e.s.EurekaServiceRegistry : Registering application GATEWAY with eureka with status UP
+2026-12-03 09:44:12.353 INFO 1 --- [oundedElastic-1] com.netflix.discovery.DiscoveryClient : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=UP, previous=DOWN]
+2026-12-03 09:44:12.353 INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient : Saw local status change event StatusChangeEvent [timestamp=1796291052353, current=DOWN, previous=UP]
 2026-12-03 09:44:12.353 WARN 1 --- [nfoReplicator-0] c.n.discovery.InstanceInfoReplicator : Ignoring onDemand update due to rate limiter
 2026-12-03 09:44:12.354 INFO 1 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient : DiscoveryClient_GATEWAY/gateway-7474579f44-pdwxt:gateway:8080: registering service...
 ```
@@ -327,7 +329,7 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 | 시각(UTC) | 관찰 |
 |---|---|
 | 09:44:12.365 | Eureka 서버: `Registered instance GATEWAY/… with status DOWN` |
-| 09:44 부터 | 게이트웨이 readiness probe(`GET /actuator/health`)가 503. 본문은 `"eureka":{"description":"Remote status from Eureka server","status":"DOWN"}` |
+| 09:44:44 부터 | 게이트웨이 readiness probe(`GET /actuator/health`)가 503(본문 901바이트). 본문은 `"eureka":{"description":"Remote status from Eureka server","status":"DOWN"}`. 09:46:44 까지 13회 기록 |
 | 09:47:34 | pod `Ready=False`. Service 에서 빠져 `gateway:8080` 이 연결 거부 |
 | 10:08 | 레지스트리 조회: `GATEWAY … status=DOWN lastUpdated=09:44:12Z` |
 | 10:10:42 | 운영자가 재시작해서 복구(`UP`) |
@@ -335,6 +337,32 @@ DEBUG 줄이 남아 `RemoteIpValve` 가 동작 중인 것을 확인했다.
 이 상태에서는 readiness probe 실패와 kubelet 이 기록한 `Unhealthy` 이벤트, Eureka 대시보드의
 `DOWN` 표시가 보인다. 공격 직후라면 이 신호들을 함께 확인해야 한다. 재시작만으로는 원인이
 사라지지 않는다.
+
+**재현 실험(2026-12-04, `scripts/experiment_refresh.sh`).** `POST /actuator/refresh` 한 건만
+게이트웨이에 보내고 90초간 레지스트리·health·pod 상태를 관찰했다. `Content-Type: application/json`
+을 붙였고 응답은 200, 본문 `[]`, 3.2초였다. 헤더 없이 보내면 415 로 거절된다.
+
+| 실행 | 결과 | `Registering … status UP` 직후의 로그 |
+|---|---|---|
+| 12-03 최종 실행(7단계) | `DOWN`. 재시작까지 26분간 유지 | 복제 스레드가 `current=DOWN, previous=UP`, rate limiter 경고 |
+| 12-04 08:45 | `DOWN`. 응답 30초 뒤 health 503 | 같음 |
+| 12-04 08:53 | `UP` 유지 | 없음. 바로 `UP` 으로 등록 |
+| 12-04 08:48 회원 서비스(대조) | `UP` 유지 | 없음. 바로 `UP` 으로 등록 |
+
+- **매번 일어나지는 않는다.** 게이트웨이 3회 중 2회다. refresh 때 `EurekaAutoServiceRegistration`
+  이 `stop()`(`deregister`, `running=false`) 했다가 `start()`(`register`, `running=true`) 하는 사이에
+  복제 스레드가 health 를 평가하면 첫 등록이 `DOWN` 으로 나간다. 그 순간 어느 health 지표가
+  `DOWN` 이었는지는 확인하지 못했다.
+- **한번 `DOWN` 으로 등록되면 스스로 빠져나오지 못한다.** 배포한 JAR 의 바이트코드로 확인했다.
+  등록하는 인스턴스 상태는 애플리케이션 health 집계를 따르고(`EurekaHealthCheckHandler`,
+  `eureka` 지표는 제외), health 의 `eureka` 지표는 서버에 등록된 자기 상태를 따른다
+  (`EurekaHealthIndicator` → `eurekaClient.getInstanceRemoteStatus()`).
+- health 가 503 이 되는 시점은 등록보다 약 30초 뒤다. 클라이언트가 레지스트리를 다시 조회하는
+  주기다. 12-03 실행에서도 등록은 09:44:12, probe 503 은 09:44:44 부터다.
+- 이 상태의 health 본문에서 `readinessState` 와 `livenessState` 는 `UP` 이다. probe 경로를
+  `/actuator/health` 전체 대신 `/actuator/health/readiness` 그룹으로 두면 pod 은 트래픽을 계속
+  받는다. 다만 Eureka 에는 `DOWN` 으로 보여 다른 서비스의 호출은 실패한다. 근본 조치는 `refresh`
+  와 `env` POST 를 외부에 열지 않는 것이다.
 
 ### 4.6 4단계: jolokia, loggers, shutdown
 
@@ -405,7 +433,7 @@ pod 재시작 직전의 접속 로그에 `POST /actuator/shutdown 200` 이 있�
 
 랩 운영자가 7단계 뒤 회원 서비스를 재시작했다. 재시작 뒤 레지스트리에 옛 인스턴스가 남아 있는
 동안 게이트웨이가 `Connection refused: /10.233.69.91:8080` 으로 500 을 여러 번 돌려줬다
-(09:45:54–09:46:48, 6건). 이 500 들과 그 창의 `GET /module-svc-member/actuator/health` 는
+(09:45:55–09:46:48, 6건). 이 500 들과 그 창의 `GET /module-svc-member/actuator/health` 는
 공격이 아니라 운영 조치와 대기 확인이다. 4.4 의 5번(라우트 삭제)과 4.5 의 되돌리기 요청도
 랩을 재사용하기 위한 운영 조치다. 실제 공격자는 되돌리지 않는다.
 
@@ -427,7 +455,7 @@ pod 재시작 직전의 접속 로그에 `POST /actuator/shutdown 200` 이 있�
 | 높음 | 서비스 ID 접두 경로 `^/[a-z0-9-]+/(actuator\|v2/api-docs\|v3/api-docs\|swagger-ui\|swagger-resources\|api-docs\|api/admin)` 응답 2xx | 4.1, 4.7 |
 | 높음 | `GET /actuator/(env\|gateway/routes\|mappings\|beans\|configprops\|threaddump\|loggers\|conditions)` 응답 2xx | 4.1, 4.2 |
 | 중간 | 같은 클라이언트의 10초 창에서 서로 다른 경로 30개 이상 | 스크립트 41종, Nuclei 221종 |
-| 중간 | 같은 클라이언트의 10초 창에서 요청 20건 이상이고 404 비율 50% 초과 | 59%, 58%, 95% |
+| 중간 | 같은 클라이언트의 10초 창에서 요청 20건 이상이고 404 비율 50% 초과 | 61%, 61%, 95% |
 | 중간 | `/actuator/…` 경로에 대한 405 | `GET /actuator/refresh` 405 = 엔드포인트 존재 |
 | 중간 | `GET /actuator/info`, `(v2\|v3)/api-docs`, `/swagger-ui…`, `/swagger-resources` 응답 2xx | 4.1, 4.2 |
 
@@ -449,7 +477,8 @@ pod 재시작 직전의 접속 로그에 `POST /actuator/shutdown 200` 이 있�
 | 높음 | 애플리케이션 로그 | `Stopping service [Tomcat]` 인데 직전 접속 로그에 `POST /actuator/shutdown 200` | 4.6 |
 | 높음 | Eureka 서버 로그 | `Cancelled instance` 뒤 1초 안에 같은 인스턴스 `Registered` | 4.5 |
 | 높음 | Eureka 서버 로그 | `Registered instance … with status DOWN` 뒤 UP 등록이 없음, 레지스트리에 `DOWN` 인스턴스가 남음 | 4.5, 게이트웨이 |
-| 높음 | Eureka 서버 로그 | `Ignoring onDemand update due to rate limiter` | 4.5, 게이트웨이 |
+| 높음 | 애플리케이션 로그 | `Registering application … with status UP` 직후 복제 스레드(`nfoReplicator-0`)에 `Saw local status change event … current=DOWN, previous=UP` | 4.5, `DOWN` 이 된 2회 모두 |
+| 높음 | 애플리케이션 로그 | `Ignoring onDemand update due to rate limiter` | 4.5, 위 줄과 함께 나옴 |
 | 중간 | 네트워크 | 서비스 pod 에서 Eureka 서버가 아닌 곳으로 UA `Apache-HttpClient/… (Java/…)`, 경로 `/xstream/apps/`, 30초 주기 하트비트 | 4.5, 11건 |
 | 중간 | 네트워크 | 서비스 pod 의 아웃바운드 50 MB 이상 전송 1회 | 4.3 |
 | 중간 | Kubernetes | readiness probe 실패 이벤트와 pod `Ready=False`, 그런데 배포가 없었음 | 4.5 |
@@ -485,7 +514,9 @@ pod 재시작 직전의 접속 로그에 `POST /actuator/shutdown 200` 이 있�
 - Nuclei 의 OAST 기반 템플릿은 실행되지 않았다(클러스터에서 `oast.pro` 해석 불가).
   CVE-2022-22947 Nuclei 템플릿도 그래서 건너뛰었다. 이 CVE 는 4.4 의 스크립트로만 확인했다.
 - 체인의 역직렬화 RCE 완결은 검증하지 않았다. 콜백 수신까지가 확인 범위다.
-- 4.5 의 게이트웨이 `DOWN` 등록과 되돌리기 성공 여부는 한 번씩만 관찬했고 타이밍에 달려 있다.
+- 4.5 의 게이트웨이 `DOWN` 등록은 3회 중 2회 재현됐고 타이밍에 달려 있다. 첫 등록이 `DOWN` 으로
+  나가게 한 health 지표는 찾지 못했다. 회원 서비스는 12-03 실행의 2회와 12-04 의 1회 모두 `UP` 으로
+  돌아왔지만 표본이 작다. 되돌리기 성공 여부도 실행마다 다를 수 있다.
 - Falco, eBPF 같은 런타임 탐지와 WAF 는 쓰지 않았다. 4.4 의 프로세스 실행과 4.3 의 아웃바운드
   50 MB 는 접속 로그가 아닌 쪽에서 보면 더 빨리 보일 수 있다.
 - 원본 문서의 "노출정보 및 위험도별 조치" 표는 그대로 유효하다. 이 문서는 탐지 쪽을 채운 것이다.
@@ -500,5 +531,6 @@ pod 재시작 직전의 접속 로그에 `POST /actuator/shutdown 200` 이 있�
 | `evidence/attacker/requests.csv` | 공격자가 보낸 요청 기록(메서드·경로·상태·바이트·소요 시간) |
 | `evidence/attacker/*.json` | 단계별 공격 결과(heapdump 추출값, RCE 확인, 콜백 기록 등) |
 | `evidence/attacker/nuclei/` | Nuclei 실행 로그와 매칭 결과 |
-| `evidence/post-run-gateway-down/` | 4.5 의 게이트웨이 `DOWN` 상태 증거 |
+| `evidence/post-run-gateway-down/` | 4.5 의 게이트웨이 `DOWN` 상태 증거(12-03 실행) |
+| `evidence/refresh-experiment/` | 4.5 의 재현 실험 기록(12-04, 게이트웨이 2회·회원 서비스 1회) |
 | `evidence/validation-run/README.md` | 검증 실행에서만 본 로그(공격자 서버 소멸 뒤의 주소 포함 스택 트레이스) |

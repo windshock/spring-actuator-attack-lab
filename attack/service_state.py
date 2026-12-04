@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""운영자용 점검: 게이트웨이의 Eureka 등록 상태와 health 상태 코드를 찍는다.
+"""운영자용 점검: 서비스의 Eureka 등록 상태와 health 상태 코드를 찍는다.
 
 7단계(env POST + refresh)에서 게이트웨이 자체에 /actuator/refresh 가 들어가면 Eureka 클라이언트가
 다시 만들어진다. 이때 DOWN 상태로 등록된 뒤 UP 으로 바뀌지 않으면 /actuator/health 가 503 이 되고
-readiness probe 가 실패해 Service 에서 빠진다(최종 실행에서 확인).
+readiness probe 가 실패해 Service 에서 빠진다(최종 실행에서 확인). scripts/experiment_refresh.sh 가
+이 상태를 재현하는 실험이다.
 
 공격자 pod 에서 돌지만 점검 요청은 공격 증거(requests.csv)에 기록하지 않는다.
-출력: 레지스트리의 인스턴스별 상태, Service 경로와 pod IP 경로로 얻은 /actuator/health 상태 코드.
-종료 코드: 게이트웨이가 UP 으로 등록되어 있고 Service 경로 health 가 200 이면 0, 아니면 3.
+출력: 레지스트리의 인스턴스별 상태, 게이트웨이 경로와 pod IP 경로로 얻은 /actuator/health 상태 코드.
+종료 코드: 대상이 UP 으로 등록되어 있고 게이트웨이 경로 health 가 200 이면 0, 아니면 3.
+         pod IP 를 준 경우 pod IP 경로 health 도 200 이어야 0 이다.
 
-사용: python3 gateway_state.py [게이트웨이 pod IP]
+사용: python3 service_state.py <gateway|module-svc-member> [pod IP]
 """
 import json
 import sys
@@ -33,10 +35,13 @@ def fetch(url, headers=None, timeout=10):
 
 
 def main():
-    pod_ip = sys.argv[1] if len(sys.argv) > 1 else ""
+    target = sys.argv[1] if len(sys.argv) > 1 else "gateway"
+    pod_ip = sys.argv[2] if len(sys.argv) > 2 else ""
+    app_name = target.upper()
+    prefix = "" if target == "gateway" else f"/{target}"
     print(f"checked at {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}")
 
-    gateway_up = False
+    registered_up = False
     status, body = fetch(EUREKA, {"Accept": "application/json"})
     if status != 200:
         print(f"registry: query failed ({status}) {body[:200]!r}")
@@ -45,21 +50,19 @@ def main():
         for app in apps:
             for inst in app["instance"]:
                 print(f"registry: {app['name']} {inst['instanceId']} status={inst['status']} ip={inst['ipAddr']}")
-                gateway_up = gateway_up or (app["name"] == "GATEWAY" and inst["status"] == "UP")
-    if not gateway_up:
-        print("registry: no GATEWAY instance with status UP")
+                registered_up = registered_up or (app["name"] == app_name and inst["status"] == "UP")
+    if not registered_up:
+        print(f"registry: no {app_name} instance with status UP")
 
-    healthy = False
-    targets = [("service", GATEWAY)]
+    service_status, _ = fetch(f"{GATEWAY}{prefix}/actuator/health")
+    print(f"health via gateway ({GATEWAY}{prefix}): {service_status}")
+    healthy = registered_up and service_status == 200
     if pod_ip:
-        targets.append(("pod", f"http://{pod_ip}:8080"))
-    for label, base in targets:
-        status, _ = fetch(f"{base}/actuator/health")
-        print(f"health via {label} ({base}): {status}")
-        healthy = healthy or (label == "service" and status == 200)
-
-    print("gateway healthy:", healthy and gateway_up)
-    sys.exit(0 if healthy and gateway_up else 3)
+        pod_status, _ = fetch(f"http://{pod_ip}:8080/actuator/health")
+        print(f"health via pod ({pod_ip}): {pod_status}")
+        healthy = healthy and pod_status == 200
+    print(f"{target} healthy: {healthy}")
+    sys.exit(0 if healthy else 3)
 
 
 if __name__ == "__main__":
